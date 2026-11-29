@@ -17,7 +17,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 16;"Elisa Maza";"Peu commune";Ambre;12;0
 17;Powerline;Légendaire;Ambre;6;2
 18;Lionheart;Rare;Ambre;1;0
-19;Aurore;Légendaire;Ambre;2;0
+19;Aurore;Légendaire;Ambre;0;0
 20;Russell;Rare;Ambre;9;1
 21;"Miguel Rivera";Rare;Ambre;8;1
 22;Dingo;Rare;Ambre;8;1
@@ -27,7 +27,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 26;"Miguel Rivera";"Peu commune";Ambre;16;0
 27;"Prends la route et oublie tes soucis";Rare;Ambre;7;0
 28;"Never Too Far Apart";Rare;Ambre;5;1
-29;"Ne m’oublie pas";"Super rare";Ambre;4;2
+29;"Ne m’oublie pas";"Super rare";Ambre;2;2
 30;"Never Gonna Let You Cry";"Peu commune";Ambre;16;1
 31;"Guitare ancestrale";Commune;Ambre;22;1
 32;"Pile d’enceintes";Commune;Ambre;23;2
@@ -153,7 +153,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 152;"Thomas O’Malley";"Super rare";Saphir;7;1
 153;Duchesse;Rare;Saphir;6;1
 154;"Judy Hopps";Rare;Saphir;0;2
-155;Minnie;"Super rare";Saphir;5;0
+155;Minnie;"Super rare";Saphir;2;0
 156;Ariel;Légendaire;Saphir;2;0
 157;Cendrillon;"Super rare";Saphir;0;0
 158;Baymax;Légendaire;Saphir;7;0
