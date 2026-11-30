@@ -7,23 +7,23 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 6;"Miriam Mendelsohn";"Peu commune";Ambre;12;1
 7;"Priya Mangal";Commune;Ambre;21;3
 8;Yax;"Peu commune";Ambre;16;1
-9;"Judy Hopps";Commune;Ambre;22;1
+9;"Judy Hopps";Commune;Ambre;19;1
 10;"Miguel Rivera";Commune;Ambre;20;1
 11;"Nick Wilde";Rare;Ambre;8;2
 12;"Pat Junior";Commune;Ambre;22;2
 13;"Monsieur Manchas";Commune;Ambre;22;0
 14;"Nick Wilde";"Super rare";Ambre;0;0
 15;Clawhauser;"Peu commune";Ambre;14;0
-16;"Elisa Maza";"Peu commune";Ambre;12;0
-17;Powerline;Légendaire;Ambre;6;2
-18;Lionheart;Rare;Ambre;1;0
+16;"Elisa Maza";"Peu commune";Ambre;8;0
+17;Powerline;Légendaire;Ambre;5;2
+18;Lionheart;Rare;Ambre;0;0
 19;Aurore;Légendaire;Ambre;0;0
 20;Russell;Rare;Ambre;9;1
 21;"Miguel Rivera";Rare;Ambre;8;1
 22;Dingo;Rare;Ambre;8;1
 23;"Mickey Mouse";"Super rare";Ambre;0;1
-24;"Judy Hopps";Rare;Ambre;5;2
-25;"Nick Wilde";"Peu commune";Ambre;15;0
+24;"Judy Hopps";Rare;Ambre;2;1
+25;"Nick Wilde";"Peu commune";Ambre;12;0
 26;"Miguel Rivera";"Peu commune";Ambre;16;0
 27;"Prends la route et oublie tes soucis";Rare;Ambre;7;0
 28;"Never Too Far Apart";Rare;Ambre;5;1
@@ -87,7 +87,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 86;Fred;Rare;Émeraude;5;3
 87;"Lester l’opossum";"Peu commune";Émeraude;14;1
 88;"Don Carnage";"Super rare";Émeraude;0;2
-89;"Max Dingo";Légendaire;Émeraude;1;0
+89;"Max Dingo";Légendaire;Émeraude;0;0
 90;Belle;Légendaire;Émeraude;4;1
 91;Fred;Commune;Émeraude;22;2
 92;Minnie;Commune;Émeraude;24;0
@@ -152,7 +152,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 151;"Honey Lemon";Commune;Saphir;22;2
 152;"Thomas O’Malley";"Super rare";Saphir;7;1
 153;Duchesse;Rare;Saphir;6;1
-154;"Judy Hopps";Rare;Saphir;0;2
+154;"Judy Hopps";Rare;Saphir;0;1
 155;Minnie;"Super rare";Saphir;2;0
 156;Ariel;Légendaire;Saphir;2;0
 157;Cendrillon;"Super rare";Saphir;0;0
@@ -176,11 +176,11 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 175;Tic-Tac;"Peu commune";Acier;17;0
 176;Tiana;Commune;Acier;22;0
 177;Raya;Rare;Acier;7;0
-178;"Woolter le bélier & Jessie le bélier";"Peu commune";Acier;6;0
+178;"Woolter le bélier & Jessie le bélier";"Peu commune";Acier;3;0
 179;Napoléon;Commune;Acier;23;2
 180;Turbo;Commune;Acier;22;2
 181;"Seigneur Kay";Commune;Acier;19;1
-182;Toulouse;"Peu commune";Acier;9;2
+182;Toulouse;"Peu commune";Acier;5;2
 183;"Chef Bogo";"Peu commune";Acier;15;1
 184;"Seigneur Pélinore";"Peu commune";Acier;14;0
 185;Arthur;Commune;Acier;21;2

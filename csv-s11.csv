@@ -8,7 +8,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 7;Stitch;Rare;Ambre;0;0
 8;Pocahontas;Commune;Ambre;12;0
 9;David;Commune;Ambre;17;2
-10;Cromeyer;Commune;Ambre;10;3
+10;Cromeyer;Commune;Ambre;6;3
 11;Powhatan;"Peu commune";Ambre;6;2
 12;Sarabi;Commune;Ambre;15;2
 13;"Grand-Mère Feuillage";"Peu commune";Ambre;0;0
@@ -18,7 +18,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 17;Lilo;"Super rare";Ambre;2;0
 18;Pikly;"Peu commune";Ambre;10;1
 19;"Jumba Jookiba";Rare;Ambre;9;0
-20;Nani;"Peu commune";Ambre;8;0
+20;Nani;"Peu commune";Ambre;5;0
 21;Reuben;Rare;Ambre;0;0
 22;Pocahontas;Légendaire;Ambre;0;0
 23;Simba;"Peu commune";Ambre;10;2
@@ -58,7 +58,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 57;"Les sorcières de Morva";Rare;Améthyste;7;0
 58;Heihei;Commune;Améthyste;15;2
 59;Pua;Commune;Améthyste;13;0
-60;Sven;"Super rare";Améthyste;0;1
+60;Sven;"Super rare";Améthyste;0;0
 61;"Je voudrais un bonhomme de neige";Rare;Améthyste;5;0
 62;"Viens te battre !";Commune;Améthyste;15;0
 63;"Manier l'épée";Commune;Améthyste;14;2
@@ -84,10 +84,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 83;Dingo;"Super rare";Émeraude;4;0
 84;Rouky;Rare;Émeraude;3;0
 85;Rouky;Commune;Émeraude;14;0
-86;Vixy;"Peu commune";Émeraude;8;1
-87;Rox;Commune;Émeraude;12;0
+86;Vixy;"Peu commune";Émeraude;5;1
+87;Rox;Commune;Émeraude;8;0
 88;Minnie;Rare;Émeraude;1;0
-89;"Le lapin blanc";"Peu commune";Émeraude;3;0
+89;"Le lapin blanc";"Peu commune";Émeraude;0;0
 90;Rox;Rare;Émeraude;2;0
 91;"Mickey Mouse";"Peu commune";Émeraude;9;0
 92;Rox;Légendaire;Émeraude;0;0
@@ -143,7 +143,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 142;Sina;Commune;Saphir;14;0
 143;"Cuicui Bourbifoot";Commune;Saphir;16;1
 144;Daisy;"Peu commune";Saphir;10;0
-145;"Myster Mask";"Peu commune";Saphir;6;0
+145;"Myster Mask";"Peu commune";Saphir;3;0
 146;"Jiminy Cricket";"Peu commune";Saphir;9;0
 147;Porcinet;Rare;Saphir;6;1
 148;"Grand-mère Tala";Rare;Saphir;1;1
