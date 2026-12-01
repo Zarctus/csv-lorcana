@@ -9,9 +9,9 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 8;"Balthazar Picsou";"Peu commune";Ambre;9;1
 9;Zaza;"Peu commune";Ambre;10;0
 10;Gurgi;Commune;Ambre;14;0
-11;"Mamie Baba";Commune;Ambre;17;0
+11;"Mamie Baba";Commune;Ambre;18;0
 12;Bagheera;"Peu commune";Ambre;12;2
-13;Shanti;Commune;Ambre;16;2
+13;Shanti;Commune;Ambre;17;2
 14;Flash;Commune;Ambre;15;0
 15;Taram;"Peu commune";Ambre;9;1
 16;Sébastien;Rare;Ambre;4;0
@@ -28,7 +28,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 27;"Nous entrerons dans la bande";"Peu commune";Ambre;8;0
 28;"Berceuse de la Lune de Della";Commune;Ambre;16;1
 29;"Le Cavalier attaque !";Rare;Ambre;5;0
-30;"Page retrouvée";"Peu commune";Ambre;12;1
+30;"Page retrouvée";"Peu commune";Ambre;13;1
 31;"Le journal de Zaza";"Peu commune";Ambre;8;1
 32;"Le Chaudron magique";Légendaire;Ambre;0;0
 33;"Mâchouiller et crachouiller";Commune;Ambre;14;2
@@ -44,14 +44,14 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 43;Iago;"Peu commune";Améthyste;11;0
 44;"Violette Campyloptère";Commune;Améthyste;16;3
 45;Elsa;Commune;Améthyste;13;1
-46;Mushu;Commune;Améthyste;16;2
+46;Mushu;Commune;Améthyste;17;2
 47;Arsène;"Peu commune";Améthyste;9;0
 48;"Bon Zigue";"Peu commune";Améthyste;9;1
 49;"Le Seigneur des Ténèbres";Rare;Améthyste;5;0
 50;Crapaud;Rare;Améthyste;5;0
-51;Coldstone;Rare;Améthyste;5;2
+51;Coldstone;Rare;Améthyste;6;2
 52;"Miss Tick";Rare;Améthyste;4;0
-53;Nana;"Peu commune";Améthyste;11;0
+53;Nana;"Peu commune";Améthyste;12;0
 54;"Miss Tick";"Super rare";Améthyste;6;0
 55;Démona;Légendaire;Améthyste;0;0
 56;Hadès;Légendaire;Améthyste;0;0
@@ -61,7 +61,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 60;"Chat du Cheshire";"Super rare";Améthyste;0;0
 61;"Ouste !";Commune;Améthyste;15;2
 62;"Je ne mentirai plus jamais";Rare;Améthyste;1;0
-63;"Attaque en piqué";Commune;Améthyste;16;0
+63;"Attaque en piqué";Commune;Améthyste;17;0
 64;"Bilan de performance";"Peu commune";Améthyste;12;0
 65;"Aussi fragile qu’une fleur";Commune;Améthyste;14;0
 66;"Le Manuel des Castors Juniors";Commune;Améthyste;13;0
@@ -71,14 +71,14 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 70;L’amoureux;Commune;Émeraude;16;2
 71;Flotsam;Commune;Émeraude;13;2
 72;Kaa;Commune;Émeraude;16;0
-73;Zaza;Commune;Émeraude;14;1
+73;Zaza;Commune;Émeraude;15;1
 74;Finnick;Commune;Émeraude;14;0
 75;Vladimir;Commune;Émeraude;15;0
 76;"Archibald Gripsou";"Peu commune";Émeraude;10;0
 77;Jetsam;Commune;Émeraude;16;2
 78;"La Main Froide";"Peu commune";Émeraude;9;0
 79;Kaa;"Peu commune";Émeraude;10;0
-80;"Émilie Frappe";"Peu commune";Émeraude;12;1
+80;"Émilie Frappe";"Peu commune";Émeraude;13;1
 81;"Flynn Rider";"Peu commune";Émeraude;5;0
 82;Bellwether;"Peu commune";Émeraude;10;2
 83;"Flagada Jones";Commune;Émeraude;17;2
@@ -90,9 +90,9 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 89;"Balthazar Picsou";"Super rare";Émeraude;5;0
 90;Akela;Commune;Émeraude;15;0
 91;Dingo;Rare;Émeraude;5;0
-92;"Petit Jean";"Super rare";Émeraude;5;0
+92;"Petit Jean";"Super rare";Émeraude;6;0
 93;Zaza;Légendaire;Émeraude;0;0
-94;"Alors tant pis !";Commune;Émeraude;16;2
+94;"Alors tant pis !";Commune;Émeraude;17;2
 95;"Aie confiance";Rare;Émeraude;4;0
 96;Croque !;Commune;Émeraude;14;2
 97;"Malin, méchant, vilain";"Peu commune";Émeraude;0;0
@@ -112,7 +112,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 111;"Katrina Van Tassel";"Peu commune";Rubis;8;0
 112;Hermès;Commune;Rubis;15;1
 113;"La Bête";"Peu commune";Rubis;9;0
-114;Bronx;Commune;Rubis;16;2
+114;Bronx;Commune;Rubis;17;2
 115;"La Fée Clochette";"Peu commune";Rubis;9;0
 116;"David Xanatos";"Super rare";Rubis;4;0
 117;Hans;"Super rare";Rubis;5;0
@@ -130,11 +130,11 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 129;"Prochaine étape, l’Olympe !";Rare;Rubis;6;0
 130;"Vite, à l'abri !";Rare;Rubis;6;0
 131;"Il est temps de partir !";"Peu commune";Rubis;10;0
-132;"Histoire de fantôme";Commune;Rubis;16;1
+132;"Histoire de fantôme";Commune;Rubis;17;1
 133;"Feu du Dragon";Commune;Rubis;14;2
 134;"Fusée de Mushu";"Peu commune";Rubis;8;2
 135;"Le Bois-Amer";Rare;Rubis;4;0
-136;"Sleepy Hollow";"Peu commune";Rubis;11;1
+136;"Sleepy Hollow";"Peu commune";Rubis;12;1
 137;"Judy Hopps";"Peu commune";Saphir;8;0
 138;Tirelire;Commune;Saphir;14;0
 139;Anna;Commune;Saphir;15;1
@@ -143,8 +143,8 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 142;Cri-Kee;Commune;Saphir;15;2
 143;Raiponce;Commune;Saphir;15;1
 144;"Fergus Mac Picsou";Commune;Saphir;15;2
-145;"Li Shang";Commune;Saphir;17;0
-146;Génie;Commune;Saphir;14;1
+145;"Li Shang";Commune;Saphir;18;0
+146;Génie;Commune;Saphir;14;2
 147;Eurêka;"Peu commune";Saphir;7;0
 148;"Ichabod Crane";Rare;Saphir;7;0
 149;Jasmine;"Peu commune";Saphir;8;0
@@ -159,15 +159,15 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 158;Daisy;Rare;Saphir;6;0
 159;Kristoff;Rare;Saphir;5;0
 160;"Mickey Mouse";Commune;Saphir;16;1
-161;"Visions de Tirelire";Commune;Saphir;16;0
+161;"Visions de Tirelire";Commune;Saphir;17;0
 162;"Piste prometteuse";Commune;Saphir;15;1
 163;"En suivant Fifi, Riri et Loulou";"Peu commune";Saphir;10;2
 164;"Frousse soudaine";"Peu commune";Saphir;11;1
 165;"Apparition effrayante";Rare;Saphir;5;0
 166;"Badge de police";Commune;Saphir;14;2
 167;"Amplificateur d'encre";Rare;Saphir;3;1
-168;"Baguette de la bonne fée";"Super rare";Saphir;4;0
-169;Encre-jet;"Peu commune";Saphir;10;0
+168;"Baguette de la bonne fée";"Super rare";Saphir;5;0
+169;Encre-jet;"Peu commune";Saphir;11;0
 170;"Le Château du Seigneur des Ténèbres";Rare;Saphir;5;0
 171;"Robin des Bois";Rare;Acier;6;0
 172;Donald;Commune;Acier;17;2
@@ -179,7 +179,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 178;"Nick Wilde";Commune;Acier;15;1
 179;Basil;Commune;Acier;14;2
 180;Hudson;Commune;Acier;15;0
-181;Minnie;Commune;Acier;16;1
+181;Minnie;Commune;Acier;17;1
 182;"Le Héron noir";"Peu commune";Acier;9;2
 183;Lexington;"Peu commune";Acier;6;1
 184;"David Xanatos";"Peu commune";Acier;9;0
@@ -189,12 +189,12 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 188;"Maire Winddancer";Rare;Acier;4;0
 189;"Prince charmant";Légendaire;Acier;0;0
 190;Broadway;"Peu commune";Acier;10;1
-191;Pluto;Rare;Acier;0;0
+191;Pluto;Rare;Acier;1;0
 192;"La Bonne Fée";"Super rare";Acier;5;0
-193;Zeus;"Peu commune";Acier;10;0
-194;"Le Cavalier sans tête";Commune;Acier;16;1
+193;Zeus;"Peu commune";Acier;11;0
+194;"Le Cavalier sans tête";Commune;Acier;16;2
 195;"Quelle poursuite infernale";Commune;Acier;15;2
-196;"Rassembler les indices";Commune;Acier;16;1
+196;"Rassembler les indices";Commune;Acier;17;1
 197;"Foudroyant d'un éclair";"Peu commune";Acier;0;0
 198;"Un complot se prépare";"Peu commune";Acier;10;1
 199;"La Reine robot";"Peu commune";Acier;10;0

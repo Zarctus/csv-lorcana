@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+"Lueurs dans les Profondeurs",13,Shanti,Ambre,Commune,N
+"Lueurs dans les Profondeurs",161,"Visions de Tirelire",Saphir,Commune,N
+"Lueurs dans les Profondeurs",63,"Attaque en piqué",Améthyste,Commune,N
+"Lueurs dans les Profondeurs",196,"Rassembler les indices",Acier,Commune,N
+"Lueurs dans les Profondeurs",114,Bronx,Rubis,Commune,N
+"Lueurs dans les Profondeurs",73,Zaza,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",193,Zeus,Acier,"Peu commune",N
+"Lueurs dans les Profondeurs",80,"Émilie Frappe",Émeraude,"Peu commune",N
+"Lueurs dans les Profondeurs",169,Encre-jet,Saphir,"Peu commune",N
+"Lueurs dans les Profondeurs",51,Coldstone,Améthyste,Rare,N
+"Lueurs dans les Profondeurs",92,"Petit Jean",Émeraude,"Super rare",N
+"Lueurs dans les Profondeurs",146,Génie,Saphir,Commune,Y
+
+"Lueurs dans les Profondeurs",11,"Mamie Baba",Ambre,Commune,N
+"Lueurs dans les Profondeurs",145,"Li Shang",Saphir,Commune,N
+"Lueurs dans les Profondeurs",46,Mushu,Améthyste,Commune,N
+"Lueurs dans les Profondeurs",181,Minnie,Acier,Commune,N
+"Lueurs dans les Profondeurs",132,"Histoire de fantôme",Rubis,Commune,N
+"Lueurs dans les Profondeurs",94,"Alors tant pis !",Émeraude,Commune,N
+"Lueurs dans les Profondeurs",136,"Sleepy Hollow",Rubis,"Peu commune",N
+"Lueurs dans les Profondeurs",53,Nana,Améthyste,"Peu commune",N
+"Lueurs dans les Profondeurs",30,"Page retrouvée",Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",191,Pluto,Acier,Rare,N
+"Lueurs dans les Profondeurs",168,"Baguette de la bonne fée",Saphir,"Super rare",N
+"Lueurs dans les Profondeurs",194,"Le Cavalier sans tête",Acier,Commune,Y
+
 "Hyperia City",12,"Pat Junior",Ambre,Commune,N
 "Hyperia City",140,Baymax,Saphir,Commune,N
 "Hyperia City",123,"Meilin Lee",Rubis,Commune,N
@@ -2572,30 +2598,4 @@ saison,number,nom,encre,rareté,is_foil
 "Hyperia City",24,"Judy Hopps",Ambre,Rare,N
 "Hyperia City",90,Belle,Émeraude,Légendaire,N
 "Hyperia City",3,"Max Dingo",Ambre,"Peu commune",Y
-
-"Hyperia City",123,"Meilin Lee",Rubis,Commune,N
-"Hyperia City",96,"Voilà Super Baloo",Émeraude,Commune,N
-"Hyperia City",41,Archimède,Améthyste,Commune,N
-"Hyperia City",10,"Miguel Rivera",Ambre,Commune,N
-"Hyperia City",161,"Doug Ramses",Saphir,Commune,N
-"Hyperia City",199,"Livraison Khan Transport",Acier,Commune,N
-"Hyperia City",79,Lady,Émeraude,"Peu commune",N
-"Hyperia City",25,"Nick Wilde",Ambre,"Peu commune",N
-"Hyperia City",201,"Express d’Hyperia City",Acier,"Peu commune",N
-"Hyperia City",197,"Joute équestre",Acier,Rare,N
-"Hyperia City",93,"Honey Lemon",Émeraude,Rare,N
-"Hyperia City",198,"Explosion d’encre",Acier,Commune,Y
-
-"Hyperia City",111,Dingo,Rubis,Commune,N
-"Hyperia City",94,"Largage aérien",Émeraude,Commune,N
-"Hyperia City",45,"La Fée Clochette",Améthyste,Commune,N
-"Hyperia City",31,"Guitare ancestrale",Ambre,Commune,N
-"Hyperia City",150,"Hiro Hamada",Saphir,Commune,N
-"Hyperia City",203,"Gare centrale",Acier,Commune,N
-"Hyperia City",166,"Boule chimique aveuglante",Saphir,"Peu commune",N
-"Hyperia City",64,"Magnifique, merveilleuse",Améthyste,"Peu commune",N
-"Hyperia City",99,"Réaction chimique",Émeraude,"Peu commune",N
-"Hyperia City",197,"Joute équestre",Acier,Rare,N
-"Hyperia City",171,Flash,Acier,Rare,N
-"Hyperia City",17,Powerline,Ambre,Légendaire,Y
 
