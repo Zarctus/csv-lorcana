@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+Fabuleux,27,"Guéris les blessures",Ambre,Commune,N
+Fabuleux,68,"Casa Madrigal",Améthyste,Commune,N
+Fabuleux,80,"Mickey Mouse",Émeraude,Commune,N
+Fabuleux,124,Raiponce,Rubis,Commune,N
+Fabuleux,182,"Prince Naveen",Acier,Commune,N
+Fabuleux,158,"Belle Marianne",Saphir,Commune,N
+Fabuleux,30,"Le Grand Génie du Mal",Ambre,"Peu commune",N
+Fabuleux,52,"Camilo Madrigal",Améthyste,"Peu commune",N
+Fabuleux,193,"Li Shang",Acier,"Peu commune",N
+Fabuleux,75,"Max Dingo",Émeraude,Rare,N
+Fabuleux,171,Philoctète,Acier,Rare,N
+Fabuleux,205,"La Reine",Ambre,Épique,Y
+
+"Invasion épineuse!",155,"Mickey Mouse",Saphir,Commune,N
+"Invasion épineuse!",110,Yzma,Rubis,Commune,N
+"Invasion épineuse!",11,Kocoum,Ambre,Commune,N
+"Invasion épineuse!",76,"Buzz l'Éclair",Émeraude,Commune,N
+"Invasion épineuse!",64,"Enfile tes gants",Améthyste,Commune,N
+"Invasion épineuse!",199,"Et brandissez vos oriflammes !",Acier,Commune,N
+"Invasion épineuse!",156,Hadès,Saphir,"Peu commune",N
+"Invasion épineuse!",7,"Meilin Lee",Ambre,"Peu commune",N
+"Invasion épineuse!",81,Rox,Émeraude,"Peu commune",N
+"Invasion épineuse!",151,Alpha,Saphir,Rare,N
+"Invasion épineuse!",63,"Maléfique & Diablo",Améthyste,Rare,N
+"Invasion épineuse!",218,"Sun Yee",Rubis,Épique,Y
+
 "Lueurs dans les Profondeurs",13,Shanti,Ambre,Commune,N
 "Lueurs dans les Profondeurs",161,"Visions de Tirelire",Saphir,Commune,N
 "Lueurs dans les Profondeurs",63,"Attaque en piqué",Améthyste,Commune,N
@@ -2572,30 +2598,4 @@ saison,number,nom,encre,rareté,is_foil
 "Hyperia City",67,"Roller Invocateur d’Encre",Améthyste,Rare,N
 "Hyperia City",89,"Max Dingo",Émeraude,Légendaire,N
 "Hyperia City",216,"Je vais devoir m’en aller",Rubis,Épique,Y
-
-"Hyperia City",109,Pepita,Rubis,Commune,N
-"Hyperia City",78,Jock,Émeraude,Commune,N
-"Hyperia City",37,"David Xanatos",Améthyste,Commune,N
-"Hyperia City",31,"Guitare ancestrale",Ambre,Commune,N
-"Hyperia City",150,"Hiro Hamada",Saphir,Commune,N
-"Hyperia City",185,Arthur,Acier,Commune,N
-"Hyperia City",128,"Tactiques d'intimidation",Rubis,"Peu commune",N
-"Hyperia City",165,"Du balai !",Saphir,"Peu commune",N
-"Hyperia City",66,"Baguette de Merlin",Améthyste,"Peu commune",N
-"Hyperia City",86,Fred,Émeraude,Rare,N
-"Hyperia City",187,Marie,Acier,Rare,N
-"Hyperia City",74,Kit,Émeraude,Commune,Y
-
-"Hyperia City",110,Donald,Rubis,Commune,N
-"Hyperia City",80,"Rebecca Cunningham",Émeraude,Commune,N
-"Hyperia City",41,Archimède,Améthyste,Commune,N
-"Hyperia City",32,"Pile d’enceintes",Ambre,Commune,N
-"Hyperia City",151,"Honey Lemon",Saphir,Commune,N
-"Hyperia City",198,"Explosion d’encre",Acier,Commune,N
-"Hyperia City",170,"Institut de Technologie",Saphir,"Peu commune",N
-"Hyperia City",68,"Chez Merlin, boutique et forge",Améthyste,"Peu commune",N
-"Hyperia City",79,Lady,Émeraude,"Peu commune",N
-"Hyperia City",24,"Judy Hopps",Ambre,Rare,N
-"Hyperia City",90,Belle,Émeraude,Légendaire,N
-"Hyperia City",3,"Max Dingo",Ambre,"Peu commune",Y
 

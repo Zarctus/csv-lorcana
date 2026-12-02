@@ -26,10 +26,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 24;Stitch;Légendaire;Ambre;0;0
 25;"On est une Famille";Rare;Ambre;12;1
 26;"L'histoire de la vie";Légendaire;Ambre;0;0
-27;"Guéris les blessures";Commune;Ambre;30;0
+27;"Guéris les blessures";Commune;Ambre;31;0
 28;"J'ai perdu le Nord";Commune;Ambre;23;1
 29;"Retour de Bruno";"Peu commune";Ambre;16;2
-30;"Le Grand Génie du Mal";"Peu commune";Ambre;16;0
+30;"Le Grand Génie du Mal";"Peu commune";Ambre;17;0
 31;"C'est la Fête";Commune;Ambre;25;1
 32;Lanterne;Rare;Ambre;6;0
 33;"Pendentif en Coquillage d'Ursula";Rare;Ambre;8;0
@@ -51,7 +51,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 49;Kuzco;Commune;Améthyste;28;2
 50;Tic-Tac;Commune;Améthyste;28;2
 51;"Dolores Madrigal";Commune;Améthyste;25;5
-52;"Camilo Madrigal";"Peu commune";Améthyste;16;2
+52;"Camilo Madrigal";"Peu commune";Améthyste;17;2
 53;Elsa;"Peu commune";Améthyste;18;0
 54;Génie;Rare;Améthyste;9;0
 55;Olaf;"Peu commune";Améthyste;15;2
@@ -67,19 +67,19 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 65;"Miroir Magique";"Peu commune";Améthyste;17;1
 66;"Montre à Gousset";Rare;Améthyste;7;1
 67;Rose-Lanterne;Commune;Améthyste;25;4
-68;"Casa Madrigal";Commune;Améthyste;28;1
+68;"Casa Madrigal";Commune;Améthyste;29;1
 69;Kuzco;Rare;Émeraude;7;0
 70;"Robin des Bois";Rare;Émeraude;7;0
 71;"Ondins Ensorcelés";Rare;Émeraude;4;0
 72;"Prince Philippe";Rare;Émeraude;11;0
 73;"Prince Philippe";"Super rare";Émeraude;0;0
 74;Dingo;Rare;Émeraude;9;2
-75;"Max Dingo";Rare;Émeraude;0;0
+75;"Max Dingo";Rare;Émeraude;1;0
 76;Génie;"Super rare";Émeraude;8;0
 77;"Max Dingo";Légendaire;Émeraude;0;0
 78;"Bobby Zimmeruski";"Peu commune";Émeraude;10;1
 79;Mégara;Commune;Émeraude;27;1
-80;"Mickey Mouse";Commune;Émeraude;29;4
+80;"Mickey Mouse";Commune;Émeraude;30;4
 81;L'Enchanteresse;Commune;Émeraude;18;0
 82;Virana;Commune;Émeraude;30;3
 83;Donald;Commune;Émeraude;26;1
@@ -123,7 +123,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 121;Lumière;Rare;Rubis;8;0
 122;"Gardes cartes";"Peu commune";Rubis;19;3
 123;"La Reine de Cœur";Commune;Rubis;26;1
-124;Raiponce;Commune;Rubis;29;0
+124;Raiponce;Commune;Rubis;30;0
 125;Mulan;Commune;Rubis;22;1
 126;Mulan;"Super rare";Rubis;0;0
 127;Raya;Commune;Rubis;27;2
@@ -157,7 +157,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 155;Jasmine;Commune;Saphir;27;0
 156;Belle;"Peu commune";Saphir;16;1
 157;"Judy Hopps";"Peu commune";Saphir;16;2
-158;"Belle Marianne";Commune;Saphir;28;3
+158;"Belle Marianne";Commune;Saphir;29;3
 159;"Winnie l'ourson";Rare;Saphir;7;0
 160;Alice;"Super rare";Saphir;10;0
 161;Aurore;"Peu commune";Saphir;17;0
@@ -170,7 +170,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 168;"Le Cœur de Te Fiti";Rare;Saphir;8;0
 169;"Panier de Noix de Coco";Commune;Saphir;26;1
 170;Motunui;"Peu commune";Saphir;17;3
-171;Philoctète;Rare;Acier;10;0
+171;Philoctète;Rare;Acier;11;0
 172;"Mickey Mouse";"Super rare";Acier;4;0
 173;Nala;Rare;Acier;1;0
 174;Lilo;"Super rare";Acier;0;0
@@ -181,7 +181,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 179;Tiana;Commune;Acier;23;0
 180;Benja;Commune;Acier;25;0
 181;Jafar;Commune;Acier;21;1
-182;"Prince Naveen";Commune;Acier;27;4
+182;"Prince Naveen";Commune;Acier;28;4
 183;Bourriquet;Commune;Acier;23;5
 184;"Robin des Bois";"Peu commune";Acier;15;0
 185;"Mickey Mouse";Commune;Acier;26;2
@@ -192,7 +192,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 190;"Capitaine Crochet";Rare;Acier;9;0
 191;Hercule;Commune;Acier;27;2
 192;"John Silver";Rare;Acier;10;0
-193;"Li Shang";"Peu commune";Acier;15;2
+193;"Li Shang";"Peu commune";Acier;16;2
 194;"Prince Eric";Commune;Acier;26;3
 195;Ariel;Rare;Acier;7;0
 196;Ariel;Commune;Acier;28;0
@@ -222,7 +222,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 238;Lilo;Enchantée;Acier;0;1
 239;Scar;Enchantée;Acier;0;0
 240;Jasmine;Enchantée;Acier;0;0
-205;"La Reine";Épique;Ambre;0;0
+205;"La Reine";Épique;Ambre;0;1
 206;Aurore;Épique;Ambre;0;0
 207;Stitch;Épique;Ambre;0;0
 208;Ursula;Épique;Améthyste;0;0
