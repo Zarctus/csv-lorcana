@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+Fabuleux,7,"La Reine",Ambre,Commune,N
+Fabuleux,63,"Je suis coincé !",Améthyste,Commune,N
+Fabuleux,102,"La crique cachée",Émeraude,Commune,N
+Fabuleux,115,Gaston,Rubis,Commune,N
+Fabuleux,200,"Allumez les Mêches !",Acier,Commune,N
+Fabuleux,163,"Développe ton Cerveau",Saphir,Commune,N
+Fabuleux,12,"La Fée Clochette",Ambre,"Peu commune",N
+Fabuleux,55,Olaf,Améthyste,"Peu commune",N
+Fabuleux,193,"Li Shang",Acier,"Peu commune",N
+Fabuleux,69,Kuzco,Émeraude,Rare,N
+Fabuleux,137,Anna,Saphir,Rare,N
+Fabuleux,195,Ariel,Acier,Rare,Y
+
+"Invasion épineuse!",149,"Ellie Fredricksen",Saphir,Commune,N
+"Invasion épineuse!",136,Roar !,Rubis,Commune,N
+"Invasion épineuse!",34,"Les filles, regroupage !",Ambre,Commune,N
+"Invasion épineuse!",96,Cétus,Émeraude,Commune,N
+"Invasion épineuse!",44,"Meilin Lee",Améthyste,Commune,N
+"Invasion épineuse!",181,"Shérif de Nottingham",Acier,Commune,N
+"Invasion épineuse!",36,"Bâton de Powhatan",Ambre,"Peu commune",N
+"Invasion épineuse!",205,"La débroussailleuse",Acier,"Peu commune",N
+"Invasion épineuse!",175,"La Forêt des Rêves Bleus",Saphir,"Peu commune",N
+"Invasion épineuse!",158,"Belle Marianne",Saphir,Rare,N
+"Invasion épineuse!",27,"Pocahontas & Meeko",Ambre,Légendaire,N
+"Invasion épineuse!",243,Scar,Acier,Enchantée,Y
+
 Fabuleux,27,"Guéris les blessures",Ambre,Commune,N
 Fabuleux,68,"Casa Madrigal",Améthyste,Commune,N
 Fabuleux,80,"Mickey Mouse",Émeraude,Commune,N
@@ -2572,30 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",172,Arthur,Acier,Rare,N
 "Hyperia City",106,"Héctor Rivera",Rubis,Légendaire,N
 "Hyperia City",187,Marie,Acier,Rare,Y
-
-"Hyperia City",118,"Ernesto de la Cruz",Rubis,Commune,N
-"Hyperia City",92,Minnie,Émeraude,Commune,N
-"Hyperia City",38,Lexington,Améthyste,Commune,N
-"Hyperia City",1,"Fru Fru",Ambre,Commune,N
-"Hyperia City",163,"Tout semble auprès de lui très démodé",Saphir,Commune,N
-"Hyperia City",174,Kit,Acier,Commune,N
-"Hyperia City",107,Yama,Rubis,"Peu commune",N
-"Hyperia City",142,Lafayette,Saphir,"Peu commune",N
-"Hyperia City",71,"Hiro Hamada",Émeraude,"Peu commune",N
-"Hyperia City",133,"Le coin déchiré",Rubis,Rare,N
-"Hyperia City",155,Minnie,Saphir,"Super rare",N
-"Hyperia City",146,"Madame Mime",Saphir,Commune,Y
-
-"Hyperia City",136,"Khan Stadium",Rubis,Commune,N
-"Hyperia City",92,Minnie,Émeraude,Commune,N
-"Hyperia City",38,Lexington,Améthyste,Commune,N
-"Hyperia City",13,"Monsieur Manchas",Ambre,Commune,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
-"Hyperia City",180,Turbo,Acier,Commune,N
-"Hyperia City",15,Clawhauser,Ambre,"Peu commune",N
-"Hyperia City",112,"Tadashi Hamada",Rubis,"Peu commune",N
-"Hyperia City",144,"Honey Lemon",Saphir,"Peu commune",N
-"Hyperia City",67,"Roller Invocateur d’Encre",Améthyste,Rare,N
-"Hyperia City",89,"Max Dingo",Émeraude,Légendaire,N
-"Hyperia City",216,"Je vais devoir m’en aller",Rubis,Épique,Y
 
