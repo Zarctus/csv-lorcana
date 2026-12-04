@@ -78,7 +78,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 77;Karting;Commune;Émeraude;15;2
 78;"Seigneur MacGuffin";"Peu commune";Émeraude;10;0
 79;Lenny;Rare;Émeraude;0;1
-80;"Gaëtan Molière";"Peu commune";Émeraude;6;1
+80;"Gaëtan Molière";"Peu commune";Émeraude;3;1
 81;"Peter Pan";"Peu commune";Émeraude;10;1
 82;"Milo Thatch";"Super rare";Émeraude;0;0
 83;Alien;Rare;Émeraude;0;1
@@ -157,7 +157,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 156;"Bruno Madrigal";Commune;Saphir;15;2
 157;Kida;Rare;Saphir;1;0
 158;Kashekim;"Peu commune";Saphir;9;1
-159;Minnie;"Peu commune";Saphir;6;0
+159;Minnie;"Peu commune";Saphir;3;0
 160;Kida;Légendaire;Saphir;1;0
 161;Ursula;Légendaire;Saphir;3;0
 162;"On leur coupera la tête";Commune;Saphir;14;1
