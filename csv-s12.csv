@@ -1,5 +1,5 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
-1;"Poussinette Colvert";Commune;Ambre;15;1
+1;"Poussinette Colvert";Commune;Ambre;16;1
 2;"Jack le Costaud";Commune;Ambre;14;0
 3;Woody;Commune;Ambre;15;0
 4;Tac;Commune;Ambre;15;1
@@ -23,8 +23,8 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 22;Tac;Légendaire;Ambre;0;0
 23;"Le Prince";Rare;Ambre;6;0
 24;"Julieta Madrigal";Commune;Ambre;15;2
-25;Pluto;"Peu commune";Ambre;9;0
-26;"Mickey Mouse";"Super rare";Ambre;0;0
+25;Pluto;"Peu commune";Ambre;10;0
+26;"Mickey Mouse";"Super rare";Ambre;1;0
 27;Tic;Commune;Ambre;15;1
 28;"Les rangers font équipe";"Peu commune";Ambre;10;0
 29;"L’énorme pression";Commune;Ambre;14;0
@@ -44,7 +44,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 43;Joyeux;Commune;Améthyste;15;0
 44;Dormeur;Commune;Améthyste;14;1
 45;"Alma Madrigal";Commune;Améthyste;14;2
-46;Frozone;Commune;Améthyste;15;1
+46;Frozone;Commune;Améthyste;16;1
 47;"Feux follets";Commune;Améthyste;14;0
 48;"Violette Parr";"Peu commune";Améthyste;11;1
 49;"Mme Indestructible";Rare;Améthyste;2;0
@@ -65,7 +65,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 64;"Tous derrière toi";"Peu commune";Améthyste;9;0
 65;"Ne sois pas si nerveux";Rare;Améthyste;4;0
 66;Super-costume;"Peu commune";Améthyste;7;0
-67;"Tapisserie familiale de DunBroch";Rare;Améthyste;4;0
+67;"Tapisserie familiale de DunBroch";Rare;Améthyste;5;0
 68;"Cercle de pierres";Rare;Améthyste;1;0
 69;Merida;Commune;Émeraude;14;0
 70;"Hamish, Hubert et Harris";Commune;Émeraude;15;0
@@ -74,7 +74,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 73;"Helga Sinclair";Commune;Émeraude;15;1
 74;"La Sorcière";Commune;Émeraude;15;1
 75;"La Reine";Commune;Émeraude;14;1
-76;"Buzz l'Éclair";Commune;Émeraude;15;1
+76;"Buzz l'Éclair";Commune;Émeraude;16;1
 77;Karting;Commune;Émeraude;15;2
 78;"Seigneur MacGuffin";"Peu commune";Émeraude;10;0
 79;Lenny;Rare;Émeraude;0;1
@@ -106,17 +106,17 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 105;"Lyle Tiberius Rourke";Commune;Rubis;15;0
 106;Pégase;Commune;Rubis;15;0
 107;"Audrey Ramirez";Commune;Rubis;15;0
-108;"Milo Thatch";Commune;Rubis;14;2
+108;"Milo Thatch";Commune;Rubis;14;3
 109;Zeus;"Peu commune";Rubis;11;1
 110;"Preston Whitmore";Commune;Rubis;15;0
-111;"Jingle Joe";Commune;Rubis;15;1
+111;"Jingle Joe";Commune;Rubis;16;1
 112;"La grenouille";Commune;Rubis;14;1
 113;"Roller Bob";"Peu commune";Rubis;8;0
 114;"La Main dans la Boîte";"Peu commune";Rubis;9;0
 115;Daisy;"Peu commune";Rubis;10;1
 116;Rouky;"Peu commune";Rubis;11;1
 117;"Jebidiah Farnsworth";"Peu commune";Rubis;7;0
-118;"Flèche Parr";"Peu commune";Rubis;10;0
+118;"Flèche Parr";"Peu commune";Rubis;11;0
 119;"Tête de bébé";Rare;Rubis;1;0
 120;Canard;Rare;Rubis;4;0
 121;"Jack-Jack Parr";"Super rare";Rubis;3;0
@@ -141,7 +141,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 140;Pâquerette;Commune;Saphir;15;2
 141;Flora;Rare;Saphir;6;1
 142;"Mirabel Madrigal";Commune;Saphir;14;1
-143;Syndrome;Commune;Saphir;15;0
+143;Syndrome;Commune;Saphir;16;0
 144;Kida;Commune;Saphir;13;1
 145;Gadget;"Super rare";Saphir;4;1
 146;"Professeur Nimnul";"Peu commune";Saphir;10;1
@@ -179,7 +179,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 178;"Violette Parr";Commune;Acier;13;2
 179;"Mme Indestructible";Commune;Acier;15;2
 180;"Le fils Macintosh";Commune;Acier;14;1
-181;"Seigneur Macintosh";"Peu commune";Acier;9;1
+181;"Seigneur Macintosh";"Peu commune";Acier;10;1
 182;Catox;Commune;Acier;14;2
 183;"Rat Capone";Commune;Acier;15;0
 184;Omnidroïde;"Peu commune";Acier;11;1
@@ -201,7 +201,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 200;"Ventouse au harpon";Commune;Acier;15;0
 201;"Télécommande de Syndrome";Rare;Acier;6;2
 202;"Porte du Club";"Peu commune";Acier;10;0
-203;"Club de Catox";Commune;Acier;15;1
+203;"Club de Catox";Commune;Acier;16;1
 204;"Île de Nomanisan";Rare;Acier;6;0
 205;Woody;Épique;Ambre;0;1
 206;Rex;Épique;Ambre;0;2

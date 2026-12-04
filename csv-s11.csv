@@ -1,5 +1,5 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
-1;Thomas;Commune;Ambre;16;0
+1;Thomas;Commune;Ambre;17;0
 2;Lilo;Commune;Ambre;12;2
 3;Doudou;"Peu commune";Ambre;11;1
 4;Pumbaa;Commune;Ambre;14;1
@@ -9,7 +9,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 8;Pocahontas;Commune;Ambre;12;0
 9;David;Commune;Ambre;17;2
 10;Cromeyer;Commune;Ambre;6;3
-11;Powhatan;"Peu commune";Ambre;6;2
+11;Powhatan;"Peu commune";Ambre;7;2
 12;Sarabi;Commune;Ambre;15;2
 13;"Grand-Mère Feuillage";"Peu commune";Ambre;0;0
 14;"Cobra Bubbles";Rare;Ambre;6;0
@@ -35,15 +35,15 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 34;Zootopie;Commune;Ambre;17;0
 35;Nala;Commune;Améthyste;17;0
 36;Alice;"Peu commune";Améthyste;10;0
-37;Tigrou;Commune;Améthyste;14;2
+37;Tigrou;Commune;Améthyste;15;2
 38;"Fraîcheneige von Frimas";Commune;Améthyste;15;0
-39;Flit;"Peu commune";Améthyste;11;0
+39;Flit;"Peu commune";Améthyste;12;0
 40;Morgana;Commune;Améthyste;15;1
 41;"Coco Lapin";"Peu commune";Améthyste;9;0
 42;Pocahontas;"Super rare";Améthyste;0;0
 43;"Myster Mask";Commune;Améthyste;15;2
 44;Taram;"Peu commune";Améthyste;11;2
-45;Bourriquet;Rare;Améthyste;4;0
+45;Bourriquet;Rare;Améthyste;5;0
 46;Meeko;"Peu commune";Améthyste;11;0
 47;Morgana;Rare;Améthyste;7;2
 48;"La Fée Clochette";Légendaire;Améthyste;0;0
@@ -100,21 +100,21 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 99;"Bâton bakora de Rafiki";"Peu commune";Émeraude;10;0
 100;"Rétro-fusil à évolution";Rare;Émeraude;0;0
 101;Bélier;Rare;Émeraude;5;0
-102;"Réserve de chasse";Commune;Émeraude;15;2
+102;"Réserve de chasse";Commune;Émeraude;16;2
 103;"Ralph la Casse";Légendaire;Rubis;0;0
 104;"Balthazar Picsou";"Peu commune";Rubis;0;0
 105;Donald;Commune;Rubis;14;3
 106;"Toros Bulba";Commune;Rubis;16;0
 107;Rouky;"Peu commune";Rubis;9;1
-108;Mulan;"Peu commune";Rubis;8;0
-109;Maui;Commune;Rubis;13;2
+108;Mulan;"Peu commune";Rubis;9;0
+109;Maui;Commune;Rubis;14;2
 110;"Fa Zhou";Commune;Rubis;16;3
 111;Liquidator;"Peu commune";Rubis;11;1
 112;"Elisa Maza";Rare;Rubis;3;0
-113;Iduna;Commune;Rubis;18;1
+113;Iduna;Commune;Rubis;18;2
 114;Agnarr;Commune;Rubis;17;0
 115;"Sinister Mask";Commune;Rubis;14;1
-116;"Sinister Mask";Rare;Rubis;4;0
+116;"Sinister Mask";Rare;Rubis;5;0
 117;Hercule;Commune;Rubis;14;1
 118;"La Bête";"Super rare";Rubis;0;0
 119;Blizzard;"Peu commune";Rubis;12;0
@@ -165,7 +165,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 164;Distraction;Commune;Saphir;15;1
 165;"Chute !";"Peu commune";Saphir;10;1
 166;"Fumée bleue";Commune;Saphir;15;1
-167;"Béquille de Tiny Tim";Commune;Saphir;14;0
+167;"Béquille de Tiny Tim";Commune;Saphir;15;0
 168;"Fauteuils de Myster Mask";Rare;Saphir;6;0
 169;"Appareil à gaz de Myster Mask";"Peu commune";Saphir;9;1
 170;"Piège caché";"Peu commune";Saphir;12;2
@@ -176,7 +176,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 175;"Li Shang";Commune;Acier;15;2
 176;Gantu;"Peu commune";Acier;11;1
 177;"Flagada Jones";Commune;Acier;11;1
-178;Donald;Commune;Acier;15;1
+178;Donald;Commune;Acier;16;1
 179;Chef;"Peu commune";Acier;9;1
 180;"Amos Slade";Commune;Acier;14;0
 181;McCorne;Commune;Acier;16;2
