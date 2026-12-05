@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+"Invasion épineuse!",159,"Robin des Bois",Saphir,Commune,N
+"Invasion épineuse!",122,"La Bête",Rubis,Commune,N
+"Invasion épineuse!",8,"Priya Mangal",Ambre,Commune,N
+"Invasion épineuse!",87,Minnie,Émeraude,Commune,N
+"Invasion épineuse!",38,Ritournel,Améthyste,Commune,N
+"Invasion épineuse!",198,"Tremblez devant moi !",Acier,Commune,N
+"Invasion épineuse!",137,"Vision prophétique",Rubis,"Peu commune",N
+"Invasion épineuse!",57,Morph,Améthyste,"Peu commune",N
+"Invasion épineuse!",91,Rosie,Émeraude,"Peu commune",N
+"Invasion épineuse!",125,"Meilin Lee",Rubis,Légendaire,N
+"Invasion épineuse!",100,"Raiponce & Flynn Rider",Émeraude,Légendaire,N
+"Invasion épineuse!",172,"Bonbonne de rire",Saphir,Rare,Y
+
+Givresort,30,"Maman te protégera",Ambre,Commune,N
+Givresort,62,"Viens te battre !",Améthyste,Commune,N
+Givresort,114,Agnarr,Rubis,Commune,N
+Givresort,70,Stitch,Émeraude,Commune,N
+Givresort,138,"Maman Gourou",Saphir,Commune,N
+Givresort,173,"Prince Naveen",Acier,Commune,N
+Givresort,20,Nani,Ambre,"Peu commune",N
+Givresort,99,"Bâton bakora de Rafiki",Émeraude,"Peu commune",N
+Givresort,137,"Petit Gourou",Saphir,"Peu commune",N
+Givresort,21,Reuben,Ambre,Rare,N
+Givresort,157,Jojo,Saphir,Rare,N
+Givresort,20,Nani,Ambre,"Peu commune",Y
+
 Givresort,1,Thomas,Ambre,Commune,N
 Givresort,37,Tigrou,Améthyste,Commune,N
 Givresort,109,Maui,Rubis,Commune,N
@@ -2572,30 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",152,"Thomas O’Malley",Saphir,"Super rare",N
 "Hyperia City",17,Powerline,Ambre,Légendaire,N
 "Hyperia City",36,Eurêka,Améthyste,"Peu commune",Y
-
-"Hyperia City",118,"Ernesto de la Cruz",Rubis,Commune,N
-"Hyperia City",91,Fred,Émeraude,Commune,N
-"Hyperia City",62,"Higitus Figitus",Améthyste,Commune,N
-"Hyperia City",5,Pat,Ambre,Commune,N
-"Hyperia City",149,Daisy,Saphir,Commune,N
-"Hyperia City",198,"Explosion d’encre",Acier,Commune,N
-"Hyperia City",76,Fred,Émeraude,"Peu commune",N
-"Hyperia City",48,Dante,Améthyste,"Peu commune",N
-"Hyperia City",183,"Chef Bogo",Acier,"Peu commune",N
-"Hyperia City",119,Pepita,Rubis,"Super rare",N
-"Hyperia City",196,Tiana,Acier,Légendaire,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,Y
-
-"Hyperia City",108,"Abigail Callaghan",Rubis,Commune,N
-"Hyperia City",94,"Largage aérien",Émeraude,Commune,N
-"Hyperia City",42,"Tía Victoria",Améthyste,Commune,N
-"Hyperia City",2,Abuelita,Ambre,Commune,N
-"Hyperia City",143,"Amélie & Amélia",Saphir,Commune,N
-"Hyperia City",198,"Explosion d’encre",Acier,Commune,N
-"Hyperia City",112,"Tadashi Hamada",Rubis,"Peu commune",N
-"Hyperia City",144,"Honey Lemon",Saphir,"Peu commune",N
-"Hyperia City",75,Belle,Émeraude,"Peu commune",N
-"Hyperia City",194,"Mister Big",Acier,"Super rare",N
-"Hyperia City",126,"Madame de Trémaine",Rubis,"Super rare",N
-"Hyperia City",63,"Un Poco Loco",Améthyste,Rare,Y
 

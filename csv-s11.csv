@@ -18,8 +18,8 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 17;Lilo;"Super rare";Ambre;2;0
 18;Pikly;"Peu commune";Ambre;10;1
 19;"Jumba Jookiba";Rare;Ambre;9;0
-20;Nani;"Peu commune";Ambre;5;0
-21;Reuben;Rare;Ambre;0;0
+20;Nani;"Peu commune";Ambre;6;1
+21;Reuben;Rare;Ambre;1;0
 22;Pocahontas;Légendaire;Ambre;0;0
 23;Simba;"Peu commune";Ambre;10;2
 24;Bambi;"Super rare";Ambre;1;0
@@ -28,7 +28,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 27;Percy;Commune;Ambre;15;0
 28;"Tempête violente";"Super rare";Ambre;0;0
 29;"Akood et Emuti";Rare;Ambre;0;0
-30;"Maman te protégera";Commune;Ambre;16;1
+30;"Maman te protégera";Commune;Ambre;17;1
 31;"La sagesse du saule";"Peu commune";Ambre;10;0
 32;"Ohana signifie famille";Légendaire;Ambre;0;0
 33;"Boussole de John Smith";Rare;Ambre;7;0
@@ -60,7 +60,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 59;Pua;Commune;Améthyste;13;0
 60;Sven;"Super rare";Améthyste;0;0
 61;"Je voudrais un bonhomme de neige";Rare;Améthyste;5;0
-62;"Viens te battre !";Commune;Améthyste;15;0
+62;"Viens te battre !";Commune;Améthyste;16;0
 63;"Manier l'épée";Commune;Améthyste;14;2
 64;"L’air du vent";"Super rare";Améthyste;0;0
 65;"Collier de la mère";"Peu commune";Améthyste;11;1
@@ -68,7 +68,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 67;"Pot de miel";Commune;Améthyste;17;2
 68;"La Plante gelée";"Peu commune";Améthyste;12;0
 69;Mulan;"Super rare";Émeraude;1;0
-70;Stitch;Commune;Émeraude;14;0
+70;Stitch;Commune;Émeraude;15;0
 71;"Big Mama";"Peu commune";Émeraude;8;1
 72;Minnie;Commune;Émeraude;10;1
 73;Yao;Commune;Émeraude;15;2
@@ -97,7 +97,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 96;"Geler la Plante";Rare;Émeraude;5;0
 97;"L’éducation ou l’élimination";"Peu commune";Émeraude;6;0
 98;"Fort de neige";"Peu commune";Émeraude;10;1
-99;"Bâton bakora de Rafiki";"Peu commune";Émeraude;10;0
+99;"Bâton bakora de Rafiki";"Peu commune";Émeraude;11;0
 100;"Rétro-fusil à évolution";Rare;Émeraude;0;0
 101;Bélier;Rare;Émeraude;5;0
 102;"Réserve de chasse";Commune;Émeraude;16;2
@@ -112,7 +112,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 111;Liquidator;"Peu commune";Rubis;11;1
 112;"Elisa Maza";Rare;Rubis;3;0
 113;Iduna;Commune;Rubis;18;2
-114;Agnarr;Commune;Rubis;17;0
+114;Agnarr;Commune;Rubis;18;0
 115;"Sinister Mask";Commune;Rubis;14;1
 116;"Sinister Mask";Rare;Rubis;5;0
 117;Hercule;Commune;Rubis;14;1
@@ -135,8 +135,8 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 134;"Maison de comptage de Scrooge";"Peu commune";Rubis;8;0
 135;"Cimetière du Noël futur";Rare;Rubis;6;0
 136;"Château de la Bête";Commune;Rubis;14;0
-137;"Petit Gourou";"Peu commune";Saphir;12;0
-138;"Maman Gourou";Commune;Saphir;19;3
+137;"Petit Gourou";"Peu commune";Saphir;13;0
+138;"Maman Gourou";Commune;Saphir;20;3
 139;Porcinet;Commune;Saphir;15;2
 140;"Mickey Mouse";Commune;Saphir;13;1
 141;Minnie;Commune;Saphir;17;0
@@ -155,7 +155,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 154;Pat;Rare;Saphir;1;0
 155;Vaiana;Légendaire;Saphir;0;0
 156;Tamatoa;"Super rare";Saphir;6;0
-157;Jojo;Rare;Saphir;3;1
+157;Jojo;Rare;Saphir;4;1
 158;Belle;"Super rare";Saphir;0;0
 159;"Mickey Mouse";Rare;Saphir;0;0
 160;"Balthazar Picsou";Commune;Saphir;14;3
@@ -171,7 +171,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 170;"Piège caché";"Peu commune";Saphir;12;2
 171;Raiponce;Rare;Acier;1;0
 172;"Flagada Jones";"Peu commune";Acier;11;1
-173;"Prince Naveen";Commune;Acier;15;2
+173;"Prince Naveen";Commune;Acier;16;2
 174;"Myster Mask";Commune;Acier;9;0
 175;"Li Shang";Commune;Acier;15;2
 176;Gantu;"Peu commune";Acier;11;1

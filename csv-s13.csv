@@ -6,7 +6,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 5;"Coco Lapin";"Peu commune";Ambre;8;1
 6;"Celia Boa";"Peu commune";Ambre;12;2
 7;"Meilin Lee";"Peu commune";Ambre;11;0
-8;"Priya Mangal";Commune;Ambre;16;1
+8;"Priya Mangal";Commune;Ambre;17;1
 9;"Miriam Mendelsohn";Commune;Ambre;21;1
 10;Lilo;Commune;Ambre;18;0
 11;Kocoum;Commune;Ambre;16;1
@@ -36,7 +36,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 35;"Nobody Like U";Rare;Ambre;6;1
 36;"Bâton de Powhatan";"Peu commune";Ambre;10;1
 37;"Tour de Raiponce";"Peu commune";Ambre;12;0
-38;Ritournel;Commune;Améthyste;19;0
+38;Ritournel;Commune;Améthyste;20;0
 39;Maléfique;Commune;Améthyste;14;0
 40;"Winnie l'Ourson";Commune;Améthyste;17;2
 41;Panique;Commune;Améthyste;19;1
@@ -55,7 +55,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 54;Heihei;Rare;Améthyste;5;0
 55;Héra;"Peu commune";Améthyste;10;0
 56;"La Fée Clochette";"Peu commune";Améthyste;12;0
-57;Morph;"Peu commune";Améthyste;1;1
+57;Morph;"Peu commune";Améthyste;2;1
 58;"Peter Pan";Commune;Améthyste;13;0
 59;"Aladdin & Génie";"Super rare";"Améthyste, Émeraude";1;0
 60;"Peter Pan & La Fée Clochette";"Super rare";"Améthyste, Rubis";4;0
@@ -85,11 +85,11 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 84;Winifred;Commune;Émeraude;14;1
 85;Aladdin;Commune;Émeraude;13;1
 86;"Madame Mime";"Peu commune";Émeraude;12;0
-87;Minnie;Commune;Émeraude;13;0
+87;Minnie;Commune;Émeraude;14;0
 88;Kevin;"Peu commune";Émeraude;11;0
 89;"Peter Pan";Rare;Émeraude;6;0
 90;Rouky;"Peu commune";Émeraude;9;0
-91;Rosie;"Peu commune";Émeraude;9;0
+91;Rosie;"Peu commune";Émeraude;10;0
 92;"Dr Raidi Moudugenou";Rare;Émeraude;0;0
 93;"Mère Gothel";Commune;Émeraude;22;1
 94;"Rox & Rouky";Rare;Émeraude;1;0
@@ -98,7 +98,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 97;Mushu;Légendaire;Émeraude;0;0
 98;"Carl Fredricksen & Russell";Rare;"Émeraude, Rubis";6;2
 99;"Mickey Mouse & Minnie";Légendaire;"Émeraude, Saphir";0;0
-100;"Raiponce & Flynn Rider";Légendaire;"Émeraude, Acier";0;0
+100;"Raiponce & Flynn Rider";Légendaire;"Émeraude, Acier";1;0
 101;"Je dessèche une fleur";Rare;Émeraude;0;0
 102;"Attaque perforante";Commune;Émeraude;16;2
 103;"Déblaie-nous ta Bouh du plancher";"Peu commune";Émeraude;13;1
@@ -120,10 +120,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 119;"Sun Yee";"Peu commune";Rubis;11;0
 120;"Grand-mère Wu";Rare;Rubis;6;0
 121;"Roi Louie";Commune;Rubis;19;0
-122;"La Bête";Commune;Rubis;15;0
+122;"La Bête";Commune;Rubis;16;0
 123;"Léon Bogue";Rare;Rubis;1;0
 124;Donald;Commune;Rubis;18;0
-125;"Meilin Lee";Légendaire;Rubis;0;0
+125;"Meilin Lee";Légendaire;Rubis;1;0
 126;Tigrou;Rare;Rubis;2;0
 127;Bouh;Rare;Rubis;3;0
 128;Sulli;"Peu commune";Rubis;12;0
@@ -135,7 +135,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 134;"Rituel de la Lune Rouge";"Peu commune";Rubis;11;0
 135;"Alerte rouge";"Peu commune";Rubis;15;0
 136;Roar !;Commune;Rubis;22;1
-137;"Vision prophétique";"Peu commune";Rubis;9;1
+137;"Vision prophétique";"Peu commune";Rubis;10;1
 138;"Ce sera génial !";Commune;Rubis;13;3
 139;"Bonbonne de cris";"Peu commune";Rubis;11;2
 140;"Grappe de ballons";Rare;Rubis;6;0
@@ -157,7 +157,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 156;Hadès;"Peu commune";Saphir;9;0
 157;"Antonio Madrigal";"Peu commune";Saphir;11;0
 158;"Belle Marianne";Rare;Saphir;6;0
-159;"Robin des Bois";Commune;Saphir;15;0
+159;"Robin des Bois";Commune;Saphir;16;0
 160;Bouh;Rare;Saphir;4;0
 161;Pluto;Commune;Saphir;16;1
 162;"Charles Muntz";"Super rare";Saphir;4;1
@@ -170,7 +170,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 169;Sursaut;Commune;Saphir;16;0
 170;"Portail de la Porte du placard";"Super rare";Saphir;6;0
 171;"Invocateur d’encre de Hana";"Peu commune";Saphir;11;0
-172;"Bonbonne de rire";Rare;Saphir;3;0
+172;"Bonbonne de rire";Rare;Saphir;3;1
 173;"Collier traducteur";Rare;Saphir;9;0
 174;"Grand livre du miel";"Peu commune";Saphir;12;0
 175;"La Forêt des Rêves Bleus";"Peu commune";Saphir;12;0
@@ -196,7 +196,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 195;Maximus;Rare;Acier;6;1
 196;Omnidroïde;Rare;Acier;0;0
 197;"La Plante";"Super rare";Acier;5;0
-198;"Tremblez devant moi !";Commune;Acier;17;0
+198;"Tremblez devant moi !";Commune;Acier;18;0
 199;"Et brandissez vos oriflammes !";Commune;Acier;20;1
 200;"Regarde ce que tu as fait";"Peu commune";Acier;11;0
 201;"Elle m’a cassé le nez";"Peu commune";Acier;11;1
