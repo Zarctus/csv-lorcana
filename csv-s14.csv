@@ -19,7 +19,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 18;Lionheart;Rare;Ambre;0;0
 19;Aurore;Légendaire;Ambre;0;0
 20;Russell;Rare;Ambre;9;1
-21;"Miguel Rivera";Rare;Ambre;8;1
+21;"Miguel Rivera";Rare;Ambre;5;1
 22;Dingo;Rare;Ambre;8;1
 23;"Mickey Mouse";"Super rare";Ambre;0;1
 24;"Judy Hopps";Rare;Ambre;2;1
@@ -152,7 +152,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 151;"Honey Lemon";Commune;Saphir;22;2
 152;"Thomas O’Malley";"Super rare";Saphir;7;1
 153;Duchesse;Rare;Saphir;6;1
-154;"Judy Hopps";Rare;Saphir;0;1
+154;"Judy Hopps";Rare;Saphir;0;0
 155;Minnie;"Super rare";Saphir;2;0
 156;Ariel;Légendaire;Saphir;2;0
 157;Cendrillon;"Super rare";Saphir;0;0
@@ -204,7 +204,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 203;"Gare centrale";Commune;Acier;24;0
 204;"Industries Khan";Rare;Acier;9;1
 205;"Nick Wilde";Épique;Ambre;0;1
-206;"Judy Hopps";Épique;Ambre;0;2
+206;"Judy Hopps";Épique;Ambre;0;1
 207;"Guitare ancestrale";Épique;Ambre;0;1
 208;Dante;Épique;Améthyste;0;3
 209;"La Fée Clochette";Épique;Améthyste;0;0
