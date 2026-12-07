@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+"Invasion épineuse!",143,"Flagada Jones",Saphir,Commune,N
+"Invasion épineuse!",117,Splody,Rubis,Commune,N
+"Invasion épineuse!",32,"Si je ne t'avais pas",Ambre,Commune,N
+"Invasion épineuse!",85,Aladdin,Émeraude,Commune,N
+"Invasion épineuse!",58,"Peter Pan",Améthyste,Commune,N
+"Invasion épineuse!",192,Mulan,Acier,Commune,N
+"Invasion épineuse!",139,"Bonbonne de cris",Rubis,"Peu commune",N
+"Invasion épineuse!",68,"Aura protectrice",Améthyste,"Peu commune",N
+"Invasion épineuse!",106,"Mon livre d’aventure",Émeraude,"Peu commune",N
+"Invasion épineuse!",141,"Château de la Bête",Rubis,Rare,N
+"Invasion épineuse!",31,"Lilo & Stitch",Ambre,"Super rare",N
+"Invasion épineuse!",122,"La Bête",Rubis,Commune,Y
+
+Givresort,5,Tiana,Ambre,Commune,N
+Givresort,59,Pua,Améthyste,Commune,N
+Givresort,117,Hercule,Rubis,Commune,N
+Givresort,76,Piqueur,Émeraude,Commune,N
+Givresort,178,Donald,Acier,Commune,N
+Givresort,139,Porcinet,Saphir,Commune,N
+Givresort,86,Vixy,Émeraude,"Peu commune",N
+Givresort,176,Gantu,Acier,"Peu commune",N
+Givresort,149,"Poucinette Colvert",Saphir,"Peu commune",N
+Givresort,49,Génie,Améthyste,Rare,N
+Givresort,19,"Jumba Jookiba",Ambre,Rare,N
+Givresort,102,"Réserve de chasse",Émeraude,Commune,Y
+
 "Invasion épineuse!",159,"Robin des Bois",Saphir,Commune,N
 "Invasion épineuse!",122,"La Bête",Rubis,Commune,N
 "Invasion épineuse!",8,"Priya Mangal",Ambre,Commune,N
@@ -2572,30 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",169,"Nano-Sac amélioré",Saphir,Rare,N
 "Hyperia City",53,Goliath,Améthyste,Rare,N
 "Hyperia City",213,Baymax,Émeraude,Épique,Y
-
-"Hyperia City",109,Pepita,Rubis,Commune,N
-"Hyperia City",82,Horace,Émeraude,Commune,N
-"Hyperia City",37,"David Xanatos",Améthyste,Commune,N
-"Hyperia City",12,"Pat Junior",Ambre,Commune,N
-"Hyperia City",140,Baymax,Saphir,Commune,N
-"Hyperia City",174,Kit,Acier,Commune,N
-"Hyperia City",77,"Capitaine Crochet",Émeraude,"Peu commune",N
-"Hyperia City",48,Dante,Améthyste,"Peu commune",N
-"Hyperia City",184,"Seigneur Pélinore",Acier,"Peu commune",N
-"Hyperia City",44,"Mamá Coco",Améthyste,Rare,N
-"Hyperia City",152,"Thomas O’Malley",Saphir,"Super rare",N
-"Hyperia City",50,Brooklyn,Améthyste,"Peu commune",Y
-
-"Hyperia City",136,"Khan Stadium",Rubis,Commune,N
-"Hyperia City",74,Kit,Émeraude,Commune,N
-"Hyperia City",62,"Higitus Figitus",Améthyste,Commune,N
-"Hyperia City",5,Pat,Ambre,Commune,N
-"Hyperia City",141,"Roi Louie",Saphir,Commune,N
-"Hyperia City",176,Tiana,Acier,Commune,N
-"Hyperia City",135,"Royaume des ancêtres",Rubis,"Peu commune",N
-"Hyperia City",170,"Institut de Technologie",Saphir,"Peu commune",N
-"Hyperia City",68,"Chez Merlin, boutique et forge",Améthyste,"Peu commune",N
-"Hyperia City",152,"Thomas O’Malley",Saphir,"Super rare",N
-"Hyperia City",17,Powerline,Ambre,Légendaire,N
-"Hyperia City",36,Eurêka,Améthyste,"Peu commune",Y
 
