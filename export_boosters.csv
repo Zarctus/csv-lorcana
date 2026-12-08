@@ -1,4 +1,43 @@
 saison,number,nom,encre,rareté,is_foil
+"Hyperia City",13,"Monsieur Manchas",Ambre,Commune,N
+"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
+"Hyperia City",118,"Ernesto de la Cruz",Rubis,Commune,N
+"Hyperia City",91,Fred,Émeraude,Commune,N
+"Hyperia City",62,"Higitus Figitus",Améthyste,Commune,N
+"Hyperia City",199,"Livraison Khan Transport",Acier,Commune,N
+"Hyperia City",178,"Woolter le bélier & Jessie le bélier",Acier,"Peu commune",N
+"Hyperia City",6,"Miriam Mendelsohn",Ambre,"Peu commune",N
+"Hyperia City",117,"Héctor Rivera",Rubis,"Peu commune",N
+"Hyperia City",187,Marie,Acier,Rare,N
+"Hyperia City",125,Wasabi,Rubis,"Super rare",N
+"Hyperia City",124,Roxane,Rubis,Rare,Y
+
+Givresort,10,Cromeyer,Ambre,Commune,N
+Givresort,35,Nala,Améthyste,Commune,N
+Givresort,76,Piqueur,Émeraude,Commune,N
+Givresort,106,"Toros Bulba",Rubis,Commune,N
+Givresort,164,Distraction,Saphir,Commune,N
+Givresort,197,"La terreur qui corrige les erreurs",Acier,Commune,N
+Givresort,71,"Big Mama",Émeraude,"Peu commune",N
+Givresort,183,"Li Shang",Acier,"Peu commune",N
+Givresort,149,"Poucinette Colvert",Saphir,"Peu commune",N
+Givresort,121,Dingo,Rubis,Rare,N
+Givresort,53,Guimauve,Améthyste,Rare,N
+Givresort,205,Tiana,Ambre,Épique,Y
+
+"Hyperia City",33,"Bénédiction de Mamá Imelda",Ambre,Commune,N
+"Hyperia City",138,Cendrillon,Saphir,Commune,N
+"Hyperia City",132,"Photo de la famille Rivera",Rubis,Commune,N
+"Hyperia City",69,César,Émeraude,Commune,N
+"Hyperia City",60,"Tout le monde connaît Juanita",Améthyste,Commune,N
+"Hyperia City",179,Napoléon,Acier,Commune,N
+"Hyperia City",139,Wasabi,Saphir,"Peu commune",N
+"Hyperia City",75,Belle,Émeraude,"Peu commune",N
+"Hyperia City",47,"Ombre de Peter Pan",Améthyste,"Peu commune",N
+"Hyperia City",83,"Shere Khan",Émeraude,"Super rare",N
+"Hyperia City",56,Démona,Améthyste,"Super rare",N
+"Hyperia City",207,"Guitare ancestrale",Ambre,Épique,Y
+
 "Invasion épineuse!",154,Porcinet,Saphir,Commune,N
 "Invasion épineuse!",138,"Ce sera génial !",Rubis,Commune,N
 "Invasion épineuse!",21,"Bob Razowski",Ambre,Commune,N
@@ -2559,43 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",194,"Mister Big",Acier,"Super rare",N
 "Hyperia City",195,"Shere Khan",Acier,Légendaire,N
 "Hyperia City",179,Napoléon,Acier,Commune,Y
-
-"Hyperia City",123,"Meilin Lee",Rubis,Commune,N
-"Hyperia City",98,"Provocation désinvolte",Émeraude,Commune,N
-"Hyperia City",45,"La Fée Clochette",Améthyste,Commune,N
-"Hyperia City",12,"Pat Junior",Ambre,Commune,N
-"Hyperia City",161,"Doug Ramses",Saphir,Commune,N
-"Hyperia City",189,Koslov,Acier,Commune,N
-"Hyperia City",87,"Lester l’opossum",Émeraude,"Peu commune",N
-"Hyperia City",25,"Nick Wilde",Ambre,"Peu commune",N
-"Hyperia City",188,Baloo,Acier,"Peu commune",N
-"Hyperia City",121,"Héctor Rivera",Rubis,Rare,N
-"Hyperia City",14,"Nick Wilde",Ambre,"Super rare",N
-"Hyperia City",99,"Réaction chimique",Émeraude,"Peu commune",Y
-
-"Hyperia City",115,Peg,Rubis,Commune,N
-"Hyperia City",74,Kit,Émeraude,Commune,N
-"Hyperia City",35,"Owen Burnett",Améthyste,Commune,N
-"Hyperia City",1,"Fru Fru",Ambre,Commune,N
-"Hyperia City",163,"Tout semble auprès de lui très démodé",Saphir,Commune,N
-"Hyperia City",179,Napoléon,Acier,Commune,N
-"Hyperia City",30,"Never Gonna Let You Cry",Ambre,"Peu commune",N
-"Hyperia City",202,"Avion pirate",Acier,"Peu commune",N
-"Hyperia City",130,"Elle jette tant de sorts",Rubis,"Peu commune",N
-"Hyperia City",20,Russell,Ambre,Rare,N
-"Hyperia City",168,"Heaume à longue-vue",Saphir,Rare,N
-"Hyperia City",199,"Livraison Khan Transport",Acier,Commune,Y
-
-"Hyperia City",104,"Abby Park",Rubis,Commune,N
-"Hyperia City",91,Fred,Émeraude,Commune,N
-"Hyperia City",61,"Malice de Mime",Améthyste,Commune,N
-"Hyperia City",9,"Judy Hopps",Ambre,Commune,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
-"Hyperia City",181,"Seigneur Kay",Acier,Commune,N
-"Hyperia City",40,Pepita,Améthyste,"Peu commune",N
-"Hyperia City",184,"Seigneur Pélinore",Acier,"Peu commune",N
-"Hyperia City",8,Yax,Ambre,"Peu commune",N
-"Hyperia City",159,Bellwether,Saphir,Rare,N
-"Hyperia City",24,"Judy Hopps",Ambre,Rare,N
-"Hyperia City",200,"Je travaillerai sans trêve",Acier,Rare,Y
 
