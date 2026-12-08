@@ -6,11 +6,11 @@
 
 
 **Quelques liens aléatoires / Some random links**
-- *[Lorcana - Lueurs dans les Profondeurs - 3x Émilie Frappe 80/204 - Peu commune - ID=2269](https://www.vinted.fr/items/7544835210-lorcana-lueurs-dans-les-profondeurs-3x-emilie-frappe-80204-peu-commune-id2269)*
-- *[Lorcana - La Mer Azurite - 4x Monsieur Arrow 182/204 - Commune - ID=1381](https://www.vinted.fr/items/7017766403-lorcana-la-mer-azurite-4x-monsieur-arrow-182204-commune-id1381)*
-- *[Lorcana - Hyperia City - Max Dingo 229/204 - Enchantée Foil - ID=3494](https://www.vinted.fr/items/10431810251-lorcana-hyperia-city-max-dingo-229204-enchantee-foil-id3494)*
-- *[Lorcana - Givresort - 4x Cromeyer 10/204 - Commune - ID=2473](https://www.vinted.fr/items/11055784072-lorcana-givresort-4x-cromeyer-10204-commune-id2473)*
-- *[Lorcana - Fabuleux - 4x Pégase 84/204 - Commune - ID=2020](https://www.vinted.fr/items/10950092572-lorcana-fabuleux-4x-pegase-84204-commune-id2020)*
+- *[Lorcana - Givresort - 2x La Sagesse Du Saule 31/204 - Peu commune - ID=2494](https://www.vinted.fr/items/8249653393-lorcana-givresort-2x-la-sagesse-du-saule-31204-peu-commune-id2494)*
+- *[Lorcana - L'Ascension des Floodborn - 3x Peignons Les Roses En Rouge 30/204 - Commune - ID=246](https://www.vinted.fr/items/6232933778-lorcana-lascension-des-floodborn-3x-peignons-les-roses-en-rouge-30204-commune-id246)*
+- *[Lorcana - Hyperia City - 2x Wasabi 125/204 - Super rare - ID=3390](https://www.vinted.fr/items/10937303968-lorcana-hyperia-city-2x-wasabi-125204-super-rare-id3390)*
+- *[Lorcana - Hyperia City - Ariel 156/204 - Légendaire - ID=3421](https://www.vinted.fr/items/10412972816-lorcana-hyperia-city-ariel-156204-legendaire-id3421)*
+- *[Lorcana - Le retour d'Ursula - Triton 159/204 - Rare Foil - ID=850](https://www.vinted.fr/items/6116825839-lorcana-le-retour-dursula-triton-159204-rare-foil-id850)*
 
 
 **🔎 Recherches Lorcana par rareté / Search Lorcana by rarity**
@@ -44,20 +44,6 @@
 
 **🔎 Recherches Lorcana Foils uniquement / Search Lorcana Foils only**
 - *[#Lynadry_FOIL](https://www.vinted.fr/catalog?search_text=%23Lynadry_FOIL)*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <!-- BOOSTER_STATS_START -->
@@ -232,17 +218,3 @@
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
 <!-- BOOSTER_STATS_END -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
