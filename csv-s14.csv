@@ -1,6 +1,6 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 1;"Fru Fru";Commune;Ambre;21;2
-2;Abuelita;Commune;Ambre;23;0
+2;Abuelita;Commune;Ambre;24;0
 3;"Max Dingo";"Peu commune";Ambre;14;1
 4;Gazelle;Commune;Ambre;23;2
 5;Pat;Commune;Ambre;23;1
@@ -13,7 +13,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 12;"Pat Junior";Commune;Ambre;22;2
 13;"Monsieur Manchas";Commune;Ambre;23;0
 14;"Nick Wilde";"Super rare";Ambre;0;0
-15;Clawhauser;"Peu commune";Ambre;14;0
+15;Clawhauser;"Peu commune";Ambre;15;0
 16;"Elisa Maza";"Peu commune";Ambre;8;0
 17;Powerline;Légendaire;Ambre;5;2
 18;Lionheart;Rare;Ambre;0;0
@@ -35,7 +35,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 34;"Autorité portuaire";"Peu commune";Ambre;16;0
 35;"Owen Burnett";Commune;Améthyste;20;2
 36;Eurêka;"Peu commune";Améthyste;15;3
-37;"David Xanatos";Commune;Améthyste;21;1
+37;"David Xanatos";Commune;Améthyste;22;1
 38;Lexington;Commune;Améthyste;24;2
 39;Merlin;Commune;Améthyste;21;0
 40;Pepita;"Peu commune";Améthyste;17;0
@@ -65,7 +65,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 64;"Magnifique, merveilleuse";"Peu commune";Améthyste;12;0
 65;"Inspiration créative";Rare;Améthyste;8;2
 66;"Baguette de Merlin";"Peu commune";Améthyste;15;0
-67;"Roller Invocateur d’Encre";Rare;Améthyste;7;0
+67;"Roller Invocateur d’Encre";Rare;Améthyste;8;0
 68;"Chez Merlin, boutique et forge";"Peu commune";Améthyste;17;0
 69;César;Commune;Émeraude;21;1
 70;"Don Carnage";Commune;Émeraude;20;2
@@ -80,7 +80,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 79;Lady;"Peu commune";Émeraude;17;1
 80;"Rebecca Cunningham";Commune;Émeraude;21;0
 81;"Shere Khan";"Peu commune";Émeraude;18;1
-82;Horace;Commune;Émeraude;21;4
+82;Horace;Commune;Émeraude;22;4
 83;"Shere Khan";"Super rare";Émeraude;9;1
 84;"Bobby Zimmeruski";"Super rare";Émeraude;7;0
 85;Baymax;Rare;Émeraude;7;0
@@ -107,10 +107,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 106;"Héctor Rivera";Légendaire;Rubis;6;0
 107;Yama;"Peu commune";Rubis;16;0
 108;"Abigail Callaghan";Commune;Rubis;21;1
-109;Pepita;Commune;Rubis;21;1
+109;Pepita;Commune;Rubis;22;1
 110;Donald;Commune;Rubis;22;2
 111;Dingo;Commune;Rubis;23;1
-112;"Tadashi Hamada";"Peu commune";Rubis;15;1
+112;"Tadashi Hamada";"Peu commune";Rubis;16;1
 113;"Cruella d'Enfer";Commune;Rubis;23;0
 114;Jasper;"Peu commune";Rubis;15;2
 115;Peg;Commune;Rubis;20;3
@@ -149,7 +149,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 148;Priscilla;Rare;Saphir;7;2
 149;Daisy;Commune;Saphir;22;2
 150;"Hiro Hamada";Commune;Saphir;22;1
-151;"Honey Lemon";Commune;Saphir;22;2
+151;"Honey Lemon";Commune;Saphir;23;2
 152;"Thomas O’Malley";"Super rare";Saphir;7;1
 153;Duchesse;Rare;Saphir;6;1
 154;"Judy Hopps";Rare;Saphir;0;0
@@ -159,7 +159,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 158;Baymax;Légendaire;Saphir;7;0
 159;Bellwether;Rare;Saphir;9;0
 160;Clarabelle;"Peu commune";Saphir;13;0
-161;"Doug Ramses";Commune;Saphir;20;2
+161;"Doug Ramses";Commune;Saphir;20;3
 162;"La fin de l’obscurantisme";Rare;Saphir;8;2
 163;"Tout semble auprès de lui très démodé";Commune;Saphir;21;0
 164;"Recherche intensive";Rare;Saphir;7;2
@@ -174,9 +174,9 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 173;"Edgar Balthazar";Commune;Acier;22;1
 174;Kit;Commune;Acier;21;2
 175;Tic-Tac;"Peu commune";Acier;17;0
-176;Tiana;Commune;Acier;22;0
+176;Tiana;Commune;Acier;23;0
 177;Raya;Rare;Acier;7;0
-178;"Woolter le bélier & Jessie le bélier";"Peu commune";Acier;4;0
+178;"Woolter le bélier & Jessie le bélier";"Peu commune";Acier;5;0
 179;Napoléon;Commune;Acier;24;2
 180;Turbo;Commune;Acier;22;2
 181;"Seigneur Kay";Commune;Acier;19;1
@@ -198,7 +198,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 197;"Joute équestre";Rare;Acier;5;0
 198;"Explosion d’encre";Commune;Acier;23;2
 199;"Livraison Khan Transport";Commune;Acier;18;3
-200;"Je travaillerai sans trêve";Rare;Acier;5;1
+200;"Je travaillerai sans trêve";Rare;Acier;6;1
 201;"Express d’Hyperia City";"Peu commune";Acier;14;0
 202;"Avion pirate";"Peu commune";Acier;16;1
 203;"Gare centrale";Commune;Acier;24;0

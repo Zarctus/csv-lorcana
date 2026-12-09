@@ -2,7 +2,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 1;Woody;Rare;Ambre;3;0
 2;"Ming Lee";Rare;Ambre;5;0
 3;"Isabela Madrigal";Commune;Ambre;20;0
-4;"Tyler Nguyen-Baker";Commune;Ambre;14;1
+4;"Tyler Nguyen-Baker";Commune;Ambre;15;1
 5;"Coco Lapin";"Peu commune";Ambre;8;1
 6;"Celia Boa";"Peu commune";Ambre;12;2
 7;"Meilin Lee";"Peu commune";Ambre;11;0
@@ -31,13 +31,13 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 30;"La famille Madrigal";Rare;"Ambre, Saphir";7;0
 31;"Lilo & Stitch";"Super rare";"Ambre, Acier";1;1
 32;"Si je ne t'avais pas";Commune;Ambre;14;2
-33;"I'm Never Not by Your Side";"Peu commune";Ambre;12;0
+33;"I'm Never Not by Your Side";"Peu commune";Ambre;13;0
 34;"Les filles, regroupage !";Commune;Ambre;20;0
 35;"Nobody Like U";Rare;Ambre;6;1
 36;"Bâton de Powhatan";"Peu commune";Ambre;10;1
 37;"Tour de Raiponce";"Peu commune";Ambre;12;0
 38;Ritournel;Commune;Améthyste;20;0
-39;Maléfique;Commune;Améthyste;14;0
+39;Maléfique;Commune;Améthyste;15;0
 40;"Winnie l'Ourson";Commune;Améthyste;17;2
 41;Panique;Commune;Améthyste;19;1
 42;Lumpy;"Peu commune";Améthyste;14;0
@@ -60,7 +60,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 59;"Aladdin & Génie";"Super rare";"Améthyste, Émeraude";1;0
 60;"Peter Pan & La Fée Clochette";"Super rare";"Améthyste, Rubis";4;0
 61;Jean-Christophe;Légendaire;"Améthyste, Saphir";3;0
-62;"Winnie l'Ourson & Porcinet";"Super rare";"Améthyste, Saphir";5;0
+62;"Winnie l'Ourson & Porcinet";"Super rare";"Améthyste, Saphir";5;1
 63;"Maléfique & Diablo";Rare;"Améthyste, Acier";3;0
 64;"Enfile tes gants";Commune;Améthyste;18;0
 65;"Deux trois bons amis";Rare;Améthyste;6;0
@@ -70,7 +70,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 69;"Échapper de justesse";Commune;Améthyste;20;0
 70;"Bulbe brisé";"Peu commune";Améthyste;12;1
 71;"Bâton magique mellifique";Rare;Améthyste;4;1
-72;"Source de la Plante";"Super rare";Améthyste;2;0
+72;"Source de la Plante";"Super rare";Améthyste;3;0
 73;"Cercle de pierres";Rare;Améthyste;3;1
 74;"Carl Fredricksen";"Peu commune";Émeraude;13;0
 75;"Ellie Fredricksen";Commune;Émeraude;18;0
@@ -82,7 +82,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 81;Rox;"Peu commune";Émeraude;1;0
 82;Russell;Commune;Émeraude;22;1
 83;"Petit Gourou";"Peu commune";Émeraude;10;0
-84;Winifred;Commune;Émeraude;14;1
+84;Winifred;Commune;Émeraude;15;1
 85;Aladdin;Commune;Émeraude;14;1
 86;"Madame Mime";"Peu commune";Émeraude;12;0
 87;Minnie;Commune;Émeraude;14;0
@@ -114,7 +114,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 113;"Carl Fredricksen";"Super rare";Rubis;6;0
 114;"Flèche Parr";Commune;Rubis;13;0
 115;Gaston;Commune;Rubis;18;0
-116;"Colonel Hathi";Commune;Rubis;16;1
+116;"Colonel Hathi";Commune;Rubis;17;1
 117;Splody;Commune;Rubis;13;1
 118;Pacha;"Peu commune";Rubis;11;2
 119;"Sun Yee";"Peu commune";Rubis;11;0
@@ -146,7 +146,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 145;Germaine;Commune;Saphir;20;2
 146;Merlin;Rare;Saphir;4;0
 147;Poker-Naze;Légendaire;Saphir;4;1
-148;Belle;Commune;Saphir;14;0
+148;Belle;Commune;Saphir;15;0
 149;"Ellie Fredricksen";Commune;Saphir;19;1
 150;"Madame Hasagawa";"Peu commune";Saphir;11;0
 151;Alpha;Rare;Saphir;9;2
@@ -163,13 +163,13 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 162;"Charles Muntz";"Super rare";Saphir;4;1
 163;"Henri J. Waternousse III";Rare;Saphir;6;0
 164;Bourriquet;"Peu commune";Saphir;8;0
-165;"Myster Mask & Flagada Jones";"Super rare";"Saphir, Acier";2;0
+165;"Myster Mask & Flagada Jones";"Super rare";"Saphir, Acier";3;0
 166;"Afflux d’énergie";"Peu commune";Saphir;12;1
 167;"Recherche ciblée";Commune;Saphir;19;1
 168;"En route et sauve qui peut !";Commune;Saphir;18;0
 169;Sursaut;Commune;Saphir;16;0
 170;"Portail de la Porte du placard";"Super rare";Saphir;6;0
-171;"Invocateur d’encre de Hana";"Peu commune";Saphir;11;0
+171;"Invocateur d’encre de Hana";"Peu commune";Saphir;12;0
 172;"Bonbonne de rire";Rare;Saphir;3;1
 173;"Collier traducteur";Rare;Saphir;9;0
 174;"Grand livre du miel";"Peu commune";Saphir;12;0
@@ -181,7 +181,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 180;Stitch;Commune;Acier;16;0
 181;"Shérif de Nottingham";Commune;Acier;18;0
 182;Mata;Commune;Acier;18;1
-183;"Violette Parr";Commune;Acier;16;0
+183;"Violette Parr";Commune;Acier;17;0
 184;"Dr Hämsterviel";"Peu commune";Acier;16;0
 185;"Maître Hibou";Commune;Acier;17;1
 186;Mégavolt;"Peu commune";Acier;10;0
@@ -199,7 +199,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 198;"Tremblez devant moi !";Commune;Acier;18;0
 199;"Et brandissez vos oriflammes !";Commune;Acier;20;1
 200;"Regarde ce que tu as fait";"Peu commune";Acier;11;0
-201;"Elle m’a cassé le nez";"Peu commune";Acier;11;1
+201;"Elle m’a cassé le nez";"Peu commune";Acier;12;1
 202;"Invasion épineuse !";Rare;Acier;6;0
 203;Tempête;Rare;Acier;3;1
 204;"Armure délaissée";"Peu commune";Acier;9;0
