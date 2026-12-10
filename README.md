@@ -56,6 +56,7 @@
 
 
 
+
 <!-- BOOSTER_STATS_START -->
 ### 📊 Booster Opening Stats
 
@@ -71,29 +72,29 @@
 | Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 0 | 0% |
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
-#### Set 10  |  185 boosters
+#### Set 10  |  186 boosters
 | Rarity | Icon | Normal | % Norm | Foil | % Foil |
 |--------|------|--------|--------|------|--------|
-| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1110 | 100% | 92 | 49.73% |
-| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 555 | 100% | 40 | 21.62% |
-| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 250 | 67.57% | 26 | 14.05% |
-| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 90 | 24.32% | 8 | 4.32% |
-| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 12 | 6.49% |
-| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 30 | 8.11% | 5 | 2.7% |
+| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1116 | 100% | 93 | 50% |
+| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 558 | 100% | 40 | 21.51% |
+| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 252 | 67.74% | 26 | 13.98% |
+| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 90 | 24.19% | 8 | 4.3% |
+| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 12 | 6.45% |
+| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 30 | 8.06% | 5 | 2.69% |
 | Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 2 | 1.08% |
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
-#### Set 11  |  186 boosters
+#### Set 11  |  187 boosters
 | Rarity | Icon | Normal | % Norm | Foil | % Foil |
 |--------|------|--------|--------|------|--------|
-| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1116 | 100% | 90 | 48.39% |
-| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 558 | 100% | 42 | 22.58% |
-| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 255 | 68.55% | 24 | 12.9% |
-| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 32 | 8.6% | 4 | 2.15% |
-| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 85 | 22.85% | 11 | 5.91% |
-| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 13 | 6.99% |
-| Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 1 | 0.54% |
-| Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 1 | 0.54% |
+| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1122 | 100% | 91 | 48.66% |
+| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 561 | 100% | 42 | 22.46% |
+| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 257 | 68.72% | 24 | 12.83% |
+| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 32 | 8.56% | 4 | 2.14% |
+| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 85 | 22.73% | 11 | 5.88% |
+| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 13 | 6.95% |
+| Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 1 | 0.53% |
+| Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 1 | 0.53% |
 
 #### Set 12  |  177 boosters
 | Rarity | Icon | Normal | % Norm | Foil | % Foil |
@@ -228,6 +229,7 @@
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
 <!-- BOOSTER_STATS_END -->
+
 
 
 

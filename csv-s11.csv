@@ -2,7 +2,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 1;Thomas;Commune;Ambre;17;0
 2;Lilo;Commune;Ambre;12;2
 3;Doudou;"Peu commune";Ambre;11;1
-4;Pumbaa;Commune;Ambre;14;1
+4;Pumbaa;Commune;Ambre;15;1
 5;Tiana;Commune;Ambre;15;0
 6;Nakoma;Commune;Ambre;17;1
 7;Stitch;Rare;Ambre;0;0
@@ -16,7 +16,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 15;"John Smith";"Peu commune";Ambre;10;0
 16;Timon;Rare;Ambre;2;0
 17;Lilo;"Super rare";Ambre;2;0
-18;Pikly;"Peu commune";Ambre;10;1
+18;Pikly;"Peu commune";Ambre;11;1
 19;"Jumba Jookiba";Rare;Ambre;10;0
 20;Nani;"Peu commune";Ambre;2;1
 21;Reuben;Rare;Ambre;1;0
@@ -33,7 +33,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 32;"Ohana signifie famille";Légendaire;Ambre;0;0
 33;"Boussole de John Smith";Rare;Ambre;7;0
 34;Zootopie;Commune;Ambre;17;0
-35;Nala;Commune;Améthyste;18;0
+35;Nala;Commune;Améthyste;19;0
 36;Alice;"Peu commune";Améthyste;10;0
 37;Tigrou;Commune;Améthyste;15;2
 38;"Fraîcheneige von Frimas";Commune;Améthyste;15;0
@@ -76,11 +76,11 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 75;Ling;Rare;Émeraude;5;0
 76;Piqueur;Commune;Émeraude;17;2
 77;Chernabog;"Super rare";Émeraude;0;0
-78;Dinky;Commune;Émeraude;11;1
+78;Dinky;Commune;Émeraude;12;1
 79;Sigmund;Rare;Émeraude;7;0
 80;Twist;Commune;Émeraude;18;1
 81;Aladdin;Commune;Émeraude;17;0
-82;Mushu;"Peu commune";Émeraude;11;1
+82;Mushu;"Peu commune";Émeraude;12;1
 83;Dingo;"Super rare";Émeraude;4;0
 84;Rouky;Rare;Émeraude;3;0
 85;Rouky;Commune;Émeraude;14;0
@@ -126,20 +126,20 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 125;Elsa;"Peu commune";Rubis;10;0
 126;"Willie le géant";Rare;Rubis;4;0
 127;"La revanche de Nani";"Super rare";Rubis;3;0
-128;"Plus puissant que les ouragans";Commune;Rubis;17;0
+128;"Plus puissant que les ouragans";Commune;Rubis;17;1
 129;"Vers notre champ de bataille";Commune;Rubis;14;1
-130;"Le prix de la liberté";Rare;Rubis;4;0
+130;"Le prix de la liberté";Rare;Rubis;5;0
 131;"À vos flèches";"Peu commune";Rubis;8;0
 132;"Tombe solitaire";"Peu commune";Rubis;10;1
 133;"Luth de Kristoff";Rare;Rubis;7;0
 134;"Maison de comptage de Scrooge";"Peu commune";Rubis;8;0
 135;"Cimetière du Noël futur";Rare;Rubis;6;0
-136;"Château de la Bête";Commune;Rubis;14;0
+136;"Château de la Bête";Commune;Rubis;15;0
 137;"Petit Gourou";"Peu commune";Saphir;13;0
 138;"Maman Gourou";Commune;Saphir;20;3
 139;Porcinet;Commune;Saphir;16;2
 140;"Mickey Mouse";Commune;Saphir;13;1
-141;Minnie;Commune;Saphir;17;0
+141;Minnie;Commune;Saphir;18;0
 142;Sina;Commune;Saphir;14;0
 143;"Cuicui Bourbifoot";Commune;Saphir;16;1
 144;Daisy;"Peu commune";Saphir;10;0
@@ -167,13 +167,13 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 166;"Fumée bleue";Commune;Saphir;15;1
 167;"Béquille de Tiny Tim";Commune;Saphir;15;0
 168;"Fauteuils de Myster Mask";Rare;Saphir;6;0
-169;"Appareil à gaz de Myster Mask";"Peu commune";Saphir;9;1
+169;"Appareil à gaz de Myster Mask";"Peu commune";Saphir;10;1
 170;"Piège caché";"Peu commune";Saphir;12;2
-171;Raiponce;Rare;Acier;1;0
+171;Raiponce;Rare;Acier;2;0
 172;"Flagada Jones";"Peu commune";Acier;11;1
 173;"Prince Naveen";Commune;Acier;16;2
 174;"Myster Mask";Commune;Acier;9;0
-175;"Li Shang";Commune;Acier;15;2
+175;"Li Shang";Commune;Acier;16;2
 176;Gantu;"Peu commune";Acier;12;1
 177;"Flagada Jones";Commune;Acier;11;1
 178;Donald;Commune;Acier;17;1

@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+"Lueurs dans les Profondeurs",176,Francine,Acier,Commune,N
+"Lueurs dans les Profondeurs",6,Rajah,Ambre,Commune,N
+"Lueurs dans les Profondeurs",69,Baloo,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",107,Raksha,Rubis,Commune,N
+"Lueurs dans les Profondeurs",39,"Soldats ressuscités",Améthyste,Commune,N
+"Lueurs dans les Profondeurs",138,Tirelire,Saphir,Commune,N
+"Lueurs dans les Profondeurs",104,Arès,Rubis,"Peu commune",N
+"Lueurs dans les Profondeurs",68,"Le grand Illuminarium",Améthyste,"Peu commune",N
+"Lueurs dans les Profondeurs",26,"Rechercher des indices",Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",86,Mégara,Émeraude,Rare,N
+"Lueurs dans les Profondeurs",35,Minnie,Améthyste,Rare,N
+"Lueurs dans les Profondeurs",39,"Soldats ressuscités",Améthyste,Commune,Y
+
+Givresort,4,Pumbaa,Ambre,Commune,N
+Givresort,35,Nala,Améthyste,Commune,N
+Givresort,136,"Château de la Bête",Rubis,Commune,N
+Givresort,78,Dinky,Émeraude,Commune,N
+Givresort,141,Minnie,Saphir,Commune,N
+Givresort,175,"Li Shang",Acier,Commune,N
+Givresort,18,Pikly,Ambre,"Peu commune",N
+Givresort,82,Mushu,Émeraude,"Peu commune",N
+Givresort,169,"Appareil à gaz de Myster Mask",Saphir,"Peu commune",N
+Givresort,171,Raiponce,Acier,Rare,N
+Givresort,130,"Le prix de la liberté",Rubis,Rare,N
+Givresort,128,"Plus puissant que les ouragans",Rubis,Commune,Y
+
 "Invasion épineuse!",148,Belle,Saphir,Commune,N
 "Invasion épineuse!",116,"Colonel Hathi",Rubis,Commune,N
 "Invasion épineuse!",4,"Tyler Nguyen-Baker",Ambre,Commune,N
@@ -2572,30 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",131,"Je vais devoir m’en aller",Rubis,Rare,N
 "Hyperia City",88,"Don Carnage",Émeraude,"Super rare",N
 "Hyperia City",51,"Mamá Imelda",Améthyste,Rare,Y
-
-"Hyperia City",132,"Photo de la famille Rivera",Rubis,Commune,N
-"Hyperia City",80,"Rebecca Cunningham",Émeraude,Commune,N
-"Hyperia City",39,Merlin,Améthyste,Commune,N
-"Hyperia City",32,"Pile d’enceintes",Ambre,Commune,N
-"Hyperia City",143,"Amélie & Amélia",Saphir,Commune,N
-"Hyperia City",203,"Gare centrale",Acier,Commune,N
-"Hyperia City",81,"Shere Khan",Émeraude,"Peu commune",N
-"Hyperia City",30,"Never Gonna Let You Cry",Ambre,"Peu commune",N
-"Hyperia City",202,"Avion pirate",Acier,"Peu commune",N
-"Hyperia City",122,Clochard,Rubis,Rare,N
-"Hyperia City",156,Ariel,Saphir,Légendaire,N
-"Hyperia City",94,"Largage aérien",Émeraude,Commune,Y
-
-"Hyperia City",118,"Ernesto de la Cruz",Rubis,Commune,N
-"Hyperia City",92,Minnie,Émeraude,Commune,N
-"Hyperia City",38,Lexington,Améthyste,Commune,N
-"Hyperia City",1,"Fru Fru",Ambre,Commune,N
-"Hyperia City",163,"Tout semble auprès de lui très démodé",Saphir,Commune,N
-"Hyperia City",189,Koslov,Acier,Commune,N
-"Hyperia City",71,"Hiro Hamada",Émeraude,"Peu commune",N
-"Hyperia City",40,Pepita,Améthyste,"Peu commune",N
-"Hyperia City",183,"Chef Bogo",Acier,"Peu commune",N
-"Hyperia City",51,"Mamá Imelda",Améthyste,Rare,N
-"Hyperia City",83,"Shere Khan",Émeraude,"Super rare",N
-"Hyperia City",217,Daisy,Saphir,Épique,Y
 
