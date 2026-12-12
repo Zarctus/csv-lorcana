@@ -1,5 +1,5 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
-0;"Bruno Madrigal";"Super rare";Améthyste;10;0
+0;"Bruno Madrigal";"Super rare";Améthyste;11;0
 1;"La Reine";Rare;Ambre;8;0
 2;Pongo;"Super rare";Ambre;6;0
 3;Stitch;"Super rare";Ambre;6;0
@@ -11,7 +11,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 9;Stitch;Commune;Ambre;25;2
 10;Mulan;Commune;Ambre;25;2
 11;Daisy;Commune;Ambre;22;3
-12;"La Fée Clochette";"Peu commune";Ambre;13;1
+12;"La Fée Clochette";"Peu commune";Ambre;14;1
 13;"Mickey Mouse";"Peu commune";Ambre;20;1
 14;Pluto;Rare;Ambre;8;0
 15;Ariel;Rare;Ambre;10;0
@@ -20,7 +20,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 18;"Julieta Madrigal";"Peu commune";Ambre;18;0
 19;Cendrillon;"Peu commune";Ambre;16;0
 20;Vaiana;Rare;Ambre;7;0
-21;Pluto;Commune;Ambre;27;1
+21;Pluto;Commune;Ambre;28;1
 22;Ursula;Commune;Ambre;25;2
 23;"La Reine de Cœur";"Peu commune";Ambre;18;0
 24;Stitch;Légendaire;Ambre;0;0
@@ -40,7 +40,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 38;Jafar;Rare;Améthyste;10;0
 39;Belle;Commune;Améthyste;20;1
 40;Belle;"Super rare";Améthyste;0;0
-41;"Winnie l'ourson";Commune;Améthyste;25;3
+41;"Winnie l'ourson";Commune;Améthyste;26;3
 42;"Ombre de Peter Pan";"Super rare";Améthyste;7;0
 43;Elsa;Légendaire;Améthyste;0;0
 44;Ursula;"Super rare";Améthyste;5;0
@@ -101,7 +101,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 99;"N'écoute que Moi";"Peu commune";Émeraude;16;0
 100;"Canne à pêche familiale";Rare;Émeraude;12;0
 101;"Contrat signé";"Peu commune";Émeraude;15;0
-102;"La crique cachée";Commune;Émeraude;25;2
+102;"La crique cachée";Commune;Émeraude;26;2
 103;"Le Fou";"Peu commune";Rubis;16;0
 104;"Shere Khan";Rare;Rubis;7;0
 105;Simba;Rare;Rubis;10;0
@@ -124,7 +124,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 122;"Gardes cartes";"Peu commune";Rubis;19;3
 123;"La Reine de Cœur";Commune;Rubis;26;1
 124;Raiponce;Commune;Rubis;30;0
-125;Mulan;Commune;Rubis;22;1
+125;Mulan;Commune;Rubis;23;1
 126;Mulan;"Super rare";Rubis;0;0
 127;Raya;Commune;Rubis;27;2
 128;"Sergent Tibs";Commune;Rubis;23;3
@@ -135,11 +135,11 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 133;"Un roi incontesté";"Peu commune";Rubis;16;0
 134;"Médaillons Lestés";"Peu commune";Rubis;16;0
 135;"Clochette du dîner";Rare;Rubis;9;1
-136;Agrabah;Commune;Rubis;26;4
+136;Agrabah;Commune;Rubis;26;5
 137;Anna;Rare;Saphir;9;2
 138;Riri;Rare;Saphir;11;0
 139;Fifi;"Peu commune";Saphir;18;2
-140;Loulou;Commune;Saphir;26;3
+140;Loulou;Commune;Saphir;27;3
 141;Alice;Rare;Saphir;10;0
 142;Mulan;"Super rare";Saphir;5;0
 143;"Cruella d'Enfer";Légendaire;Saphir;0;0
@@ -169,7 +169,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 167;"Gyroscope lumineux";"Peu commune";Saphir;18;1
 168;"Le Cœur de Te Fiti";Rare;Saphir;8;0
 169;"Panier de Noix de Coco";Commune;Saphir;26;1
-170;Motunui;"Peu commune";Saphir;17;3
+170;Motunui;"Peu commune";Saphir;18;3
 171;Philoctète;Rare;Acier;11;0
 172;"Mickey Mouse";"Super rare";Acier;4;0
 173;Nala;Rare;Acier;1;0
@@ -178,7 +178,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 176;"Petit Jean";"Peu commune";Acier;20;1
 177;"Robin des Bois";Légendaire;Acier;0;0
 178;Jasmine;Rare;Acier;3;0
-179;Tiana;Commune;Acier;23;0
+179;Tiana;Commune;Acier;24;0
 180;Benja;Commune;Acier;25;0
 181;Jafar;Commune;Acier;21;1
 182;"Prince Naveen";Commune;Acier;28;4
@@ -189,7 +189,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 187;Lawrence;"Peu commune";Acier;21;1
 188;"La Fée Clochette";"Super rare";Acier;5;0
 189;"La Fée Clochette";Commune;Acier;31;2
-190;"Capitaine Crochet";Rare;Acier;9;0
+190;"Capitaine Crochet";Rare;Acier;10;0
 191;Hercule;Commune;Acier;27;2
 192;"John Silver";Rare;Acier;10;0
 193;"Li Shang";"Peu commune";Acier;17;2
@@ -198,7 +198,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 196;Ariel;Commune;Acier;28;0
 197;"Il me reste un espoir";Rare;Acier;5;0
 198;"Fracasser !";"Peu commune";Acier;14;1
-199;"Ils cassent en deux comme je veux";"Peu commune";Acier;15;1
+199;"Ils cassent en deux comme je veux";"Peu commune";Acier;16;1
 200;"Allumez les Mêches !";Commune;Acier;21;1
 201;"Plus ardent que le feu des volcans";Rare;Acier;0;0
 202;"Tous avec moi !";"Peu commune";Acier;16;0

@@ -1,4 +1,43 @@
 saison,number,nom,encre,rareté,is_foil
+Fabuleux,21,Pluto,Ambre,Commune,N
+Fabuleux,41,"Winnie l'ourson",Améthyste,Commune,N
+Fabuleux,102,"La crique cachée",Émeraude,Commune,N
+Fabuleux,125,Mulan,Rubis,Commune,N
+Fabuleux,179,Tiana,Acier,Commune,N
+Fabuleux,140,Loulou,Saphir,Commune,N
+Fabuleux,12,"La Fée Clochette",Ambre,"Peu commune",N
+Fabuleux,199,"Ils cassent en deux comme je veux",Acier,"Peu commune",N
+Fabuleux,170,Motunui,Saphir,"Peu commune",N
+Fabuleux,190,"Capitaine Crochet",Acier,Rare,N
+Fabuleux,0,"Bruno Madrigal",Améthyste,"Super rare",N
+Fabuleux,136,Agrabah,Rubis,Commune,Y
+
+"Lueurs dans les Profondeurs",175,Clawhauser,Acier,Commune,N
+"Lueurs dans les Profondeurs",5,Higgins,Ambre,Commune,N
+"Lueurs dans les Profondeurs",71,Flotsam,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",105,"Peter Pan",Rubis,Commune,N
+"Lueurs dans les Profondeurs",39,"Soldats ressuscités",Améthyste,Commune,N
+"Lueurs dans les Profondeurs",139,Anna,Saphir,Commune,N
+"Lueurs dans les Profondeurs",119,Goliath,Rubis,"Peu commune",N
+"Lueurs dans les Profondeurs",58,Merlin,Améthyste,"Peu commune",N
+"Lueurs dans les Profondeurs",12,Bagheera,Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",165,"Apparition effrayante",Saphir,Rare,N
+"Lueurs dans les Profondeurs",129,"Prochaine étape, l’Olympe !",Rubis,Rare,N
+"Lueurs dans les Profondeurs",113,"La Bête",Rubis,"Peu commune",Y
+
+"Lueurs dans les Profondeurs",46,Mushu,Améthyste,Commune,N
+"Lueurs dans les Profondeurs",181,Minnie,Acier,Commune,N
+"Lueurs dans les Profondeurs",132,"Histoire de fantôme",Rubis,Commune,N
+"Lueurs dans les Profondeurs",94,"Alors tant pis !",Émeraude,Commune,N
+"Lueurs dans les Profondeurs",14,Flash,Ambre,Commune,N
+"Lueurs dans les Profondeurs",162,"Piste prometteuse",Saphir,Commune,N
+"Lueurs dans les Profondeurs",113,"La Bête",Rubis,"Peu commune",N
+"Lueurs dans les Profondeurs",53,Nana,Améthyste,"Peu commune",N
+"Lueurs dans les Profondeurs",9,Zaza,Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",171,"Robin des Bois",Acier,Rare,N
+"Lueurs dans les Profondeurs",130,"Vite, à l'abri !",Rubis,Rare,N
+"Lueurs dans les Profondeurs",38,"Le Seigneur des Ténèbres",Améthyste,Commune,Y
+
 "Hyperia City",33,"Bénédiction de Mamá Imelda",Ambre,Commune,N
 "Hyperia City",138,Cendrillon,Saphir,Commune,N
 "Hyperia City",103,Heihei,Rubis,Commune,N
@@ -2559,43 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",102,"Le Haricot magique",Émeraude,Rare,N
 "Hyperia City",154,"Judy Hopps",Saphir,Rare,N
 "Hyperia City",17,Powerline,Ambre,Légendaire,Y
-
-"Hyperia City",136,"Khan Stadium",Rubis,Commune,N
-"Hyperia City",74,Kit,Émeraude,Commune,N
-"Hyperia City",62,"Higitus Figitus",Améthyste,Commune,N
-"Hyperia City",5,Pat,Ambre,Commune,N
-"Hyperia City",141,"Roi Louie",Saphir,Commune,N
-"Hyperia City",191,Baloo,Acier,Commune,N
-"Hyperia City",165,"Du balai !",Saphir,"Peu commune",N
-"Hyperia City",66,"Baguette de Merlin",Améthyste,"Peu commune",N
-"Hyperia City",87,"Lester l’opossum",Émeraude,"Peu commune",N
-"Hyperia City",95,"Above the Crowd",Émeraude,Rare,N
-"Hyperia City",19,Aurore,Ambre,Légendaire,N
-"Hyperia City",190,"Seigneur Hector",Acier,"Peu commune",Y
-
-"Hyperia City",136,"Khan Stadium",Rubis,Commune,N
-"Hyperia City",92,Minnie,Émeraude,Commune,N
-"Hyperia City",38,Lexington,Améthyste,Commune,N
-"Hyperia City",13,"Monsieur Manchas",Ambre,Commune,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
-"Hyperia City",203,"Gare centrale",Acier,Commune,N
-"Hyperia City",87,"Lester l’opossum",Émeraude,"Peu commune",N
-"Hyperia City",34,"Autorité portuaire",Ambre,"Peu commune",N
-"Hyperia City",188,Baloo,Acier,"Peu commune",N
-"Hyperia City",148,Priscilla,Saphir,Rare,N
-"Hyperia City",21,"Miguel Rivera",Ambre,Rare,N
-"Hyperia City",40,Pepita,Améthyste,"Peu commune",Y
-
-"Hyperia City",108,"Abigail Callaghan",Rubis,Commune,N
-"Hyperia City",72,"Go Go Tomago",Émeraude,Commune,N
-"Hyperia City",61,"Malice de Mime",Améthyste,Commune,N
-"Hyperia City",7,"Priya Mangal",Ambre,Commune,N
-"Hyperia City",146,"Madame Mime",Saphir,Commune,N
-"Hyperia City",189,Koslov,Acier,Commune,N
-"Hyperia City",15,Clawhauser,Ambre,"Peu commune",N
-"Hyperia City",112,"Tadashi Hamada",Rubis,"Peu commune",N
-"Hyperia City",144,"Honey Lemon",Saphir,"Peu commune",N
-"Hyperia City",86,Fred,Émeraude,Rare,N
-"Hyperia City",18,Lionheart,Ambre,Rare,N
-"Hyperia City",72,"Go Go Tomago",Émeraude,Commune,Y
 
