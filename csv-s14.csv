@@ -66,7 +66,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 65;"Inspiration créative";Rare;Améthyste;8;2
 66;"Baguette de Merlin";"Peu commune";Améthyste;15;0
 67;"Roller Invocateur d’Encre";Rare;Améthyste;8;0
-68;"Chez Merlin, boutique et forge";"Peu commune";Améthyste;17;0
+68;"Chez Merlin, boutique et forge";"Peu commune";Améthyste;14;0
 69;César;Commune;Émeraude;21;1
 70;"Don Carnage";Commune;Émeraude;20;2
 71;"Hiro Hamada";"Peu commune";Émeraude;17;1
@@ -193,7 +193,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 192;Kit;"Super rare";Acier;9;1
 193;Arthur;"Super rare";Acier;8;1
 194;"Mister Big";"Super rare";Acier;9;0
-195;"Shere Khan";Légendaire;Acier;3;0
+195;"Shere Khan";Légendaire;Acier;0;0
 196;Tiana;Légendaire;Acier;6;0
 197;"Joute équestre";Rare;Acier;5;0
 198;"Explosion d’encre";Commune;Acier;23;2
