@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+"Hyperia City",7,"Priya Mangal",Ambre,Commune,N
+"Hyperia City",146,"Madame Mime",Saphir,Commune,N
+"Hyperia City",115,Peg,Rubis,Commune,N
+"Hyperia City",70,"Don Carnage",Émeraude,Commune,N
+"Hyperia City",60,"Tout le monde connaît Juanita",Améthyste,Commune,N
+"Hyperia City",203,"Gare centrale",Acier,Commune,N
+"Hyperia City",145,"Go Go Tomago",Saphir,"Peu commune",N
+"Hyperia City",73,"Molly Cunningham",Émeraude,"Peu commune",N
+"Hyperia City",40,Pepita,Améthyste,"Peu commune",N
+"Hyperia City",153,Duchesse,Saphir,Rare,N
+"Hyperia City",164,"Recherche intensive",Saphir,Rare,N
+"Hyperia City",36,Eurêka,Améthyste,"Peu commune",Y
+
+"Lueurs dans les Profondeurs",21,Dingo,Ambre,Commune,N
+"Lueurs dans les Profondeurs",142,Cri-Kee,Saphir,Commune,N
+"Lueurs dans les Profondeurs",41,"Miss Tick",Améthyste,Commune,N
+"Lueurs dans les Profondeurs",178,"Nick Wilde",Acier,Commune,N
+"Lueurs dans les Profondeurs",112,Hermès,Rubis,Commune,N
+"Lueurs dans les Profondeurs",90,Akela,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",31,"Le journal de Zaza",Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",199,"La Reine robot",Acier,"Peu commune",N
+"Lueurs dans les Profondeurs",101,"Cornemuse bénie",Émeraude,"Peu commune",N
+"Lueurs dans les Profondeurs",204,"Château de Wyvern",Acier,Rare,N
+"Lueurs dans les Profondeurs",135,"Le Bois-Amer",Rubis,Rare,N
+"Lueurs dans les Profondeurs",150,"Judy Hopps",Saphir,Rare,Y
+
 Givresort,30,"Maman te protégera",Ambre,Commune,N
 Givresort,54,"Vaches de l’espace",Améthyste,Commune,N
 Givresort,106,"Toros Bulba",Rubis,Commune,N
@@ -2572,30 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",57,Merlin,Améthyste,"Super rare",N
 "Hyperia City",29,"Ne m’oublie pas",Ambre,"Super rare",N
 "Hyperia City",24,"Judy Hopps",Ambre,Rare,Y
-
-"Hyperia City",103,Heihei,Rubis,Commune,N
-"Hyperia City",70,"Don Carnage",Émeraude,Commune,N
-"Hyperia City",46,"Madame Mime",Améthyste,Commune,N
-"Hyperia City",33,"Bénédiction de Mamá Imelda",Ambre,Commune,N
-"Hyperia City",138,Cendrillon,Saphir,Commune,N
-"Hyperia City",180,Turbo,Acier,Commune,N
-"Hyperia City",170,"Institut de Technologie",Saphir,"Peu commune",N
-"Hyperia City",68,"Chez Merlin, boutique et forge",Améthyste,"Peu commune",N
-"Hyperia City",81,"Shere Khan",Émeraude,"Peu commune",N
-"Hyperia City",93,"Honey Lemon",Émeraude,Rare,N
-"Hyperia City",126,"Madame de Trémaine",Rubis,"Super rare",N
-"Hyperia City",208,Dante,Améthyste,Épique,Y
-
-"Hyperia City",110,Donald,Rubis,Commune,N
-"Hyperia City",80,"Rebecca Cunningham",Émeraude,Commune,N
-"Hyperia City",41,Archimède,Améthyste,Commune,N
-"Hyperia City",32,"Pile d’enceintes",Ambre,Commune,N
-"Hyperia City",151,"Honey Lemon",Saphir,Commune,N
-"Hyperia City",173,"Edgar Balthazar",Acier,Commune,N
-"Hyperia City",114,Jasper,Rubis,"Peu commune",N
-"Hyperia City",145,"Go Go Tomago",Saphir,"Peu commune",N
-"Hyperia City",73,"Molly Cunningham",Émeraude,"Peu commune",N
-"Hyperia City",52,Merlin,Améthyste,Rare,N
-"Hyperia City",95,"Above the Crowd",Émeraude,Rare,N
-"Hyperia City",165,"Du balai !",Saphir,"Peu commune",Y
 

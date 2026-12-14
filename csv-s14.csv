@@ -5,7 +5,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 4;Gazelle;Commune;Ambre;23;2
 5;Pat;Commune;Ambre;23;1
 6;"Miriam Mendelsohn";"Peu commune";Ambre;14;1
-7;"Priya Mangal";Commune;Ambre;21;3
+7;"Priya Mangal";Commune;Ambre;22;3
 8;Yax;"Peu commune";Ambre;16;1
 9;"Judy Hopps";Commune;Ambre;20;1
 10;"Miguel Rivera";Commune;Ambre;20;1
@@ -34,11 +34,11 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 33;"Bénédiction de Mamá Imelda";Commune;Ambre;20;2
 34;"Autorité portuaire";"Peu commune";Ambre;16;0
 35;"Owen Burnett";Commune;Améthyste;21;2
-36;Eurêka;"Peu commune";Améthyste;15;3
+36;Eurêka;"Peu commune";Améthyste;15;4
 37;"David Xanatos";Commune;Améthyste;22;1
 38;Lexington;Commune;Améthyste;24;2
 39;Merlin;Commune;Améthyste;22;0
-40;Pepita;"Peu commune";Améthyste;17;0
+40;Pepita;"Peu commune";Améthyste;18;0
 41;Archimède;Commune;Améthyste;21;1
 42;"Tía Victoria";Commune;Améthyste;23;1
 43;Dante;Commune;Améthyste;23;1
@@ -58,7 +58,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 57;Merlin;"Super rare";Améthyste;4;0
 58;Archimède;Rare;Améthyste;6;0
 59;"Madame Mime";Légendaire;Améthyste;4;0
-60;"Tout le monde connaît Juanita";Commune;Améthyste;19;1
+60;"Tout le monde connaît Juanita";Commune;Améthyste;20;1
 61;"Malice de Mime";Commune;Améthyste;22;2
 62;"Higitus Figitus";Commune;Améthyste;22;2
 63;"Un Poco Loco";Rare;Améthyste;8;2
@@ -68,10 +68,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 67;"Roller Invocateur d’Encre";Rare;Améthyste;8;0
 68;"Chez Merlin, boutique et forge";"Peu commune";Améthyste;14;0
 69;César;Commune;Émeraude;21;1
-70;"Don Carnage";Commune;Émeraude;20;2
+70;"Don Carnage";Commune;Émeraude;21;2
 71;"Hiro Hamada";"Peu commune";Émeraude;17;1
 72;"Go Go Tomago";Commune;Émeraude;20;1
-73;"Molly Cunningham";"Peu commune";Émeraude;14;0
+73;"Molly Cunningham";"Peu commune";Émeraude;15;0
 74;Kit;Commune;Émeraude;22;2
 75;Belle;"Peu commune";Émeraude;15;0
 76;Fred;"Peu commune";Émeraude;12;1
@@ -113,7 +113,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 112;"Tadashi Hamada";"Peu commune";Rubis;16;1
 113;"Cruella d'Enfer";Commune;Rubis;23;0
 114;Jasper;"Peu commune";Rubis;15;2
-115;Peg;Commune;Rubis;20;3
+115;Peg;Commune;Rubis;21;3
 116;Stacey;"Peu commune";Rubis;14;2
 117;"Héctor Rivera";"Peu commune";Rubis;15;1
 118;"Ernesto de la Cruz";Commune;Rubis;23;1
@@ -143,15 +143,15 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 142;Lafayette;"Peu commune";Saphir;16;2
 143;"Amélie & Amélia";Commune;Saphir;24;1
 144;"Honey Lemon";"Peu commune";Saphir;14;4
-145;"Go Go Tomago";"Peu commune";Saphir;14;2
-146;"Madame Mime";Commune;Saphir;21;2
+145;"Go Go Tomago";"Peu commune";Saphir;15;2
+146;"Madame Mime";Commune;Saphir;22;2
 147;Lionheart;"Peu commune";Saphir;11;0
 148;Priscilla;Rare;Saphir;7;2
 149;Daisy;Commune;Saphir;22;2
 150;"Hiro Hamada";Commune;Saphir;22;1
 151;"Honey Lemon";Commune;Saphir;23;2
 152;"Thomas O’Malley";"Super rare";Saphir;7;1
-153;Duchesse;Rare;Saphir;6;1
+153;Duchesse;Rare;Saphir;7;1
 154;"Judy Hopps";Rare;Saphir;0;0
 155;Minnie;"Super rare";Saphir;2;0
 156;Ariel;Légendaire;Saphir;2;0
@@ -162,7 +162,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 161;"Doug Ramses";Commune;Saphir;20;3
 162;"La fin de l’obscurantisme";Rare;Saphir;8;2
 163;"Tout semble auprès de lui très démodé";Commune;Saphir;21;0
-164;"Recherche intensive";Rare;Saphir;7;2
+164;"Recherche intensive";Rare;Saphir;8;2
 165;"Du balai !";"Peu commune";Saphir;14;1
 166;"Boule chimique aveuglante";"Peu commune";Saphir;13;1
 167;"Prototype de boule chimique";Commune;Saphir;23;0
@@ -201,7 +201,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 200;"Je travaillerai sans trêve";Rare;Acier;6;1
 201;"Express d’Hyperia City";"Peu commune";Acier;14;0
 202;"Avion pirate";"Peu commune";Acier;16;1
-203;"Gare centrale";Commune;Acier;24;0
+203;"Gare centrale";Commune;Acier;25;0
 204;"Industries Khan";Rare;Acier;9;1
 205;"Nick Wilde";Épique;Ambre;0;1
 206;"Judy Hopps";Épique;Ambre;0;1
