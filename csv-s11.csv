@@ -1,5 +1,5 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
-1;Thomas;Commune;Ambre;17;0
+1;Thomas;Commune;Ambre;14;0
 2;Lilo;Commune;Ambre;12;2
 3;Doudou;"Peu commune";Ambre;11;1
 4;Pumbaa;Commune;Ambre;15;1
@@ -7,7 +7,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 6;Nakoma;Commune;Ambre;17;1
 7;Stitch;Rare;Ambre;0;0
 8;Pocahontas;Commune;Ambre;12;0
-9;David;Commune;Ambre;17;3
+9;David;Commune;Ambre;14;3
 10;Cromeyer;Commune;Ambre;7;3
 11;Powhatan;"Peu commune";Ambre;7;2
 12;Sarabi;Commune;Ambre;15;2

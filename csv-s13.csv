@@ -29,7 +29,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 28;"Woody & Buzz l'Éclair";Légendaire;"Ambre, Émeraude";0;0
 29;"Sulli & Bouh";"Super rare";"Ambre, Rubis";3;0
 30;"La famille Madrigal";Rare;"Ambre, Saphir";7;0
-31;"Lilo & Stitch";"Super rare";"Ambre, Acier";1;1
+31;"Lilo & Stitch";"Super rare";"Ambre, Acier";0;1
 32;"Si je ne t'avais pas";Commune;Ambre;14;2
 33;"I'm Never Not by Your Side";"Peu commune";Ambre;13;0
 34;"Les filles, regroupage !";Commune;Ambre;20;0
@@ -78,7 +78,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 77;"Buzz l'Éclair";Rare;Émeraude;7;0
 78;Grignotin;Rare;Émeraude;3;0
 79;Russell;"Super rare";Émeraude;6;0
-80;Raiponce;Commune;Émeraude;14;0
+80;Raiponce;Commune;Émeraude;11;0
 81;Rox;"Peu commune";Émeraude;1;0
 82;Russell;Commune;Émeraude;22;1
 83;"Petit Gourou";"Peu commune";Émeraude;10;0
@@ -178,7 +178,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 177;Aladdin;Rare;Acier;3;0
 178;"Willie le géant";"Peu commune";Acier;12;1
 179;Sprout;Rare;Acier;6;0
-180;Stitch;Commune;Acier;16;0
+180;Stitch;Commune;Acier;13;0
 181;"Shérif de Nottingham";Commune;Acier;18;0
 182;Mata;Commune;Acier;18;1
 183;"Violette Parr";Commune;Acier;17;0
