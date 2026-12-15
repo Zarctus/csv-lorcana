@@ -1,12 +1,12 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 1;Thomas;Commune;Ambre;14;0
-2;Lilo;Commune;Ambre;12;2
-3;Doudou;"Peu commune";Ambre;11;1
-4;Pumbaa;Commune;Ambre;15;1
+2;Lilo;Commune;Ambre;12;3
+3;Doudou;"Peu commune";Ambre;12;1
+4;Pumbaa;Commune;Ambre;16;1
 5;Tiana;Commune;Ambre;15;0
 6;Nakoma;Commune;Ambre;17;1
 7;Stitch;Rare;Ambre;0;0
-8;Pocahontas;Commune;Ambre;12;0
+8;Pocahontas;Commune;Ambre;13;0
 9;David;Commune;Ambre;14;3
 10;Cromeyer;Commune;Ambre;7;3
 11;Powhatan;"Peu commune";Ambre;7;2
@@ -36,9 +36,9 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 35;Nala;Commune;Améthyste;19;0
 36;Alice;"Peu commune";Améthyste;10;0
 37;Tigrou;Commune;Améthyste;15;2
-38;"Fraîcheneige von Frimas";Commune;Améthyste;15;0
+38;"Fraîcheneige von Frimas";Commune;Améthyste;16;0
 39;Flit;"Peu commune";Améthyste;12;0
-40;Morgana;Commune;Améthyste;15;1
+40;Morgana;Commune;Améthyste;15;2
 41;"Coco Lapin";"Peu commune";Améthyste;9;0
 42;Pocahontas;"Super rare";Améthyste;0;0
 43;"Myster Mask";Commune;Améthyste;15;2
@@ -52,7 +52,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 51;Kristoff;Rare;Améthyste;3;0
 52;Anna;"Peu commune";Améthyste;10;0
 53;Guimauve;Rare;Améthyste;3;0
-54;"Vaches de l’espace";Commune;Améthyste;16;1
+54;"Vaches de l’espace";Commune;Améthyste;17;1
 55;Jean-Christophe;"Peu commune";Améthyste;0;0
 56;Lumpy;Commune;Améthyste;15;0
 57;"Les sorcières de Morva";Rare;Améthyste;7;0
@@ -67,18 +67,18 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 66;"Invocateur d’encre mystique";Rare;Améthyste;1;0
 67;"Pot de miel";Commune;Améthyste;17;2
 68;"La Plante gelée";"Peu commune";Améthyste;12;0
-69;Mulan;"Super rare";Émeraude;1;0
+69;Mulan;"Super rare";Émeraude;2;0
 70;Stitch;Commune;Émeraude;15;0
 71;"Big Mama";"Peu commune";Émeraude;9;1
 72;Minnie;Commune;Émeraude;10;1
 73;Yao;Commune;Émeraude;15;2
-74;Chien-Po;"Peu commune";Émeraude;12;1
+74;Chien-Po;"Peu commune";Émeraude;13;1
 75;Ling;Rare;Émeraude;5;0
 76;Piqueur;Commune;Émeraude;17;2
 77;Chernabog;"Super rare";Émeraude;0;0
 78;Dinky;Commune;Émeraude;12;1
 79;Sigmund;Rare;Émeraude;7;0
-80;Twist;Commune;Émeraude;18;1
+80;Twist;Commune;Émeraude;19;1
 81;Aladdin;Commune;Émeraude;17;0
 82;Mushu;"Peu commune";Émeraude;12;1
 83;Dingo;"Super rare";Émeraude;4;0
@@ -89,10 +89,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 88;Minnie;Rare;Émeraude;1;0
 89;"Le lapin blanc";"Peu commune";Émeraude;0;0
 90;Rox;Rare;Émeraude;2;0
-91;"Mickey Mouse";"Peu commune";Émeraude;9;0
-92;Rox;Légendaire;Émeraude;0;0
+91;"Mickey Mouse";"Peu commune";Émeraude;10;0
+92;Rox;Légendaire;Émeraude;1;0
 93;Donald;Légendaire;Émeraude;0;0
-94;"Crois-moi j'ai vu pire";Commune;Émeraude;10;0
+94;"Crois-moi j'ai vu pire";Commune;Émeraude;11;0
 95;"Bataille de boules de neige";Commune;Émeraude;14;0
 96;"Geler la Plante";Rare;Émeraude;5;0
 97;"L’éducation ou l’élimination";"Peu commune";Émeraude;6;0
@@ -108,7 +108,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 107;Rouky;"Peu commune";Rubis;9;1
 108;Mulan;"Peu commune";Rubis;9;0
 109;Maui;Commune;Rubis;14;2
-110;"Fa Zhou";Commune;Rubis;16;3
+110;"Fa Zhou";Commune;Rubis;17;3
 111;Liquidator;"Peu commune";Rubis;11;1
 112;"Elisa Maza";Rare;Rubis;3;0
 113;Iduna;Commune;Rubis;18;2
@@ -134,11 +134,11 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 133;"Luth de Kristoff";Rare;Rubis;7;0
 134;"Maison de comptage de Scrooge";"Peu commune";Rubis;8;0
 135;"Cimetière du Noël futur";Rare;Rubis;6;0
-136;"Château de la Bête";Commune;Rubis;15;0
+136;"Château de la Bête";Commune;Rubis;16;0
 137;"Petit Gourou";"Peu commune";Saphir;13;0
 138;"Maman Gourou";Commune;Saphir;20;3
 139;Porcinet;Commune;Saphir;16;2
-140;"Mickey Mouse";Commune;Saphir;14;1
+140;"Mickey Mouse";Commune;Saphir;15;1
 141;Minnie;Commune;Saphir;18;0
 142;Sina;Commune;Saphir;14;0
 143;"Cuicui Bourbifoot";Commune;Saphir;16;1
@@ -149,9 +149,9 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 148;"Grand-mère Tala";Rare;Saphir;1;1
 149;"Poucinette Colvert";"Peu commune";Saphir;11;1
 150;"Myster Mask";"Super rare";Saphir;4;0
-151;"Winnie l'ourson";Commune;Saphir;15;2
-152;"Balthazar Picsou";Légendaire;Saphir;0;0
-153;"Calamity Fresque";"Peu commune";Saphir;11;1
+151;"Winnie l'ourson";Commune;Saphir;16;2
+152;"Balthazar Picsou";Légendaire;Saphir;1;0
+153;"Calamity Fresque";"Peu commune";Saphir;12;1
 154;Pat;Rare;Saphir;1;0
 155;Vaiana;Légendaire;Saphir;0;0
 156;Tamatoa;"Super rare";Saphir;6;0
@@ -163,7 +163,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 162;"Visite des Noëls passés";Rare;Saphir;6;0
 163;"Libérée, Délivrée";Rare;Saphir;0;0
 164;Distraction;Commune;Saphir;16;1
-165;"Chute !";"Peu commune";Saphir;10;1
+165;"Chute !";"Peu commune";Saphir;11;1
 166;"Fumée bleue";Commune;Saphir;15;1
 167;"Béquille de Tiny Tim";Commune;Saphir;15;0
 168;"Fauteuils de Myster Mask";Rare;Saphir;7;0
@@ -175,7 +175,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 174;"Myster Mask";Commune;Acier;10;0
 175;"Li Shang";Commune;Acier;16;2
 176;Gantu;"Peu commune";Acier;12;1
-177;"Flagada Jones";Commune;Acier;11;1
+177;"Flagada Jones";Commune;Acier;12;1
 178;Donald;Commune;Acier;17;1
 179;Chef;"Peu commune";Acier;9;1
 180;"Amos Slade";Commune;Acier;14;0
@@ -186,7 +186,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 185;Stitch;Commune;Acier;15;0
 186;"Dr Hämsterviel";Rare;Acier;4;0
 187;Angela;"Super rare";Acier;0;0
-188;"Myster Mask";Rare;Acier;6;0
+188;"Myster Mask";Rare;Acier;7;0
 189;Gigi;"Peu commune";Acier;6;0
 190;"Présidente du Grand Conseil";Rare;Acier;6;0
 191;Angel;Légendaire;Acier;0;0
@@ -199,10 +199,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 198;"Cette chanson craint un mask";Rare;Acier;2;0
 199;Givresort;"Peu commune";Acier;8;1
 200;"Presque invincible";Commune;Acier;15;2
-201;"Jumelles de théâtre infra-rose";Commune;Acier;15;0
+201;"Jumelles de théâtre infra-rose";Commune;Acier;16;0
 202;"Le Myster Quack";Rare;Acier;3;0
 203;"Unité de confinement";Rare;Acier;2;0
-204;"Tour de Myster Mask";"Peu commune";Acier;8;0
+204;"Tour de Myster Mask";"Peu commune";Acier;9;0
 205;Tiana;Épique;Ambre;0;1
 206;"Grand-Mère Feuillage";Épique;Ambre;0;0
 207;Stitch;Épique;Ambre;0;0

@@ -1,4 +1,43 @@
 saison,number,nom,encre,rareté,is_foil
+"Invasion épineuse!",8,"Priya Mangal",Ambre,Commune,N
+"Invasion épineuse!",102,"Attaque perforante",Émeraude,Commune,N
+"Invasion épineuse!",39,Maléfique,Améthyste,Commune,N
+"Invasion épineuse!",169,Sursaut,Saphir,Commune,N
+"Invasion épineuse!",117,Splody,Rubis,Commune,N
+"Invasion épineuse!",187,"Myster Mask",Acier,Commune,N
+"Invasion épineuse!",166,"Afflux d’énergie",Saphir,"Peu commune",N
+"Invasion épineuse!",137,"Vision prophétique",Rubis,"Peu commune",N
+"Invasion épineuse!",57,Morph,Améthyste,"Peu commune",N
+"Invasion épineuse!",2,"Ming Lee",Ambre,Rare,N
+"Invasion épineuse!",62,"Winnie l'Ourson & Porcinet",Améthyste,"Super rare",N
+"Invasion épineuse!",4,"Tyler Nguyen-Baker",Ambre,Commune,Y
+
+Givresort,4,Pumbaa,Ambre,Commune,N
+Givresort,38,"Fraîcheneige von Frimas",Améthyste,Commune,N
+Givresort,136,"Château de la Bête",Rubis,Commune,N
+Givresort,94,"Crois-moi j'ai vu pire",Émeraude,Commune,N
+Givresort,140,"Mickey Mouse",Saphir,Commune,N
+Givresort,177,"Flagada Jones",Acier,Commune,N
+Givresort,91,"Mickey Mouse",Émeraude,"Peu commune",N
+Givresort,204,"Tour de Myster Mask",Acier,"Peu commune",N
+Givresort,153,"Calamity Fresque",Saphir,"Peu commune",N
+Givresort,188,"Myster Mask",Acier,Rare,N
+Givresort,152,"Balthazar Picsou",Saphir,Légendaire,N
+Givresort,40,Morgana,Améthyste,Commune,Y
+
+Givresort,8,Pocahontas,Ambre,Commune,N
+Givresort,54,"Vaches de l’espace",Améthyste,Commune,N
+Givresort,110,"Fa Zhou",Rubis,Commune,N
+Givresort,80,Twist,Émeraude,Commune,N
+Givresort,151,"Winnie l'ourson",Saphir,Commune,N
+Givresort,201,"Jumelles de théâtre infra-rose",Acier,Commune,N
+Givresort,3,Doudou,Ambre,"Peu commune",N
+Givresort,74,Chien-Po,Émeraude,"Peu commune",N
+Givresort,165,"Chute !",Saphir,"Peu commune",N
+Givresort,69,Mulan,Émeraude,"Super rare",N
+Givresort,92,Rox,Émeraude,Légendaire,N
+Givresort,2,Lilo,Ambre,Commune,Y
+
 "Hyperia City",7,"Priya Mangal",Ambre,Commune,N
 "Hyperia City",146,"Madame Mime",Saphir,Commune,N
 "Hyperia City",115,Peg,Rubis,Commune,N
@@ -2559,43 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",162,"La fin de l’obscurantisme",Saphir,Rare,N
 "Hyperia City",204,"Industries Khan",Acier,Rare,N
 "Hyperia City",96,"Voilà Super Baloo",Émeraude,Commune,Y
-
-"Hyperia City",111,Dingo,Rubis,Commune,N
-"Hyperia City",94,"Largage aérien",Émeraude,Commune,N
-"Hyperia City",45,"La Fée Clochette",Améthyste,Commune,N
-"Hyperia City",31,"Guitare ancestrale",Ambre,Commune,N
-"Hyperia City",150,"Hiro Hamada",Saphir,Commune,N
-"Hyperia City",189,Koslov,Acier,Commune,N
-"Hyperia City",47,"Ombre de Peter Pan",Améthyste,"Peu commune",N
-"Hyperia City",178,"Woolter le bélier & Jessie le bélier",Acier,"Peu commune",N
-"Hyperia City",6,"Miriam Mendelsohn",Ambre,"Peu commune",N
-"Hyperia City",105,Dingo,Rubis,Rare,N
-"Hyperia City",23,"Mickey Mouse",Ambre,"Super rare",N
-"Hyperia City",83,"Shere Khan",Émeraude,"Super rare",Y
-
-"Hyperia City",104,"Abby Park",Rubis,Commune,N
-"Hyperia City",91,Fred,Émeraude,Commune,N
-"Hyperia City",61,"Malice de Mime",Améthyste,Commune,N
-"Hyperia City",9,"Judy Hopps",Ambre,Commune,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
-"Hyperia City",185,Arthur,Acier,Commune,N
-"Hyperia City",8,Yax,Ambre,"Peu commune",N
-"Hyperia City",117,"Héctor Rivera",Rubis,"Peu commune",N
-"Hyperia City",139,Wasabi,Saphir,"Peu commune",N
-"Hyperia City",11,"Nick Wilde",Ambre,Rare,N
-"Hyperia City",133,"Le coin déchiré",Rubis,Rare,N
-"Hyperia City",115,Peg,Rubis,Commune,Y
-
-"Hyperia City",118,"Ernesto de la Cruz",Rubis,Commune,N
-"Hyperia City",91,Fred,Émeraude,Commune,N
-"Hyperia City",62,"Higitus Figitus",Améthyste,Commune,N
-"Hyperia City",5,Pat,Ambre,Commune,N
-"Hyperia City",149,Daisy,Saphir,Commune,N
-"Hyperia City",174,Kit,Acier,Commune,N
-"Hyperia City",48,Dante,Améthyste,"Peu commune",N
-"Hyperia City",175,Tic-Tac,Acier,"Peu commune",N
-"Hyperia City",16,"Elisa Maza",Ambre,"Peu commune",N
-"Hyperia City",57,Merlin,Améthyste,"Super rare",N
-"Hyperia City",29,"Ne m’oublie pas",Ambre,"Super rare",N
-"Hyperia City",24,"Judy Hopps",Ambre,Rare,Y
 

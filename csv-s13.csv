@@ -1,12 +1,12 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 1;Woody;Rare;Ambre;3;0
-2;"Ming Lee";Rare;Ambre;5;0
+2;"Ming Lee";Rare;Ambre;6;0
 3;"Isabela Madrigal";Commune;Ambre;20;0
-4;"Tyler Nguyen-Baker";Commune;Ambre;15;1
+4;"Tyler Nguyen-Baker";Commune;Ambre;15;2
 5;"Coco Lapin";"Peu commune";Ambre;8;1
 6;"Celia Boa";"Peu commune";Ambre;12;2
 7;"Meilin Lee";"Peu commune";Ambre;11;0
-8;"Priya Mangal";Commune;Ambre;17;1
+8;"Priya Mangal";Commune;Ambre;18;1
 9;"Miriam Mendelsohn";Commune;Ambre;21;1
 10;Lilo;Commune;Ambre;18;0
 11;Kocoum;Commune;Ambre;16;1
@@ -37,7 +37,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 36;"Bâton de Powhatan";"Peu commune";Ambre;10;1
 37;"Tour de Raiponce";"Peu commune";Ambre;12;0
 38;Ritournel;Commune;Améthyste;20;0
-39;Maléfique;Commune;Améthyste;15;0
+39;Maléfique;Commune;Améthyste;16;0
 40;"Winnie l'Ourson";Commune;Améthyste;17;2
 41;Panique;Commune;Améthyste;19;1
 42;Lumpy;"Peu commune";Améthyste;14;0
@@ -55,12 +55,12 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 54;Heihei;Rare;Améthyste;5;0
 55;Héra;"Peu commune";Améthyste;10;1
 56;"La Fée Clochette";"Peu commune";Améthyste;13;0
-57;Morph;"Peu commune";Améthyste;2;1
+57;Morph;"Peu commune";Améthyste;3;1
 58;"Peter Pan";Commune;Améthyste;14;0
 59;"Aladdin & Génie";"Super rare";"Améthyste, Émeraude";1;0
 60;"Peter Pan & La Fée Clochette";"Super rare";"Améthyste, Rubis";4;0
 61;Jean-Christophe;Légendaire;"Améthyste, Saphir";3;0
-62;"Winnie l'Ourson & Porcinet";"Super rare";"Améthyste, Saphir";5;1
+62;"Winnie l'Ourson & Porcinet";"Super rare";"Améthyste, Saphir";6;1
 63;"Maléfique & Diablo";Rare;"Améthyste, Acier";3;0
 64;"Enfile tes gants";Commune;Améthyste;18;0
 65;"Deux trois bons amis";Rare;Améthyste;6;0
@@ -100,7 +100,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 99;"Mickey Mouse & Minnie";Légendaire;"Émeraude, Saphir";0;0
 100;"Raiponce & Flynn Rider";Légendaire;"Émeraude, Acier";1;0
 101;"Je dessèche une fleur";Rare;Émeraude;0;0
-102;"Attaque perforante";Commune;Émeraude;16;2
+102;"Attaque perforante";Commune;Émeraude;17;2
 103;"Déblaie-nous ta Bouh du plancher";"Peu commune";Émeraude;13;1
 104;"Partir en éclaireur";Commune;Émeraude;16;0
 105;Patate;Commune;Émeraude;19;1
@@ -115,7 +115,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 114;"Flèche Parr";Commune;Rubis;13;0
 115;Gaston;Commune;Rubis;18;0
 116;"Colonel Hathi";Commune;Rubis;17;1
-117;Splody;Commune;Rubis;13;1
+117;Splody;Commune;Rubis;14;1
 118;Pacha;"Peu commune";Rubis;11;2
 119;"Sun Yee";"Peu commune";Rubis;11;0
 120;"Grand-mère Wu";Rare;Rubis;6;0
@@ -135,7 +135,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 134;"Rituel de la Lune Rouge";"Peu commune";Rubis;11;0
 135;"Alerte rouge";"Peu commune";Rubis;15;0
 136;Roar !;Commune;Rubis;23;1
-137;"Vision prophétique";"Peu commune";Rubis;10;1
+137;"Vision prophétique";"Peu commune";Rubis;11;1
 138;"Ce sera génial !";Commune;Rubis;14;3
 139;"Bonbonne de cris";"Peu commune";Rubis;12;2
 140;"Grappe de ballons";Rare;Rubis;6;0
@@ -164,10 +164,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 163;"Henri J. Waternousse III";Rare;Saphir;6;0
 164;Bourriquet;"Peu commune";Saphir;8;0
 165;"Myster Mask & Flagada Jones";"Super rare";"Saphir, Acier";3;0
-166;"Afflux d’énergie";"Peu commune";Saphir;12;1
+166;"Afflux d’énergie";"Peu commune";Saphir;13;1
 167;"Recherche ciblée";Commune;Saphir;19;1
 168;"En route et sauve qui peut !";Commune;Saphir;18;0
-169;Sursaut;Commune;Saphir;16;0
+169;Sursaut;Commune;Saphir;17;0
 170;"Portail de la Porte du placard";"Super rare";Saphir;6;0
 171;"Invocateur d’encre de Hana";"Peu commune";Saphir;12;0
 172;"Bonbonne de rire";Rare;Saphir;3;1
@@ -185,7 +185,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 184;"Dr Hämsterviel";"Peu commune";Acier;16;0
 185;"Maître Hibou";Commune;Acier;17;1
 186;Mégavolt;"Peu commune";Acier;10;0
-187;"Myster Mask";Commune;Acier;19;0
+187;"Myster Mask";Commune;Acier;20;0
 188;Omnidroïde;Commune;Acier;18;1
 189;"Flynn Rider";Commune;Acier;17;0
 190;"Chef cuisinier excédé";"Peu commune";Acier;10;0
