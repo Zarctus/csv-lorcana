@@ -6,11 +6,11 @@
 
 
 **Quelques liens aléatoires / Some random links**
-- *[Pins - Cendrillon (Cinderella) - Jumbo - Édition limitée 500ex (Limited edition)](https://www.vinted.fr/items/5055403357-pins-cendrillon-cinderella-jumbo-edition-limitee-500ex-limited-edition)*
-- *[Lorcana - Lueurs dans les Profondeurs - 2x Apparition Effrayante 165/204 - Rare - ID=2354](https://www.vinted.fr/items/7511835350-lorcana-lueurs-dans-les-profondeurs-2x-apparition-effrayante-165204-rare-id2354)*
-- *[Lorcana - Le retour d'Ursula - 4x Mulan 116/204 - Commune - ID=807](https://www.vinted.fr/items/6197724116-lorcana-le-retour-dursula-4x-mulan-116204-commune-id807)*
-- *[Lorcana - Le Règne de Jafar - 3x Garde Royal 52/204 - Commune - ID=1716](https://www.vinted.fr/items/8496694472-lorcana-le-regne-de-jafar-3x-garde-royal-52204-commune-id1716)*
-- *[Lorcana - Invasion épineuse! - 3x Flèche Parr 109/204 - Rare - ID=3080](https://www.vinted.fr/items/9469477572-lorcana-invasion-epineuse-3x-fleche-parr-109204-rare-id3080)*
+- *[Lorcana - Le Règne de Jafar - 2x Madame Médusa 47/204 - Peu commune - ID=1711](https://www.vinted.fr/items/7378138514-lorcana-le-regne-de-jafar-2x-madame-medusa-47204-peu-commune-id1711)*
+- *[Lorcana - Fabuleux - Bobby Zimmeruski 78/204 - Peu commune Foil - ID=2014](https://www.vinted.fr/items/7477228461-lorcana-fabuleux-bobby-zimmeruski-78204-peu-commune-foil-id2014)*
+- *[Lorcana - La Mer Azurite - Capitaine Amélia 192/204 - Super rare - ID=1391](https://www.vinted.fr/items/6046273851-lorcana-la-mer-azurite-capitaine-amelia-192204-super-rare-id1391)*
+- *[Lorcana - Hyperia City - 2x Wasabi 125/204 - Super rare - ID=3390](https://www.vinted.fr/items/10937303968-lorcana-hyperia-city-2x-wasabi-125204-super-rare-id3390)*
+- *[Lorcana - Fabuleux - 3x Philoctète 171/204 - Rare - ID=2107](https://www.vinted.fr/items/7471421205-lorcana-fabuleux-3x-philoctete-171204-rare-id2107)*
 
 
 **🔎 Recherches Lorcana par rareté / Search Lorcana by rarity**
@@ -46,20 +46,6 @@
 - *[#Lynadry_FOIL](https://www.vinted.fr/catalog?search_text=%23Lynadry_FOIL)*
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 <!-- BOOSTER_STATS_START -->
 ### 📊 Booster Opening Stats
 
@@ -75,16 +61,16 @@
 | Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 0 | 0% |
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
-#### Set 10  |  190 boosters
+#### Set 10  |  192 boosters
 | Rarity | Icon | Normal | % Norm | Foil | % Foil |
 |--------|------|--------|--------|------|--------|
-| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1140 | 100% | 95 | 50% |
-| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 570 | 100% | 41 | 21.58% |
-| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 260 | 68.42% | 27 | 14.21% |
-| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 90 | 23.68% | 8 | 4.21% |
-| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 12 | 6.32% |
-| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 30 | 7.89% | 5 | 2.63% |
-| Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 2 | 1.05% |
+| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1152 | 100% | 96 | 50% |
+| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 576 | 100% | 42 | 21.88% |
+| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 263 | 68.49% | 27 | 14.06% |
+| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 90 | 23.44% | 8 | 4.17% |
+| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 12 | 6.25% |
+| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 31 | 8.07% | 5 | 2.6% |
+| Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 2 | 1.04% |
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
 #### Set 11  |  190 boosters
@@ -232,17 +218,3 @@
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
 <!-- BOOSTER_STATS_END -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
