@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+"Hyperia City",10,"Miguel Rivera",Ambre,Commune,N
+"Hyperia City",161,"Doug Ramses",Saphir,Commune,N
+"Hyperia City",108,"Abigail Callaghan",Rubis,Commune,N
+"Hyperia City",72,"Go Go Tomago",Émeraude,Commune,N
+"Hyperia City",61,"Malice de Mime",Améthyste,Commune,N
+"Hyperia City",203,"Gare centrale",Acier,Commune,N
+"Hyperia City",144,"Honey Lemon",Saphir,"Peu commune",N
+"Hyperia City",77,"Capitaine Crochet",Émeraude,"Peu commune",N
+"Hyperia City",48,Dante,Améthyste,"Peu commune",N
+"Hyperia City",192,Kit,Acier,"Super rare",N
+"Hyperia City",195,"Shere Khan",Acier,Légendaire,N
+"Hyperia City",203,"Gare centrale",Acier,Commune,Y
+
+"Hyperia City",31,"Guitare ancestrale",Ambre,Commune,N
+"Hyperia City",150,"Hiro Hamada",Saphir,Commune,N
+"Hyperia City",108,"Abigail Callaghan",Rubis,Commune,N
+"Hyperia City",94,"Largage aérien",Émeraude,Commune,N
+"Hyperia City",42,"Tía Victoria",Améthyste,Commune,N
+"Hyperia City",198,"Explosion d’encre",Acier,Commune,N
+"Hyperia City",99,"Réaction chimique",Émeraude,"Peu commune",N
+"Hyperia City",26,"Miguel Rivera",Ambre,"Peu commune",N
+"Hyperia City",190,"Seigneur Hector",Acier,"Peu commune",N
+"Hyperia City",171,Flash,Acier,Rare,N
+"Hyperia City",59,"Madame Mime",Améthyste,Légendaire,N
+"Hyperia City",189,Koslov,Acier,Commune,Y
+
 "Lueurs dans les Profondeurs",28,"Berceuse de la Lune de Della",Ambre,Commune,N
 "Lueurs dans les Profondeurs",160,"Mickey Mouse",Saphir,Commune,N
 "Lueurs dans les Profondeurs",61,"Ouste !",Améthyste,Commune,N
@@ -2572,30 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",105,Dingo,Rubis,Rare,N
 "Hyperia City",187,Marie,Acier,Rare,N
 "Hyperia City",120,"Ernesto de la Cruz",Rubis,Rare,Y
-
-"Hyperia City",115,Peg,Rubis,Commune,N
-"Hyperia City",70,"Don Carnage",Émeraude,Commune,N
-"Hyperia City",60,"Tout le monde connaît Juanita",Améthyste,Commune,N
-"Hyperia City",33,"Bénédiction de Mamá Imelda",Ambre,Commune,N
-"Hyperia City",138,Cendrillon,Saphir,Commune,N
-"Hyperia City",191,Baloo,Acier,Commune,N
-"Hyperia City",36,Eurêka,Améthyste,"Peu commune",N
-"Hyperia City",182,Toulouse,Acier,"Peu commune",N
-"Hyperia City",16,"Elisa Maza",Ambre,"Peu commune",N
-"Hyperia City",172,Arthur,Acier,Rare,N
-"Hyperia City",157,Cendrillon,Saphir,"Super rare",N
-"Hyperia City",218,Wasabi,Saphir,Épique,Y
-
-"Hyperia City",132,"Photo de la famille Rivera",Rubis,Commune,N
-"Hyperia City",69,César,Émeraude,Commune,N
-"Hyperia City",60,"Tout le monde connaît Juanita",Améthyste,Commune,N
-"Hyperia City",9,"Judy Hopps",Ambre,Commune,N
-"Hyperia City",141,"Roi Louie",Saphir,Commune,N
-"Hyperia City",198,"Explosion d’encre",Acier,Commune,N
-"Hyperia City",75,Belle,Émeraude,"Peu commune",N
-"Hyperia City",47,"Ombre de Peter Pan",Améthyste,"Peu commune",N
-"Hyperia City",175,Tic-Tac,Acier,"Peu commune",N
-"Hyperia City",27,"Prends la route et oublie tes soucis",Ambre,Rare,N
-"Hyperia City",153,Duchesse,Saphir,Rare,N
-"Hyperia City",42,"Tía Victoria",Améthyste,Commune,Y
 
