@@ -1,4 +1,56 @@
 saison,number,nom,encre,rareté,is_foil
+Givresort,1,Thomas,Ambre,Commune,N
+Givresort,37,Tigrou,Améthyste,Commune,N
+Givresort,106,"Toros Bulba",Rubis,Commune,N
+Givresort,85,Rouky,Émeraude,Commune,N
+Givresort,143,"Cuicui Bourbifoot",Saphir,Commune,N
+Givresort,200,"Presque invincible",Acier,Commune,N
+Givresort,68,"La Plante gelée",Améthyste,"Peu commune",N
+Givresort,132,"Tombe solitaire",Rubis,"Peu commune",N
+Givresort,194,"Judy Hopps",Acier,"Peu commune",N
+Givresort,122,Olaf,Rubis,Rare,N
+Givresort,96,"Geler la Plante",Émeraude,Rare,N
+Givresort,173,"Prince Naveen",Acier,Commune,Y
+
+"Lueurs dans les Profondeurs",172,Donald,Acier,Commune,N
+"Lueurs dans les Profondeurs",6,Rajah,Ambre,Commune,N
+"Lueurs dans les Profondeurs",71,Flotsam,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",106,"La Fée Clochette",Rubis,Commune,N
+"Lueurs dans les Profondeurs",40,Démona,Améthyste,Commune,N
+"Lueurs dans les Profondeurs",141,Daisy,Saphir,Commune,N
+"Lueurs dans les Profondeurs",81,"Flynn Rider",Émeraude,"Peu commune",N
+"Lueurs dans les Profondeurs",27,"Nous entrerons dans la bande",Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",184,"David Xanatos",Acier,"Peu commune",N
+"Lueurs dans les Profondeurs",130,"Vite, à l'abri !",Rubis,Rare,N
+"Lueurs dans les Profondeurs",50,Crapaud,Améthyste,Rare,N
+"Lueurs dans les Profondeurs",30,"Page retrouvée",Ambre,"Peu commune",Y
+
+Givresort,1,Thomas,Ambre,Commune,N
+Givresort,40,Morgana,Améthyste,Commune,N
+Givresort,110,"Fa Zhou",Rubis,Commune,N
+Givresort,87,Rox,Émeraude,Commune,N
+Givresort,181,McCorne,Acier,Commune,N
+Givresort,164,Distraction,Saphir,Commune,N
+Givresort,86,Vixy,Émeraude,"Peu commune",N
+Givresort,52,Anna,Améthyste,"Peu commune",N
+Givresort,189,Gigi,Acier,"Peu commune",N
+Givresort,45,Bourriquet,Améthyste,Rare,N
+Givresort,116,"Sinister Mask",Rubis,Rare,N
+Givresort,119,Blizzard,Rubis,"Peu commune",Y
+
+"Invasion épineuse!",152,Sulli,Saphir,Commune,N
+"Invasion épineuse!",110,Yzma,Rubis,Commune,N
+"Invasion épineuse!",20,Jasmine,Ambre,Commune,N
+"Invasion épineuse!",93,"Mère Gothel",Émeraude,Commune,N
+"Invasion épineuse!",69,"Échapper de justesse",Améthyste,Commune,N
+"Invasion épineuse!",198,"Tremblez devant moi !",Acier,Commune,N
+"Invasion épineuse!",150,"Madame Hasagawa",Saphir,"Peu commune",N
+"Invasion épineuse!",6,"Celia Boa",Ambre,"Peu commune",N
+"Invasion épineuse!",88,Kevin,Émeraude,"Peu commune",N
+"Invasion épineuse!",196,Omnidroïde,Acier,Rare,N
+"Invasion épineuse!",59,"Aladdin & Génie",Améthyste,"Super rare",N
+"Invasion épineuse!",129,"Ming Lee",Rubis,"Super rare",Y
+
 "Hyperia City",10,"Miguel Rivera",Ambre,Commune,N
 "Hyperia City",161,"Doug Ramses",Saphir,Commune,N
 "Hyperia City",108,"Abigail Callaghan",Rubis,Commune,N
@@ -2546,56 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",155,Minnie,Saphir,"Super rare",N
 "Hyperia City",193,Arthur,Acier,"Super rare",N
 "Hyperia City",22,Dingo,Ambre,Rare,Y
-
-"Hyperia City",103,Heihei,Rubis,Commune,N
-"Hyperia City",72,"Go Go Tomago",Émeraude,Commune,N
-"Hyperia City",35,"Owen Burnett",Améthyste,Commune,N
-"Hyperia City",13,"Monsieur Manchas",Ambre,Commune,N
-"Hyperia City",149,Daisy,Saphir,Commune,N
-"Hyperia City",179,Napoléon,Acier,Commune,N
-"Hyperia City",99,"Réaction chimique",Émeraude,"Peu commune",N
-"Hyperia City",26,"Miguel Rivera",Ambre,"Peu commune",N
-"Hyperia City",190,"Seigneur Hector",Acier,"Peu commune",N
-"Hyperia City",171,Flash,Acier,Rare,N
-"Hyperia City",44,"Mamá Coco",Améthyste,Rare,N
-"Hyperia City",86,Fred,Émeraude,Rare,Y
-
-"Hyperia City",123,"Meilin Lee",Rubis,Commune,N
-"Hyperia City",98,"Provocation désinvolte",Émeraude,Commune,N
-"Hyperia City",45,"La Fée Clochette",Améthyste,Commune,N
-"Hyperia City",12,"Pat Junior",Ambre,Commune,N
-"Hyperia City",161,"Doug Ramses",Saphir,Commune,N
-"Hyperia City",203,"Gare centrale",Acier,Commune,N
-"Hyperia City",26,"Miguel Rivera",Ambre,"Peu commune",N
-"Hyperia City",190,"Seigneur Hector",Acier,"Peu commune",N
-"Hyperia City",135,"Royaume des ancêtres",Rubis,"Peu commune",N
-"Hyperia City",154,"Judy Hopps",Saphir,Rare,N
-"Hyperia City",14,"Nick Wilde",Ambre,"Super rare",N
-"Hyperia City",46,"Madame Mime",Améthyste,Commune,Y
-
-"Hyperia City",115,Peg,Rubis,Commune,N
-"Hyperia City",74,Kit,Émeraude,Commune,N
-"Hyperia City",35,"Owen Burnett",Améthyste,Commune,N
-"Hyperia City",1,"Fru Fru",Ambre,Commune,N
-"Hyperia City",163,"Tout semble auprès de lui très démodé",Saphir,Commune,N
-"Hyperia City",176,Tiana,Acier,Commune,N
-"Hyperia City",114,Jasper,Rubis,"Peu commune",N
-"Hyperia City",145,"Go Go Tomago",Saphir,"Peu commune",N
-"Hyperia City",73,"Molly Cunningham",Émeraude,"Peu commune",N
-"Hyperia City",200,"Je travaillerai sans trêve",Acier,Rare,N
-"Hyperia City",127,Mulan,Rubis,Légendaire,N
-"Hyperia City",7,"Priya Mangal",Ambre,Commune,Y
-
-"Hyperia City",132,"Photo de la famille Rivera",Rubis,Commune,N
-"Hyperia City",80,"Rebecca Cunningham",Émeraude,Commune,N
-"Hyperia City",39,Merlin,Améthyste,Commune,N
-"Hyperia City",32,"Pile d’enceintes",Ambre,Commune,N
-"Hyperia City",143,"Amélie & Amélia",Saphir,Commune,N
-"Hyperia City",176,Tiana,Acier,Commune,N
-"Hyperia City",25,"Nick Wilde",Ambre,"Peu commune",N
-"Hyperia City",188,Baloo,Acier,"Peu commune",N
-"Hyperia City",129,"Repousser les limites",Rubis,"Peu commune",N
-"Hyperia City",105,Dingo,Rubis,Rare,N
-"Hyperia City",187,Marie,Acier,Rare,N
-"Hyperia City",120,"Ernesto de la Cruz",Rubis,Rare,Y
 
