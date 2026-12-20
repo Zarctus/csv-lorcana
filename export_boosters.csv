@@ -1,4 +1,30 @@
 saison,number,nom,encre,rareté,is_foil
+Givresort,34,Zootopie,Ambre,Commune,N
+Givresort,40,Morgana,Améthyste,Commune,N
+Givresort,128,"Plus puissant que les ouragans",Rubis,Commune,N
+Givresort,81,Aladdin,Émeraude,Commune,N
+Givresort,175,"Li Shang",Acier,Commune,N
+Givresort,138,"Maman Gourou",Saphir,Commune,N
+Givresort,71,"Big Mama",Émeraude,"Peu commune",N
+Givresort,204,"Tour de Myster Mask",Acier,"Peu commune",N
+Givresort,153,"Calamity Fresque",Saphir,"Peu commune",N
+Givresort,187,Angela,Acier,"Super rare",N
+Givresort,103,"Ralph la Casse",Rubis,Légendaire,N
+Givresort,85,Rouky,Émeraude,Commune,Y
+
+Fabuleux,22,Ursula,Ambre,Commune,N
+Fabuleux,48,Elsa,Améthyste,Commune,N
+Fabuleux,84,Pégase,Émeraude,Commune,N
+Fabuleux,115,Gaston,Rubis,Commune,N
+Fabuleux,203,"Miroir de la Bête",Acier,Commune,N
+Fabuleux,144,Mufasa,Saphir,Commune,N
+Fabuleux,23,"La Reine de Cœur",Ambre,"Peu commune",N
+Fabuleux,187,Lawrence,Acier,"Peu commune",N
+Fabuleux,139,Fifi,Saphir,"Peu commune",N
+Fabuleux,192,"John Silver",Acier,Rare,N
+Fabuleux,64,"La plume magique",Améthyste,Rare,N
+Fabuleux,191,Hercule,Acier,Commune,Y
+
 Givresort,1,Thomas,Ambre,Commune,N
 Givresort,37,Tigrou,Améthyste,Commune,N
 Givresort,106,"Toros Bulba",Rubis,Commune,N
@@ -2572,30 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",28,"Never Too Far Apart",Ambre,Rare,N
 "Hyperia City",23,"Mickey Mouse",Ambre,"Super rare",N
 "Hyperia City",151,"Honey Lemon",Saphir,Commune,Y
-
-"Hyperia City",109,Pepita,Rubis,Commune,N
-"Hyperia City",82,Horace,Émeraude,Commune,N
-"Hyperia City",37,"David Xanatos",Améthyste,Commune,N
-"Hyperia City",12,"Pat Junior",Ambre,Commune,N
-"Hyperia City",140,Baymax,Saphir,Commune,N
-"Hyperia City",198,"Explosion d’encre",Acier,Commune,N
-"Hyperia City",117,"Héctor Rivera",Rubis,"Peu commune",N
-"Hyperia City",147,Lionheart,Saphir,"Peu commune",N
-"Hyperia City",76,Fred,Émeraude,"Peu commune",N
-"Hyperia City",153,Duchesse,Saphir,Rare,N
-"Hyperia City",193,Arthur,Acier,"Super rare",N
-"Hyperia City",76,Fred,Émeraude,"Peu commune",Y
-
-"Hyperia City",136,"Khan Stadium",Rubis,Commune,N
-"Hyperia City",92,Minnie,Émeraude,Commune,N
-"Hyperia City",38,Lexington,Améthyste,Commune,N
-"Hyperia City",13,"Monsieur Manchas",Ambre,Commune,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
-"Hyperia City",173,"Edgar Balthazar",Acier,Commune,N
-"Hyperia City",30,"Never Gonna Let You Cry",Ambre,"Peu commune",N
-"Hyperia City",202,"Avion pirate",Acier,"Peu commune",N
-"Hyperia City",130,"Elle jette tant de sorts",Rubis,"Peu commune",N
-"Hyperia City",155,Minnie,Saphir,"Super rare",N
-"Hyperia City",193,Arthur,Acier,"Super rare",N
-"Hyperia City",22,Dingo,Ambre,Rare,Y
 
