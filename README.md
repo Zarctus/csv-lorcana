@@ -6,11 +6,11 @@
 
 
 **Quelques liens aléatoires / Some random links**
-- *[Lorcana - Fabuleux - Dingo 74/204 - Rare Foil - ID=2010](https://www.vinted.fr/items/7108374484-lorcana-fabuleux-dingo-74204-rare-foil-id2010)*
-- *[Lorcana - Hyperia City - 4x Tout Le Monde Connaît Juanita 60/204 - Commune - ID=3325](https://www.vinted.fr/items/10976915491-lorcana-hyperia-city-4x-tout-le-monde-connait-juanita-60204-commune-id3325)*
-- *[Lorcana - Invasion épineuse! - Nobody Like U 35/204 - Rare Foil - ID=3006](https://www.vinted.fr/items/11000443184-lorcana-invasion-epineuse-nobody-like-u-35204-rare-foil-id3006)*
-- *[Lorcana - Lueurs dans les Profondeurs - 3x Francine 176/204 - Commune - ID=2365](https://www.vinted.fr/items/9940833731-lorcana-lueurs-dans-les-profondeurs-3x-francine-176204-commune-id2365)*
-- *[Lorcana - Premier Chapitre - 3x Tamatoa 159/204 - Super rare - ID=159](https://www.vinted.fr/items/5646786101-lorcana-premier-chapitre-3x-tamatoa-159204-super-rare-id159)*
+- *[Lorcana - Premier Chapitre - La Reine 56/204 - Super rare - ID=56](https://www.vinted.fr/items/5766811202-lorcana-premier-chapitre-la-reine-56204-super-rare-id56)*
+- *[Lorcana - Lueurs dans les Profondeurs - 3x Émilie Frappe 80/204 - Peu commune - ID=2269](https://www.vinted.fr/items/7544835210-lorcana-lueurs-dans-les-profondeurs-3x-emilie-frappe-80204-peu-commune-id2269)*
+- *[Lorcana - Contrées Inconnues - Buzz L'Éclair 91/204 - Légendaire - ID=2806](https://www.vinted.fr/items/8934285878-lorcana-contrees-inconnues-buzz-leclair-91204-legendaire-id2806)*
+- *[Lorcana - Fabuleux - La Reine 35/204 - Rare Foil - ID=1971](https://www.vinted.fr/items/7099720694-lorcana-fabuleux-la-reine-35204-rare-foil-id1971)*
+- *[Lorcana - L'ile d' Archazia - Fa Zhou 188/204 - Rare Foil - ID=1621](https://www.vinted.fr/items/6109976632-lorcana-lile-d-archazia-fa-zhou-188204-rare-foil-id1621)*
 
 
 **🔎 Recherches Lorcana par rareté / Search Lorcana by rarity**
@@ -44,20 +44,6 @@
 
 **🔎 Recherches Lorcana Foils uniquement / Search Lorcana Foils only**
 - *[#Lynadry_FOIL](https://www.vinted.fr/catalog?search_text=%23Lynadry_FOIL)*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <!-- BOOSTER_STATS_START -->
@@ -232,17 +218,3 @@
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
 <!-- BOOSTER_STATS_END -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
