@@ -1,4 +1,69 @@
 saison,number,nom,encre,rareté,is_foil
+"Hyperia City",4,Gazelle,Ambre,Commune,N
+"Hyperia City",167,"Prototype de boule chimique",Saphir,Commune,N
+"Hyperia City",110,Donald,Rubis,Commune,N
+"Hyperia City",80,"Rebecca Cunningham",Émeraude,Commune,N
+"Hyperia City",41,Archimède,Améthyste,Commune,N
+"Hyperia City",174,Kit,Acier,Commune,N
+"Hyperia City",175,Tic-Tac,Acier,"Peu commune",N
+"Hyperia City",16,"Elisa Maza",Ambre,"Peu commune",N
+"Hyperia City",114,Jasper,Rubis,"Peu commune",N
+"Hyperia City",18,Lionheart,Ambre,Rare,N
+"Hyperia City",93,"Honey Lemon",Émeraude,Rare,N
+"Hyperia City",223,Aurore,Ambre,Enchantée,Y
+
+Fabuleux,34,Atlantica,Ambre,Commune,N
+Fabuleux,49,Kuzco,Améthyste,Commune,N
+Fabuleux,80,"Mickey Mouse",Émeraude,Commune,N
+Fabuleux,128,"Sergent Tibs",Rubis,Commune,N
+Fabuleux,183,Bourriquet,Acier,Commune,N
+Fabuleux,169,"Panier de Noix de Coco",Saphir,Commune,N
+Fabuleux,59,Jafar,Améthyste,"Peu commune",N
+Fabuleux,99,"N'écoute que Moi",Émeraude,"Peu commune",N
+Fabuleux,113,Roxane,Rubis,"Peu commune",N
+Fabuleux,2,Pongo,Ambre,"Super rare",N
+Fabuleux,89,"John Silver",Émeraude,Légendaire,N
+Fabuleux,173,Nala,Acier,Rare,Y
+
+"Contrées Inconnues",112,"La grenouille",Rubis,Commune,N
+"Contrées Inconnues",24,"Julieta Madrigal",Ambre,Commune,N
+"Contrées Inconnues",35,Mor'du,Améthyste,Commune,N
+"Contrées Inconnues",140,Pâquerette,Saphir,Commune,N
+"Contrées Inconnues",77,Karting,Émeraude,Commune,N
+"Contrées Inconnues",177,Indestructiboy,Acier,Commune,N
+"Contrées Inconnues",5,"Pedro Madrigal",Ambre,"Peu commune",N
+"Contrées Inconnues",87,"Lyle Tiberius Rourke",Émeraude,"Peu commune",N
+"Contrées Inconnues",169,"Le Manuscrit du Berger",Saphir,"Peu commune",N
+"Contrées Inconnues",32,"Criez au secours et ils rappliquent",Ambre,Rare,N
+"Contrées Inconnues",149,"Edna Mode",Saphir,Rare,N
+"Contrées Inconnues",109,Zeus,Rubis,"Peu commune",Y
+
+"Invasion épineuse!",149,"Ellie Fredricksen",Saphir,Commune,N
+"Invasion épineuse!",121,"Roi Louie",Rubis,Commune,N
+"Invasion épineuse!",11,Kocoum,Ambre,Commune,N
+"Invasion épineuse!",76,"Buzz l'Éclair",Émeraude,Commune,N
+"Invasion épineuse!",40,"Winnie l'Ourson",Améthyste,Commune,N
+"Invasion épineuse!",192,Mulan,Acier,Commune,N
+"Invasion épineuse!",139,"Bonbonne de cris",Rubis,"Peu commune",N
+"Invasion épineuse!",57,Morph,Améthyste,"Peu commune",N
+"Invasion épineuse!",91,Rosie,Émeraude,"Peu commune",N
+"Invasion épineuse!",24,Sulli,Ambre,"Super rare",N
+"Invasion épineuse!",170,"Portail de la Porte du placard",Saphir,"Super rare",N
+"Invasion épineuse!",195,Maximus,Acier,Rare,Y
+
+"Lueurs dans les Profondeurs",22,"Della Duck",Ambre,Commune,N
+"Lueurs dans les Profondeurs",162,"Piste prometteuse",Saphir,Commune,N
+"Lueurs dans les Profondeurs",46,Mushu,Améthyste,Commune,N
+"Lueurs dans les Profondeurs",181,Minnie,Acier,Commune,N
+"Lueurs dans les Profondeurs",109,Rama,Rubis,Commune,N
+"Lueurs dans les Profondeurs",72,Kaa,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",136,"Sleepy Hollow",Rubis,"Peu commune",N
+"Lueurs dans les Profondeurs",43,Iago,Améthyste,"Peu commune",N
+"Lueurs dans les Profondeurs",199,"La Reine robot",Acier,"Peu commune",N
+"Lueurs dans les Profondeurs",60,"Chat du Cheshire",Améthyste,"Super rare",N
+"Lueurs dans les Profondeurs",189,"Prince charmant",Acier,Légendaire,N
+"Lueurs dans les Profondeurs",44,"Violette Campyloptère",Améthyste,Commune,Y
+
 Fabuleux,34,Atlantica,Ambre,Commune,N
 Fabuleux,61,"Pauvres âmes en perdition",Améthyste,Commune,N
 Fabuleux,96,Improviser,Émeraude,Commune,N
@@ -2533,69 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",85,Baymax,Émeraude,Rare,N
 "Hyperia City",164,"Recherche intensive",Saphir,Rare,N
 "Hyperia City",7,"Priya Mangal",Ambre,Commune,Y
-
-"Hyperia City",31,"Guitare ancestrale",Ambre,Commune,N
-"Hyperia City",150,"Hiro Hamada",Saphir,Commune,N
-"Hyperia City",108,"Abigail Callaghan",Rubis,Commune,N
-"Hyperia City",94,"Largage aérien",Émeraude,Commune,N
-"Hyperia City",42,"Tía Victoria",Améthyste,Commune,N
-"Hyperia City",199,"Livraison Khan Transport",Acier,Commune,N
-"Hyperia City",139,Wasabi,Saphir,"Peu commune",N
-"Hyperia City",76,Fred,Émeraude,"Peu commune",N
-"Hyperia City",49,"Fox Xanatos",Améthyste,"Peu commune",N
-"Hyperia City",85,Baymax,Émeraude,Rare,N
-"Hyperia City",164,"Recherche intensive",Saphir,Rare,N
-"Hyperia City",1,"Fru Fru",Ambre,Commune,Y
-
-"Hyperia City",33,"Bénédiction de Mamá Imelda",Ambre,Commune,N
-"Hyperia City",138,Cendrillon,Saphir,Commune,N
-"Hyperia City",132,"Photo de la famille Rivera",Rubis,Commune,N
-"Hyperia City",69,César,Émeraude,Commune,N
-"Hyperia City",60,"Tout le monde connaît Juanita",Améthyste,Commune,N
-"Hyperia City",185,Arthur,Acier,Commune,N
-"Hyperia City",135,"Royaume des ancêtres",Rubis,"Peu commune",N
-"Hyperia City",170,"Institut de Technologie",Saphir,"Peu commune",N
-"Hyperia City",68,"Chez Merlin, boutique et forge",Améthyste,"Peu commune",N
-"Hyperia City",53,Goliath,Améthyste,Rare,N
-"Hyperia City",120,"Ernesto de la Cruz",Rubis,Rare,N
-"Hyperia City",14,"Nick Wilde",Ambre,"Super rare",Y
-
-"Hyperia City",1,"Fru Fru",Ambre,Commune,N
-"Hyperia City",163,"Tout semble auprès de lui très démodé",Saphir,Commune,N
-"Hyperia City",136,"Khan Stadium",Rubis,Commune,N
-"Hyperia City",74,Kit,Émeraude,Commune,N
-"Hyperia City",62,"Higitus Figitus",Améthyste,Commune,N
-"Hyperia City",189,Koslov,Acier,Commune,N
-"Hyperia City",130,"Elle jette tant de sorts",Rubis,"Peu commune",N
-"Hyperia City",160,Clarabelle,Saphir,"Peu commune",N
-"Hyperia City",50,Brooklyn,Améthyste,"Peu commune",N
-"Hyperia City",154,"Judy Hopps",Saphir,Rare,N
-"Hyperia City",17,Powerline,Ambre,Légendaire,N
-"Hyperia City",98,"Provocation désinvolte",Émeraude,Commune,Y
-
-"Hyperia City",104,"Abby Park",Rubis,Commune,N
-"Hyperia City",96,"Voilà Super Baloo",Émeraude,Commune,N
-"Hyperia City",39,Merlin,Améthyste,Commune,N
-"Hyperia City",10,"Miguel Rivera",Ambre,Commune,N
-"Hyperia City",140,Baymax,Saphir,Commune,N
-"Hyperia City",185,Arthur,Acier,Commune,N
-"Hyperia City",129,"Repousser les limites",Rubis,"Peu commune",N
-"Hyperia City",166,"Boule chimique aveuglante",Saphir,"Peu commune",N
-"Hyperia City",66,"Baguette de Merlin",Améthyste,"Peu commune",N
-"Hyperia City",177,Raya,Acier,Rare,N
-"Hyperia City",54,Dante,Améthyste,"Super rare",N
-"Hyperia City",182,Toulouse,Acier,"Peu commune",Y
-
-"Hyperia City",113,"Cruella d'Enfer",Rubis,Commune,N
-"Hyperia City",82,Horace,Émeraude,Commune,N
-"Hyperia City",43,Dante,Améthyste,Commune,N
-"Hyperia City",4,Gazelle,Ambre,Commune,N
-"Hyperia City",167,"Prototype de boule chimique",Saphir,Commune,N
-"Hyperia City",185,Arthur,Acier,Commune,N
-"Hyperia City",3,"Max Dingo",Ambre,"Peu commune",N
-"Hyperia City",114,Jasper,Rubis,"Peu commune",N
-"Hyperia City",145,"Go Go Tomago",Saphir,"Peu commune",N
-"Hyperia City",102,"Le Haricot magique",Émeraude,Rare,N
-"Hyperia City",17,Powerline,Ambre,Légendaire,N
-"Hyperia City",157,Cendrillon,Saphir,"Super rare",Y
 

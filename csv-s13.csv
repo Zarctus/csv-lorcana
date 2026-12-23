@@ -9,7 +9,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 8;"Priya Mangal";Commune;Ambre;18;1
 9;"Miriam Mendelsohn";Commune;Ambre;21;1
 10;Lilo;Commune;Ambre;18;0
-11;Kocoum;Commune;Ambre;16;1
+11;Kocoum;Commune;Ambre;17;1
 12;Pocahontas;Rare;Ambre;0;0
 13;Woody;Commune;Ambre;17;1
 14;"Abby Park";"Peu commune";Ambre;11;0
@@ -22,7 +22,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 21;"Bob Razowski";Commune;Ambre;13;3
 22;"Le Seigneur des Ténèbres";Légendaire;Ambre;3;0
 23;"Maman Gourou";Commune;Ambre;21;0
-24;Sulli;"Super rare";Ambre;1;0
+24;Sulli;"Super rare";Ambre;2;0
 25;"Mirabel Madrigal";Rare;Ambre;5;1
 26;Ursula;Rare;Ambre;4;1
 27;"Pocahontas & Meeko";Légendaire;"Ambre, Améthyste";1;0
@@ -38,7 +38,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 37;"Tour de Raiponce";"Peu commune";Ambre;12;0
 38;Ritournel;Commune;Améthyste;20;0
 39;Maléfique;Commune;Améthyste;16;0
-40;"Winnie l'Ourson";Commune;Améthyste;17;2
+40;"Winnie l'Ourson";Commune;Améthyste;18;2
 41;Panique;Commune;Améthyste;19;1
 42;Lumpy;"Peu commune";Améthyste;14;0
 43;Abu;"Peu commune";Améthyste;12;2
@@ -55,7 +55,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 54;Heihei;Rare;Améthyste;5;0
 55;Héra;"Peu commune";Améthyste;10;1
 56;"La Fée Clochette";"Peu commune";Améthyste;13;0
-57;Morph;"Peu commune";Améthyste;3;1
+57;Morph;"Peu commune";Améthyste;4;1
 58;"Peter Pan";Commune;Améthyste;14;0
 59;"Aladdin & Génie";"Super rare";"Améthyste, Émeraude";2;0
 60;"Peter Pan & La Fée Clochette";"Super rare";"Améthyste, Rubis";4;0
@@ -74,7 +74,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 73;"Cercle de pierres";Rare;Améthyste;3;1
 74;"Carl Fredricksen";"Peu commune";Émeraude;13;0
 75;"Ellie Fredricksen";Commune;Émeraude;18;0
-76;"Buzz l'Éclair";Commune;Émeraude;16;0
+76;"Buzz l'Éclair";Commune;Émeraude;17;0
 77;"Buzz l'Éclair";Rare;Émeraude;7;0
 78;Grignotin;Rare;Émeraude;3;0
 79;Russell;"Super rare";Émeraude;6;0
@@ -89,7 +89,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 88;Kevin;"Peu commune";Émeraude;12;0
 89;"Peter Pan";Rare;Émeraude;6;0
 90;Rouky;"Peu commune";Émeraude;9;0
-91;Rosie;"Peu commune";Émeraude;10;0
+91;Rosie;"Peu commune";Émeraude;11;0
 92;"Dr Raidi Moudugenou";Rare;Émeraude;0;0
 93;"Mère Gothel";Commune;Émeraude;23;1
 94;"Rox & Rouky";Rare;Émeraude;1;0
@@ -119,7 +119,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 118;Pacha;"Peu commune";Rubis;11;2
 119;"Sun Yee";"Peu commune";Rubis;11;0
 120;"Grand-mère Wu";Rare;Rubis;6;0
-121;"Roi Louie";Commune;Rubis;19;0
+121;"Roi Louie";Commune;Rubis;20;0
 122;"La Bête";Commune;Rubis;16;0
 123;"Léon Bogue";Rare;Rubis;1;0
 124;Donald;Commune;Rubis;18;0
@@ -137,7 +137,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 136;Roar !;Commune;Rubis;23;1
 137;"Vision prophétique";"Peu commune";Rubis;11;1
 138;"Ce sera génial !";Commune;Rubis;14;3
-139;"Bonbonne de cris";"Peu commune";Rubis;12;2
+139;"Bonbonne de cris";"Peu commune";Rubis;13;2
 140;"Grappe de ballons";Rare;Rubis;6;0
 141;"Château de la Bête";Rare;Rubis;7;0
 142;"Maison de Carl";Rare;Rubis;8;0
@@ -147,7 +147,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 146;Merlin;Rare;Saphir;4;0
 147;Poker-Naze;Légendaire;Saphir;4;1
 148;Belle;Commune;Saphir;15;0
-149;"Ellie Fredricksen";Commune;Saphir;19;1
+149;"Ellie Fredricksen";Commune;Saphir;20;1
 150;"Madame Hasagawa";"Peu commune";Saphir;12;0
 151;Alpha;Rare;Saphir;9;2
 152;Sulli;Commune;Saphir;21;1
@@ -168,7 +168,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 167;"Recherche ciblée";Commune;Saphir;19;1
 168;"En route et sauve qui peut !";Commune;Saphir;18;0
 169;Sursaut;Commune;Saphir;17;0
-170;"Portail de la Porte du placard";"Super rare";Saphir;6;0
+170;"Portail de la Porte du placard";"Super rare";Saphir;7;0
 171;"Invocateur d’encre de Hana";"Peu commune";Saphir;12;0
 172;"Bonbonne de rire";Rare;Saphir;3;1
 173;"Collier traducteur";Rare;Saphir;9;0
@@ -190,10 +190,10 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 189;"Flynn Rider";Commune;Acier;17;0
 190;"Chef cuisinier excédé";"Peu commune";Acier;10;0
 191;Kronk;Rare;Acier;5;0
-192;Mulan;Commune;Acier;10;0
+192;Mulan;Commune;Acier;11;0
 193;Diablo;Commune;Acier;18;3
 194;Scar;Légendaire;Acier;2;0
-195;Maximus;Rare;Acier;6;1
+195;Maximus;Rare;Acier;6;2
 196;Omnidroïde;Rare;Acier;1;0
 197;"La Plante";"Super rare";Acier;5;0
 198;"Tremblez devant moi !";Commune;Acier;19;0
