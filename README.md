@@ -6,11 +6,11 @@
 
 
 **Quelques liens aléatoires / Some random links**
-- *[Lorcana - Premier Chapitre - La Reine 56/204 - Super rare - ID=56](https://www.vinted.fr/items/5766811202-lorcana-premier-chapitre-la-reine-56204-super-rare-id56)*
-- *[Lorcana - Lueurs dans les Profondeurs - 3x Émilie Frappe 80/204 - Peu commune - ID=2269](https://www.vinted.fr/items/7544835210-lorcana-lueurs-dans-les-profondeurs-3x-emilie-frappe-80204-peu-commune-id2269)*
-- *[Lorcana - Contrées Inconnues - Buzz L'Éclair 91/204 - Légendaire - ID=2806](https://www.vinted.fr/items/8934285878-lorcana-contrees-inconnues-buzz-leclair-91204-legendaire-id2806)*
-- *[Lorcana - Fabuleux - La Reine 35/204 - Rare Foil - ID=1971](https://www.vinted.fr/items/7099720694-lorcana-fabuleux-la-reine-35204-rare-foil-id1971)*
-- *[Lorcana - L'ile d' Archazia - Fa Zhou 188/204 - Rare Foil - ID=1621](https://www.vinted.fr/items/6109976632-lorcana-lile-d-archazia-fa-zhou-188204-rare-foil-id1621)*
+- *[Lorcana - Givresort - Ralph La Casse 103/204 - Légendaire - ID=2566](https://www.vinted.fr/items/11279342671-lorcana-givresort-ralph-la-casse-103204-legendaire-id2566)*
+- *[Lorcana - Lueurs dans les Profondeurs - Madame De Trémaine 233/204 - Enchantée Foil - ID=2422](https://www.vinted.fr/items/9863612234-lorcana-lueurs-dans-les-profondeurs-madame-de-tremaine-233204-enchantee-foil-id2422)*
+- *[Lorcana - Givresort - 3x Gigi 189/204 - Peu commune - ID=2652](https://www.vinted.fr/items/9919333273-lorcana-givresort-3x-gigi-189204-peu-commune-id2652)*
+- *[Lorcana - Fabuleux - 3x Lanterne 32/204 - Rare - ID=1968](https://www.vinted.fr/items/8249151887-lorcana-fabuleux-3x-lanterne-32204-rare-id1968)*
+- *[Lorcana - Hyperia City - Tiana 196/204 - Légendaire - ID=3461](https://www.vinted.fr/items/10400776043-lorcana-hyperia-city-tiana-196204-legendaire-id3461)*
 
 
 **🔎 Recherches Lorcana par rareté / Search Lorcana by rarity**
@@ -44,20 +44,6 @@
 
 **🔎 Recherches Lorcana Foils uniquement / Search Lorcana Foils only**
 - *[#Lynadry_FOIL](https://www.vinted.fr/catalog?search_text=%23Lynadry_FOIL)*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <!-- BOOSTER_STATS_START -->
@@ -232,17 +218,3 @@
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
 <!-- BOOSTER_STATS_END -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
