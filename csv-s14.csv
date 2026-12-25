@@ -1,5 +1,5 @@
 card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
-1;"Fru Fru";Commune;Ambre;22;2
+1;"Fru Fru";Commune;Ambre;23;2
 2;Abuelita;Commune;Ambre;24;0
 3;"Max Dingo";"Peu commune";Ambre;14;1
 4;Gazelle;Commune;Ambre;24;2
@@ -37,7 +37,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 36;Eurêka;"Peu commune";Améthyste;16;4
 37;"David Xanatos";Commune;Améthyste;22;2
 38;Lexington;Commune;Améthyste;24;2
-39;Merlin;Commune;Améthyste;22;0
+39;Merlin;Commune;Améthyste;23;0
 40;Pepita;"Peu commune";Améthyste;18;0
 41;Archimède;Commune;Améthyste;22;1
 42;"Tía Victoria";Commune;Améthyste;24;1
@@ -47,7 +47,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 46;"Madame Mime";Commune;Améthyste;22;1
 47;"Ombre de Peter Pan";"Peu commune";Améthyste;15;0
 48;Dante;"Peu commune";Améthyste;13;1
-49;"Fox Xanatos";"Peu commune";Améthyste;11;0
+49;"Fox Xanatos";"Peu commune";Améthyste;12;0
 50;Brooklyn;"Peu commune";Améthyste;15;1
 51;"Mamá Imelda";Rare;Améthyste;7;1
 52;Merlin;Rare;Améthyste;8;0
@@ -74,7 +74,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 73;"Molly Cunningham";"Peu commune";Émeraude;15;0
 74;Kit;Commune;Émeraude;23;2
 75;Belle;"Peu commune";Émeraude;15;0
-76;Fred;"Peu commune";Émeraude;12;1
+76;Fred;"Peu commune";Émeraude;13;1
 77;"Capitaine Crochet";"Peu commune";Émeraude;13;0
 78;Jock;Commune;Émeraude;23;0
 79;Lady;"Peu commune";Émeraude;17;1
@@ -86,7 +86,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 85;Baymax;Rare;Émeraude;7;0
 86;Fred;Rare;Émeraude;5;3
 87;"Lester l’opossum";"Peu commune";Émeraude;14;1
-88;"Don Carnage";"Super rare";Émeraude;0;2
+88;"Don Carnage";"Super rare";Émeraude;1;2
 89;"Max Dingo";Légendaire;Émeraude;0;0
 90;Belle;Légendaire;Émeraude;4;1
 91;Fred;Commune;Émeraude;23;2
@@ -94,7 +94,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 93;"Honey Lemon";Rare;Émeraude;6;0
 94;"Largage aérien";Commune;Émeraude;24;1
 95;"Above the Crowd";Rare;Émeraude;8;0
-96;"Voilà Super Baloo";Commune;Émeraude;21;1
+96;"Voilà Super Baloo";Commune;Émeraude;22;1
 97;"Ce sont les affaires";Rare;Émeraude;8;2
 98;"Provocation désinvolte";Commune;Émeraude;24;4
 99;"Réaction chimique";"Peu commune";Émeraude;14;1
@@ -102,7 +102,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 101;"Tour de Pise";Rare;Émeraude;7;2
 102;"Le Haricot magique";Rare;Émeraude;9;0
 103;Heihei;Commune;Rubis;21;2
-104;"Abby Park";Commune;Rubis;22;3
+104;"Abby Park";Commune;Rubis;23;3
 105;Dingo;Rare;Rubis;7;0
 106;"Héctor Rivera";Légendaire;Rubis;6;0
 107;Yama;"Peu commune";Rubis;16;0
@@ -125,7 +125,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 124;Roxane;Rare;Rubis;4;1
 125;Wasabi;"Super rare";Rubis;3;1
 126;"Madame de Trémaine";"Super rare";Rubis;7;1
-127;Mulan;Légendaire;Rubis;0;0
+127;Mulan;Légendaire;Rubis;1;0
 128;"Tactiques d'intimidation";"Peu commune";Rubis;13;0
 129;"Repousser les limites";"Peu commune";Rubis;13;1
 130;"Elle jette tant de sorts";"Peu commune";Rubis;16;2
@@ -139,13 +139,13 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 138;Cendrillon;Commune;Saphir;19;1
 139;Wasabi;"Peu commune";Saphir;16;5
 140;Baymax;Commune;Saphir;22;3
-141;"Roi Louie";Commune;Saphir;23;0
+141;"Roi Louie";Commune;Saphir;23;1
 142;Lafayette;"Peu commune";Saphir;17;2
 143;"Amélie & Amélia";Commune;Saphir;24;1
 144;"Honey Lemon";"Peu commune";Saphir;15;4
 145;"Go Go Tomago";"Peu commune";Saphir;15;2
 146;"Madame Mime";Commune;Saphir;22;2
-147;Lionheart;"Peu commune";Saphir;11;0
+147;Lionheart;"Peu commune";Saphir;12;0
 148;Priscilla;Rare;Saphir;7;2
 149;Daisy;Commune;Saphir;22;2
 150;"Hiro Hamada";Commune;Saphir;23;1
@@ -161,7 +161,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 160;Clarabelle;"Peu commune";Saphir;14;0
 161;"Doug Ramses";Commune;Saphir;21;3
 162;"La fin de l’obscurantisme";Rare;Saphir;8;2
-163;"Tout semble auprès de lui très démodé";Commune;Saphir;22;0
+163;"Tout semble auprès de lui très démodé";Commune;Saphir;23;0
 164;"Recherche intensive";Rare;Saphir;8;2
 165;"Du balai !";"Peu commune";Saphir;14;1
 166;"Boule chimique aveuglante";"Peu commune";Saphir;13;1
@@ -171,7 +171,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 170;"Institut de Technologie";"Peu commune";Saphir;15;2
 171;Flash;Rare;Acier;2;0
 172;Arthur;Rare;Acier;5;1
-173;"Edgar Balthazar";Commune;Acier;22;1
+173;"Edgar Balthazar";Commune;Acier;23;1
 174;Kit;Commune;Acier;22;2
 175;Tic-Tac;"Peu commune";Acier;18;0
 176;Tiana;Commune;Acier;23;0

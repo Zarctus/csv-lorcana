@@ -1,4 +1,43 @@
 saison,number,nom,encre,rareté,is_foil
+"Lueurs dans les Profondeurs",28,"Berceuse de la Lune de Della",Ambre,Commune,N
+"Lueurs dans les Profondeurs",160,"Mickey Mouse",Saphir,Commune,N
+"Lueurs dans les Profondeurs",45,Elsa,Améthyste,Commune,N
+"Lueurs dans les Profondeurs",179,Basil,Acier,Commune,N
+"Lueurs dans les Profondeurs",133,"Feu du Dragon",Rubis,Commune,N
+"Lueurs dans les Profondeurs",96,Croque !,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",113,"La Bête",Rubis,"Peu commune",N
+"Lueurs dans les Profondeurs",53,Nana,Améthyste,"Peu commune",N
+"Lueurs dans les Profondeurs",9,Zaza,Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",200,"L'épée d'Hercule",Acier,Rare,N
+"Lueurs dans les Profondeurs",122,"Elisa Maza",Rubis,Rare,N
+"Lueurs dans les Profondeurs",51,Coldstone,Améthyste,Rare,Y
+
+"Lueurs dans les Profondeurs",175,Clawhauser,Acier,Commune,N
+"Lueurs dans les Profondeurs",4,"Le destrier sans tête",Ambre,Commune,N
+"Lueurs dans les Profondeurs",70,L’amoureux,Émeraude,Commune,N
+"Lueurs dans les Profondeurs",106,"La Fée Clochette",Rubis,Commune,N
+"Lueurs dans les Profondeurs",40,Démona,Améthyste,Commune,N
+"Lueurs dans les Profondeurs",141,Daisy,Saphir,Commune,N
+"Lueurs dans les Profondeurs",126,Mulan,Rubis,"Peu commune",N
+"Lueurs dans les Profondeurs",47,Arsène,Améthyste,"Peu commune",N
+"Lueurs dans les Profondeurs",26,"Rechercher des indices",Ambre,"Peu commune",N
+"Lueurs dans les Profondeurs",29,"Le Cavalier attaque !",Ambre,Rare,N
+"Lueurs dans les Profondeurs",54,"Miss Tick",Améthyste,"Super rare",N
+"Lueurs dans les Profondeurs",147,Eurêka,Saphir,"Peu commune",Y
+
+"Hyperia City",1,"Fru Fru",Ambre,Commune,N
+"Hyperia City",163,"Tout semble auprès de lui très démodé",Saphir,Commune,N
+"Hyperia City",104,"Abby Park",Rubis,Commune,N
+"Hyperia City",96,"Voilà Super Baloo",Émeraude,Commune,N
+"Hyperia City",39,Merlin,Améthyste,Commune,N
+"Hyperia City",173,"Edgar Balthazar",Acier,Commune,N
+"Hyperia City",147,Lionheart,Saphir,"Peu commune",N
+"Hyperia City",76,Fred,Émeraude,"Peu commune",N
+"Hyperia City",49,"Fox Xanatos",Améthyste,"Peu commune",N
+"Hyperia City",88,"Don Carnage",Émeraude,"Super rare",N
+"Hyperia City",127,Mulan,Rubis,Légendaire,N
+"Hyperia City",141,"Roi Louie",Saphir,Commune,Y
+
 "Hyperia City",4,Gazelle,Ambre,Commune,N
 "Hyperia City",167,"Prototype de boule chimique",Saphir,Commune,N
 "Hyperia City",110,Donald,Rubis,Commune,N
@@ -2559,43 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",102,"Le Haricot magique",Émeraude,Rare,N
 "Hyperia City",83,"Shere Khan",Émeraude,"Super rare",N
 "Hyperia City",112,"Tadashi Hamada",Rubis,"Peu commune",Y
-
-"Hyperia City",9,"Judy Hopps",Ambre,Commune,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
-"Hyperia City",132,"Photo de la famille Rivera",Rubis,Commune,N
-"Hyperia City",80,"Rebecca Cunningham",Émeraude,Commune,N
-"Hyperia City",39,Merlin,Améthyste,Commune,N
-"Hyperia City",180,Turbo,Acier,Commune,N
-"Hyperia City",99,"Réaction chimique",Émeraude,"Peu commune",N
-"Hyperia City",30,"Never Gonna Let You Cry",Ambre,"Peu commune",N
-"Hyperia City",202,"Avion pirate",Acier,"Peu commune",N
-"Hyperia City",154,"Judy Hopps",Saphir,Rare,N
-"Hyperia City",193,Arthur,Acier,"Super rare",N
-"Hyperia City",82,Horace,Émeraude,Commune,Y
-
-"Hyperia City",2,Abuelita,Ambre,Commune,N
-"Hyperia City",151,"Honey Lemon",Saphir,Commune,N
-"Hyperia City",109,Pepita,Rubis,Commune,N
-"Hyperia City",82,Horace,Émeraude,Commune,N
-"Hyperia City",37,"David Xanatos",Améthyste,Commune,N
-"Hyperia City",181,"Seigneur Kay",Acier,Commune,N
-"Hyperia City",135,"Royaume des ancêtres",Rubis,"Peu commune",N
-"Hyperia City",170,"Institut de Technologie",Saphir,"Peu commune",N
-"Hyperia City",68,"Chez Merlin, boutique et forge",Améthyste,"Peu commune",N
-"Hyperia City",169,"Nano-Sac amélioré",Saphir,Rare,N
-"Hyperia City",106,"Héctor Rivera",Rubis,Légendaire,N
-"Hyperia City",54,Dante,Améthyste,"Super rare",Y
-
-"Hyperia City",12,"Pat Junior",Ambre,Commune,N
-"Hyperia City",161,"Doug Ramses",Saphir,Commune,N
-"Hyperia City",113,"Cruella d'Enfer",Rubis,Commune,N
-"Hyperia City",82,Horace,Émeraude,Commune,N
-"Hyperia City",43,Dante,Améthyste,Commune,N
-"Hyperia City",203,"Gare centrale",Acier,Commune,N
-"Hyperia City",178,"Woolter le bélier & Jessie le bélier",Acier,"Peu commune",N
-"Hyperia City",6,"Miriam Mendelsohn",Ambre,"Peu commune",N
-"Hyperia City",116,Stacey,Rubis,"Peu commune",N
-"Hyperia City",85,Baymax,Émeraude,Rare,N
-"Hyperia City",164,"Recherche intensive",Saphir,Rare,N
-"Hyperia City",7,"Priya Mangal",Ambre,Commune,Y
 
