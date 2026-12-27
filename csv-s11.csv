@@ -23,7 +23,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 22;Pocahontas;Légendaire;Ambre;1;0
 23;Simba;"Peu commune";Ambre;10;2
 24;Bambi;"Super rare";Ambre;1;0
-25;Angel;"Peu commune";Ambre;11;0
+25;Angel;"Peu commune";Ambre;8;0
 26;"Veuve Tartine";Rare;Ambre;3;0
 27;Percy;Commune;Ambre;15;0
 28;"Tempête violente";"Super rare";Ambre;0;0
@@ -143,7 +143,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 142;Sina;Commune;Saphir;14;0
 143;"Cuicui Bourbifoot";Commune;Saphir;17;1
 144;Daisy;"Peu commune";Saphir;10;0
-145;"Myster Mask";"Peu commune";Saphir;3;0
+145;"Myster Mask";"Peu commune";Saphir;0;0
 146;"Jiminy Cricket";"Peu commune";Saphir;9;0
 147;Porcinet;Rare;Saphir;6;1
 148;"Grand-mère Tala";Rare;Saphir;1;1
