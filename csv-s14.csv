@@ -54,7 +54,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 53;Goliath;Rare;Améthyste;7;0
 54;Dante;"Super rare";Améthyste;5;2
 55;Raiponce;Légendaire;Améthyste;1;0
-56;Démona;"Super rare";Améthyste;4;0
+56;Démona;"Super rare";Améthyste;1;0
 57;Merlin;"Super rare";Améthyste;4;0
 58;Archimède;Rare;Améthyste;6;0
 59;"Madame Mime";Légendaire;Améthyste;5;0
@@ -185,7 +185,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 184;"Seigneur Pélinore";"Peu commune";Acier;15;0
 185;Arthur;Commune;Acier;23;2
 186;Berlioz;Rare;Acier;9;1
-187;Marie;Rare;Acier;6;3
+187;Marie;Rare;Acier;3;3
 188;Baloo;"Peu commune";Acier;14;2
 189;Koslov;Commune;Acier;22;3
 190;"Seigneur Hector";"Peu commune";Acier;17;2
