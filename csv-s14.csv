@@ -7,14 +7,14 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 6;"Miriam Mendelsohn";"Peu commune";Ambre;14;1
 7;"Priya Mangal";Commune;Ambre;22;3
 8;Yax;"Peu commune";Ambre;16;1
-9;"Judy Hopps";Commune;Ambre;20;1
+9;"Judy Hopps";Commune;Ambre;17;1
 10;"Miguel Rivera";Commune;Ambre;21;1
 11;"Nick Wilde";Rare;Ambre;8;2
 12;"Pat Junior";Commune;Ambre;23;3
 13;"Monsieur Manchas";Commune;Ambre;23;0
 14;"Nick Wilde";"Super rare";Ambre;0;0
 15;Clawhauser;"Peu commune";Ambre;15;0
-16;"Elisa Maza";"Peu commune";Ambre;9;0
+16;"Elisa Maza";"Peu commune";Ambre;6;0
 17;Powerline;Légendaire;Ambre;5;2
 18;Lionheart;Rare;Ambre;1;0
 19;Aurore;Légendaire;Ambre;0;0
@@ -22,8 +22,8 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 21;"Miguel Rivera";Rare;Ambre;6;1
 22;Dingo;Rare;Ambre;8;1
 23;"Mickey Mouse";"Super rare";Ambre;0;1
-24;"Judy Hopps";Rare;Ambre;2;1
-25;"Nick Wilde";"Peu commune";Ambre;12;1
+24;"Judy Hopps";Rare;Ambre;0;0
+25;"Nick Wilde";"Peu commune";Ambre;8;1
 26;"Miguel Rivera";"Peu commune";Ambre;17;0
 27;"Prends la route et oublie tes soucis";Rare;Ambre;7;0
 28;"Never Too Far Apart";Rare;Ambre;5;1
