@@ -1,4 +1,82 @@
 saison,number,nom,encre,rareté,is_foil
+Givresort,38,"Fraîcheneige von Frimas",Améthyste,Commune,N
+Givresort,4,Pumbaa,Ambre,Commune,N
+Givresort,95,"Bataille de boules de neige",Émeraude,Commune,N
+Givresort,117,Hercule,Rubis,Commune,N
+Givresort,180,"Amos Slade",Acier,Commune,N
+Givresort,142,Sina,Saphir,Commune,N
+Givresort,65,"Collier de la mère",Améthyste,"Peu commune",N
+Givresort,3,Doudou,Ambre,"Peu commune",N
+Givresort,183,"Li Shang",Acier,"Peu commune",N
+Givresort,49,Génie,Améthyste,Rare,N
+Givresort,19,"Jumba Jookiba",Ambre,Rare,N
+Givresort,1,Thomas,Ambre,Commune,Y
+
+Givresort,67,"Pot de miel",Améthyste,Commune,N
+Givresort,10,Cromeyer,Ambre,Commune,N
+Givresort,85,Rouky,Émeraude,Commune,N
+Givresort,113,Iduna,Rubis,Commune,N
+Givresort,185,Stitch,Acier,Commune,N
+Givresort,160,"Balthazar Picsou",Saphir,Commune,N
+Givresort,11,Powhatan,Ambre,"Peu commune",N
+Givresort,119,Blizzard,Rubis,"Peu commune",N
+Givresort,199,Givresort,Acier,"Peu commune",N
+Givresort,155,Vaiana,Saphir,Légendaire,N
+Givresort,93,Donald,Émeraude,Légendaire,N
+Givresort,117,Hercule,Rubis,Commune,Y
+
+Givresort,56,Lumpy,Améthyste,Commune,N
+Givresort,27,Percy,Ambre,Commune,N
+Givresort,94,"Crois-moi j'ai vu pire",Émeraude,Commune,N
+Givresort,128,"Plus puissant que les ouragans",Rubis,Commune,N
+Givresort,201,"Jumelles de théâtre infra-rose",Acier,Commune,N
+Givresort,143,"Cuicui Bourbifoot",Saphir,Commune,N
+Givresort,39,Flit,Améthyste,"Peu commune",N
+Givresort,199,Givresort,Acier,"Peu commune",N
+Givresort,137,"Petit Gourou",Saphir,"Peu commune",N
+Givresort,100,"Rétro-fusil à évolution",Émeraude,Rare,N
+Givresort,26,"Veuve Tartine",Ambre,Rare,N
+Givresort,197,"La terreur qui corrige les erreurs",Acier,Commune,Y
+
+Givresort,38,"Fraîcheneige von Frimas",Améthyste,Commune,N
+Givresort,12,Sarabi,Ambre,Commune,N
+Givresort,94,"Crois-moi j'ai vu pire",Émeraude,Commune,N
+Givresort,136,"Château de la Bête",Rubis,Commune,N
+Givresort,181,McCorne,Acier,Commune,N
+Givresort,142,Sina,Saphir,Commune,N
+Givresort,71,"Big Mama",Émeraude,"Peu commune",N
+Givresort,41,"Coco Lapin",Améthyste,"Peu commune",N
+Givresort,146,"Jiminy Cricket",Saphir,"Peu commune",N
+Givresort,90,Rox,Émeraude,Rare,N
+Givresort,158,Belle,Saphir,"Super rare",N
+Givresort,118,"La Bête",Rubis,"Super rare",Y
+
+Givresort,62,"Viens te battre !",Améthyste,Commune,N
+Givresort,34,Zootopie,Ambre,Commune,N
+Givresort,81,Aladdin,Émeraude,Commune,N
+Givresort,106,"Toros Bulba",Rubis,Commune,N
+Givresort,201,"Jumelles de théâtre infra-rose",Acier,Commune,N
+Givresort,143,"Cuicui Bourbifoot",Saphir,Commune,N
+Givresort,18,Pikly,Ambre,"Peu commune",N
+Givresort,132,"Tombe solitaire",Rubis,"Peu commune",N
+Givresort,176,Gantu,Acier,"Peu commune",N
+Givresort,154,Pat,Saphir,Rare,N
+Givresort,193,"John Smith",Acier,"Super rare",N
+Givresort,56,Lumpy,Améthyste,Commune,Y
+
+Givresort,35,Nala,Améthyste,Commune,N
+Givresort,30,"Maman te protégera",Ambre,Commune,N
+Givresort,85,Rouky,Émeraude,Commune,N
+Givresort,110,"Fa Zhou",Rubis,Commune,N
+Givresort,200,"Presque invincible",Acier,Commune,N
+Givresort,161,Tui,Saphir,Commune,N
+Givresort,23,Simba,Ambre,"Peu commune",N
+Givresort,111,Liquidator,Rubis,"Peu commune",N
+Givresort,204,"Tour de Myster Mask",Acier,"Peu commune",N
+Givresort,202,"Le Myster Quack",Acier,Rare,N
+Givresort,88,Minnie,Émeraude,Rare,N
+Givresort,138,"Maman Gourou",Saphir,Commune,Y
+
 "Lueurs dans les Profondeurs",10,Gurgi,Ambre,Commune,N
 "Lueurs dans les Profondeurs",146,Génie,Saphir,Commune,N
 "Lueurs dans les Profondeurs",61,"Ouste !",Améthyste,Commune,N
@@ -2520,82 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",97,"Ce sont les affaires",Émeraude,Rare,N
 "Hyperia City",67,"Roller Invocateur d’Encre",Améthyste,Rare,N
 "Hyperia City",90,Belle,Émeraude,Légendaire,Y
-
-"Hyperia City",13,"Monsieur Manchas",Ambre,Commune,N
-"Hyperia City",137,"Carl Fredricksen",Saphir,Commune,N
-"Hyperia City",118,"Ernesto de la Cruz",Rubis,Commune,N
-"Hyperia City",91,Fred,Émeraude,Commune,N
-"Hyperia City",62,"Higitus Figitus",Améthyste,Commune,N
-"Hyperia City",191,Baloo,Acier,Commune,N
-"Hyperia City",142,Lafayette,Saphir,"Peu commune",N
-"Hyperia City",71,"Hiro Hamada",Émeraude,"Peu commune",N
-"Hyperia City",40,Pepita,Améthyste,"Peu commune",N
-"Hyperia City",186,Berlioz,Acier,Rare,N
-"Hyperia City",59,"Madame Mime",Améthyste,Légendaire,N
-"Hyperia City",82,Horace,Émeraude,Commune,Y
-
-"Hyperia City",1,"Fru Fru",Ambre,Commune,N
-"Hyperia City",163,"Tout semble auprès de lui très démodé",Saphir,Commune,N
-"Hyperia City",104,"Abby Park",Rubis,Commune,N
-"Hyperia City",96,"Voilà Super Baloo",Émeraude,Commune,N
-"Hyperia City",39,Merlin,Améthyste,Commune,N
-"Hyperia City",199,"Livraison Khan Transport",Acier,Commune,N
-"Hyperia City",183,"Chef Bogo",Acier,"Peu commune",N
-"Hyperia City",8,Yax,Ambre,"Peu commune",N
-"Hyperia City",117,"Héctor Rivera",Rubis,"Peu commune",N
-"Hyperia City",177,Raya,Acier,Rare,N
-"Hyperia City",19,Aurore,Ambre,Légendaire,N
-"Hyperia City",218,Wasabi,Saphir,Épique,Y
-
-"Hyperia City",4,Gazelle,Ambre,Commune,N
-"Hyperia City",167,"Prototype de boule chimique",Saphir,Commune,N
-"Hyperia City",111,Dingo,Rubis,Commune,N
-"Hyperia City",94,"Largage aérien",Émeraude,Commune,N
-"Hyperia City",45,"La Fée Clochette",Améthyste,Commune,N
-"Hyperia City",191,Baloo,Acier,Commune,N
-"Hyperia City",135,"Royaume des ancêtres",Rubis,"Peu commune",N
-"Hyperia City",170,"Institut de Technologie",Saphir,"Peu commune",N
-"Hyperia City",68,"Chez Merlin, boutique et forge",Améthyste,"Peu commune",N
-"Hyperia City",122,Clochard,Rubis,Rare,N
-"Hyperia City",101,"Tour de Pise",Émeraude,Rare,N
-"Hyperia City",206,"Judy Hopps",Ambre,Épique,Y
-
-"Hyperia City",31,"Guitare ancestrale",Ambre,Commune,N
-"Hyperia City",150,"Hiro Hamada",Saphir,Commune,N
-"Hyperia City",110,Donald,Rubis,Commune,N
-"Hyperia City",98,"Provocation désinvolte",Émeraude,Commune,N
-"Hyperia City",43,Dante,Améthyste,Commune,N
-"Hyperia City",203,"Gare centrale",Acier,Commune,N
-"Hyperia City",182,Toulouse,Acier,"Peu commune",N
-"Hyperia City",16,"Elisa Maza",Ambre,"Peu commune",N
-"Hyperia City",107,Yama,Rubis,"Peu commune",N
-"Hyperia City",52,Merlin,Améthyste,Rare,N
-"Hyperia City",54,Dante,Améthyste,"Super rare",N
-"Hyperia City",200,"Je travaillerai sans trêve",Acier,Rare,Y
-
-"Hyperia City",7,"Priya Mangal",Ambre,Commune,N
-"Hyperia City",146,"Madame Mime",Saphir,Commune,N
-"Hyperia City",103,Heihei,Rubis,Commune,N
-"Hyperia City",70,"Don Carnage",Émeraude,Commune,N
-"Hyperia City",46,"Madame Mime",Améthyste,Commune,N
-"Hyperia City",203,"Gare centrale",Acier,Commune,N
-"Hyperia City",145,"Go Go Tomago",Saphir,"Peu commune",N
-"Hyperia City",73,"Molly Cunningham",Émeraude,"Peu commune",N
-"Hyperia City",36,Eurêka,Améthyste,"Peu commune",N
-"Hyperia City",21,"Miguel Rivera",Ambre,Rare,N
-"Hyperia City",195,"Shere Khan",Acier,Légendaire,N
-"Hyperia City",180,Turbo,Acier,Commune,Y
-
-"Hyperia City",7,"Priya Mangal",Ambre,Commune,N
-"Hyperia City",146,"Madame Mime",Saphir,Commune,N
-"Hyperia City",115,Peg,Rubis,Commune,N
-"Hyperia City",70,"Don Carnage",Émeraude,Commune,N
-"Hyperia City",60,"Tout le monde connaît Juanita",Améthyste,Commune,N
-"Hyperia City",185,Arthur,Acier,Commune,N
-"Hyperia City",184,"Seigneur Pélinore",Acier,"Peu commune",N
-"Hyperia City",15,Clawhauser,Ambre,"Peu commune",N
-"Hyperia City",112,"Tadashi Hamada",Rubis,"Peu commune",N
-"Hyperia City",100,"Guide touristique de Belle",Émeraude,Rare,N
-"Hyperia City",17,Powerline,Ambre,Légendaire,N
-"Hyperia City",162,"La fin de l’obscurantisme",Saphir,Rare,Y
 
