@@ -1,4 +1,56 @@
 saison,number,nom,encre,rareté,is_foil
+Givresort,63,"Manier l'épée",Améthyste,Commune,N
+Givresort,10,Cromeyer,Ambre,Commune,N
+Givresort,80,Twist,Émeraude,Commune,N
+Givresort,113,Iduna,Rubis,Commune,N
+Givresort,177,"Flagada Jones",Acier,Commune,N
+Givresort,167,"Béquille de Tiny Tim",Saphir,Commune,N
+Givresort,15,"John Smith",Ambre,"Peu commune",N
+Givresort,125,Elsa,Rubis,"Peu commune",N
+Givresort,172,"Flagada Jones",Acier,"Peu commune",N
+Givresort,148,"Grand-mère Tala",Saphir,Rare,N
+Givresort,77,Chernabog,Émeraude,"Super rare",N
+Givresort,33,"Boussole de John Smith",Ambre,Rare,Y
+
+Givresort,59,Pua,Améthyste,Commune,N
+Givresort,12,Sarabi,Ambre,Commune,N
+Givresort,70,Stitch,Émeraude,Commune,N
+Givresort,106,"Toros Bulba",Rubis,Commune,N
+Givresort,185,Stitch,Acier,Commune,N
+Givresort,160,"Balthazar Picsou",Saphir,Commune,N
+Givresort,99,"Bâton bakora de Rafiki",Émeraude,"Peu commune",N
+Givresort,68,"La Plante gelée",Améthyste,"Peu commune",N
+Givresort,165,"Chute !",Saphir,"Peu commune",N
+Givresort,66,"Invocateur d’encre mystique",Améthyste,Rare,N
+Givresort,21,Reuben,Ambre,Rare,N
+Givresort,80,Twist,Émeraude,Commune,Y
+
+Givresort,59,Pua,Améthyste,Commune,N
+Givresort,5,Tiana,Ambre,Commune,N
+Givresort,76,Piqueur,Émeraude,Commune,N
+Givresort,129,"Vers notre champ de bataille",Rubis,Commune,N
+Givresort,175,"Li Shang",Acier,Commune,N
+Givresort,151,"Winnie l'ourson",Saphir,Commune,N
+Givresort,13,"Grand-Mère Feuillage",Ambre,"Peu commune",N
+Givresort,107,Rouky,Rubis,"Peu commune",N
+Givresort,196,"Garde le feu millénaire",Acier,"Peu commune",N
+Givresort,7,Stitch,Ambre,Rare,N
+Givresort,203,"Unité de confinement",Acier,Rare,N
+Givresort,34,Zootopie,Ambre,Commune,Y
+
+Givresort,54,"Vaches de l’espace",Améthyste,Commune,N
+Givresort,27,Percy,Ambre,Commune,N
+Givresort,102,"Réserve de chasse",Émeraude,Commune,N
+Givresort,114,Agnarr,Rubis,Commune,N
+Givresort,200,"Presque invincible",Acier,Commune,N
+Givresort,167,"Béquille de Tiny Tim",Saphir,Commune,N
+Givresort,82,Mushu,Émeraude,"Peu commune",N
+Givresort,44,Taram,Améthyste,"Peu commune",N
+Givresort,153,"Calamity Fresque",Saphir,"Peu commune",N
+Givresort,188,"Myster Mask",Acier,Rare,N
+Givresort,96,"Geler la Plante",Émeraude,Rare,N
+Givresort,210,Génie,Améthyste,Épique,Y
+
 Givresort,56,Lumpy,Améthyste,Commune,N
 Givresort,6,Nakoma,Ambre,Commune,N
 Givresort,73,Yao,Émeraude,Commune,N
@@ -2546,56 +2598,4 @@ Fabuleux,205,"La Reine",Ambre,Épique,Y
 "Hyperia City",51,"Mamá Imelda",Améthyste,Rare,N
 "Hyperia City",95,"Above the Crowd",Émeraude,Rare,N
 "Hyperia City",115,Peg,Rubis,Commune,Y
-
-"Hyperia City",2,Abuelita,Ambre,Commune,N
-"Hyperia City",151,"Honey Lemon",Saphir,Commune,N
-"Hyperia City",109,Pepita,Rubis,Commune,N
-"Hyperia City",82,Horace,Émeraude,Commune,N
-"Hyperia City",37,"David Xanatos",Améthyste,Commune,N
-"Hyperia City",174,Kit,Acier,Commune,N
-"Hyperia City",142,Lafayette,Saphir,"Peu commune",N
-"Hyperia City",71,"Hiro Hamada",Émeraude,"Peu commune",N
-"Hyperia City",40,Pepita,Améthyste,"Peu commune",N
-"Hyperia City",51,"Mamá Imelda",Améthyste,Rare,N
-"Hyperia City",95,"Above the Crowd",Émeraude,Rare,N
-"Hyperia City",31,"Guitare ancestrale",Ambre,Commune,Y
-
-"Hyperia City",10,"Miguel Rivera",Ambre,Commune,N
-"Hyperia City",140,Baymax,Saphir,Commune,N
-"Hyperia City",109,Pepita,Rubis,Commune,N
-"Hyperia City",78,Jock,Émeraude,Commune,N
-"Hyperia City",37,"David Xanatos",Améthyste,Commune,N
-"Hyperia City",173,"Edgar Balthazar",Acier,Commune,N
-"Hyperia City",128,"Tactiques d'intimidation",Rubis,"Peu commune",N
-"Hyperia City",165,"Du balai !",Saphir,"Peu commune",N
-"Hyperia City",64,"Magnifique, merveilleuse",Améthyste,"Peu commune",N
-"Hyperia City",134,Jukebox,Rubis,Rare,N
-"Hyperia City",186,Berlioz,Acier,Rare,N
-"Hyperia City",98,"Provocation désinvolte",Émeraude,Commune,Y
-
-"Hyperia City",5,Pat,Ambre,Commune,N
-"Hyperia City",149,Daisy,Saphir,Commune,N
-"Hyperia City",115,Peg,Rubis,Commune,N
-"Hyperia City",74,Kit,Émeraude,Commune,N
-"Hyperia City",35,"Owen Burnett",Améthyste,Commune,N
-"Hyperia City",173,"Edgar Balthazar",Acier,Commune,N
-"Hyperia City",79,Lady,Émeraude,"Peu commune",N
-"Hyperia City",25,"Nick Wilde",Ambre,"Peu commune",N
-"Hyperia City",201,"Express d’Hyperia City",Acier,"Peu commune",N
-"Hyperia City",84,"Bobby Zimmeruski",Émeraude,"Super rare",N
-"Hyperia City",119,Pepita,Rubis,"Super rare",N
-"Hyperia City",21,"Miguel Rivera",Ambre,Rare,Y
-
-"Hyperia City",12,"Pat Junior",Ambre,Commune,N
-"Hyperia City",140,Baymax,Saphir,Commune,N
-"Hyperia City",123,"Meilin Lee",Rubis,Commune,N
-"Hyperia City",96,"Voilà Super Baloo",Émeraude,Commune,N
-"Hyperia City",41,Archimède,Améthyste,Commune,N
-"Hyperia City",176,Tiana,Acier,Commune,N
-"Hyperia City",79,Lady,Émeraude,"Peu commune",N
-"Hyperia City",25,"Nick Wilde",Ambre,"Peu commune",N
-"Hyperia City",188,Baloo,Acier,"Peu commune",N
-"Hyperia City",121,"Héctor Rivera",Rubis,Rare,N
-"Hyperia City",55,Raiponce,Améthyste,Légendaire,N
-"Hyperia City",202,"Avion pirate",Acier,"Peu commune",Y
 
