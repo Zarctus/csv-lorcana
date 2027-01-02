@@ -6,11 +6,11 @@
 
 
 **Quelques liens aléatoires / Some random links**
-- *[Lorcana - L'ile d' Archazia - Merlin 67/204 - Rare Foil - ID=1500](https://www.vinted.fr/items/7433388852-lorcana-lile-d-archazia-merlin-67204-rare-foil-id1500)*
-- *[Lorcana - Invasion épineuse! - Omnidroïde 196/204 - Rare - ID=3167](https://www.vinted.fr/items/11264559512-lorcana-invasion-epineuse-omnidroide-196204-rare-id3167)*
-- *[Lorcana - Contrées Inconnues - 2x Flèche Parr 61/204 - Super rare - ID=2776](https://www.vinted.fr/items/8970741214-lorcana-contrees-inconnues-2x-fleche-parr-61204-super-rare-id2776)*
-- *[Lorcana - Premier Chapitre - Mulan 118/204 - Super rare - ID=118](https://www.vinted.fr/items/11057860773-lorcana-premier-chapitre-mulan-118204-super-rare-id118)*
-- *[Lorcana - Givresort - 2x La Sagesse Du Saule 31/204 - Peu commune - ID=2494](https://www.vinted.fr/items/8249653393-lorcana-givresort-2x-la-sagesse-du-saule-31204-peu-commune-id2494)*
+- *[Lorcana - Lueurs dans les Profondeurs - 3x Eilonwy 7/204 - Commune - ID=2196](https://www.vinted.fr/items/10896119887-lorcana-lueurs-dans-les-profondeurs-3x-eilonwy-7204-commune-id2196)*
+- *[Lorcana - Fabuleux - Sven 56/204 - Peu commune Foil - ID=1992](https://www.vinted.fr/items/7229613427-lorcana-fabuleux-sven-56204-peu-commune-foil-id1992)*
+- *[Lorcana - L'Ascension des Floodborn - 4x La Reine 27/204 - Commune - ID=243](https://www.vinted.fr/items/6115768740-lorcana-lascension-des-floodborn-4x-la-reine-27204-commune-id243)*
+- *[Lorcana - Fabuleux - 2x Improviser 96/204 - Commune - ID=2032](https://www.vinted.fr/items/7248658074-lorcana-fabuleux-2x-improviser-96204-commune-id2032)*
+- *[Lorcana - La Mer Azurite - 3x Donald 80/204 - Peu commune - ID=1279](https://www.vinted.fr/items/7476766312-lorcana-la-mer-azurite-3x-donald-80204-peu-commune-id1279)*
 
 
 **🔎 Recherches Lorcana par rareté / Search Lorcana by rarity**
@@ -44,20 +44,6 @@
 
 **🔎 Recherches Lorcana Foils uniquement / Search Lorcana Foils only**
 - *[#Lynadry_FOIL](https://www.vinted.fr/catalog?search_text=%23Lynadry_FOIL)*
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 <!-- BOOSTER_STATS_START -->
@@ -111,17 +97,17 @@
 | Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 3 | 1.69% |
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
-#### Set 13  |  234 boosters
+#### Set 13  |  240 boosters
 | Rarity | Icon | Normal | % Norm | Foil | % Foil |
 |--------|------|--------|--------|------|--------|
-| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1404 | 100% | 92 | 39.32% |
-| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 702 | 100% | 47 | 20.09% |
-| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 302 | 64.53% | 45 | 19.23% |
-| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 108 | 23.08% | 13 | 5.56% |
-| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 58 | 12.39% | 6 | 2.56% |
-| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 26 | 11.11% |
-| Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 1 | 0.43% |
-| Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 4 | 1.71% |
+| Commune | <img src="rarity/rarity_common.svg" alt="Commune" width="24" /> | 1440 | 100% | 94 | 39.17% |
+| Peu commune | <img src="rarity/rarity_uncommon.svg" alt="Peu commune" width="24" /> | 720 | 100% | 48 | 20% |
+| Rare | <img src="rarity/rarity_rare.svg" alt="Rare" width="24" /> | 312 | 65% | 46 | 19.17% |
+| Super rare | <img src="rarity/rarity_super_rare.svg" alt="Super rare" width="24" /> | 109 | 22.71% | 14 | 5.83% |
+| Légendaire | <img src="rarity/rarity_legendary.svg" alt="Légendaire" width="24" /> | 59 | 12.29% | 7 | 2.92% |
+| Épique | <img src="rarity/rarity_epic.png" alt="Épique" width="24" /> | 0 | 0% | 26 | 10.83% |
+| Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 1 | 0.42% |
+| Enchantée | <img src="rarity/rarity_enchanted1.png" alt="Enchantée" width="24" /> | 0 | 0% | 4 | 1.67% |
 
 #### Set 14  |  273 boosters
 | Rarity | Icon | Normal | % Norm | Foil | % Foil |
@@ -232,17 +218,3 @@
 | Iconique | <img src="rarity/rarity_iconic.png" alt="Iconique" width="24" /> | 0 | 0% | 0 | 0% |
 
 <!-- BOOSTER_STATS_END -->
-
-
-
-
-
-
-
-
-
-
-
-
-
-
