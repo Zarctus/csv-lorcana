@@ -4,8 +4,8 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 3;"Max Dingo";"Peu commune";Ambre;14;1
 4;Gazelle;Commune;Ambre;24;2
 5;Pat;Commune;Ambre;23;1
-6;"Miriam Mendelsohn";"Peu commune";Ambre;14;1
-7;"Priya Mangal";Commune;Ambre;22;3
+6;"Miriam Mendelsohn";"Peu commune";Ambre;15;1
+7;"Priya Mangal";Commune;Ambre;24;3
 8;Yax;"Peu commune";Ambre;16;1
 9;"Judy Hopps";Commune;Ambre;17;1
 10;"Miguel Rivera";Commune;Ambre;21;1
@@ -26,31 +26,31 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 25;"Nick Wilde";"Peu commune";Ambre;8;1
 26;"Miguel Rivera";"Peu commune";Ambre;17;0
 27;"Prends la route et oublie tes soucis";Rare;Ambre;7;0
-28;"Never Too Far Apart";Rare;Ambre;5;1
+28;"Never Too Far Apart";Rare;Ambre;6;1
 29;"Ne m’oublie pas";"Super rare";Ambre;2;2
 30;"Never Gonna Let You Cry";"Peu commune";Ambre;16;1
-31;"Guitare ancestrale";Commune;Ambre;23;1
-32;"Pile d’enceintes";Commune;Ambre;23;2
+31;"Guitare ancestrale";Commune;Ambre;24;1
+32;"Pile d’enceintes";Commune;Ambre;24;2
 33;"Bénédiction de Mamá Imelda";Commune;Ambre;20;2
 34;"Autorité portuaire";"Peu commune";Ambre;16;0
 35;"Owen Burnett";Commune;Améthyste;21;2
-36;Eurêka;"Peu commune";Améthyste;16;4
+36;Eurêka;"Peu commune";Améthyste;17;4
 37;"David Xanatos";Commune;Améthyste;23;2
 38;Lexington;Commune;Améthyste;24;2
 39;Merlin;Commune;Améthyste;23;0
 40;Pepita;"Peu commune";Améthyste;18;0
 41;Archimède;Commune;Améthyste;22;1
 42;"Tía Victoria";Commune;Améthyste;24;1
-43;Dante;Commune;Améthyste;24;1
+43;Dante;Commune;Améthyste;25;1
 44;"Mamá Coco";Rare;Améthyste;6;0
 45;"La Fée Clochette";Commune;Améthyste;23;1
-46;"Madame Mime";Commune;Améthyste;22;1
+46;"Madame Mime";Commune;Améthyste;24;1
 47;"Ombre de Peter Pan";"Peu commune";Améthyste;15;0
-48;Dante;"Peu commune";Améthyste;13;1
-49;"Fox Xanatos";"Peu commune";Améthyste;12;0
+48;Dante;"Peu commune";Améthyste;13;2
+49;"Fox Xanatos";"Peu commune";Améthyste;13;0
 50;Brooklyn;"Peu commune";Améthyste;15;1
 51;"Mamá Imelda";Rare;Améthyste;7;1
-52;Merlin;Rare;Améthyste;8;0
+52;Merlin;Rare;Améthyste;9;0
 53;Goliath;Rare;Améthyste;7;0
 54;Dante;"Super rare";Améthyste;5;1
 55;Raiponce;Légendaire;Améthyste;1;0
@@ -58,22 +58,22 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 57;Merlin;"Super rare";Améthyste;4;0
 58;Archimède;Rare;Améthyste;6;0
 59;"Madame Mime";Légendaire;Améthyste;5;0
-60;"Tout le monde connaît Juanita";Commune;Améthyste;20;1
+60;"Tout le monde connaît Juanita";Commune;Améthyste;21;1
 61;"Malice de Mime";Commune;Améthyste;23;2
 62;"Higitus Figitus";Commune;Améthyste;23;2
 63;"Un Poco Loco";Rare;Améthyste;8;2
 64;"Magnifique, merveilleuse";"Peu commune";Améthyste;12;0
 65;"Inspiration créative";Rare;Améthyste;8;2
-66;"Baguette de Merlin";"Peu commune";Améthyste;15;0
+66;"Baguette de Merlin";"Peu commune";Améthyste;16;1
 67;"Roller Invocateur d’Encre";Rare;Améthyste;8;0
 68;"Chez Merlin, boutique et forge";"Peu commune";Améthyste;14;0
-69;César;Commune;Émeraude;21;1
-70;"Don Carnage";Commune;Émeraude;21;2
+69;César;Commune;Émeraude;22;1
+70;"Don Carnage";Commune;Émeraude;23;2
 71;"Hiro Hamada";"Peu commune";Émeraude;18;1
 72;"Go Go Tomago";Commune;Émeraude;21;1
-73;"Molly Cunningham";"Peu commune";Émeraude;15;0
+73;"Molly Cunningham";"Peu commune";Émeraude;16;0
 74;Kit;Commune;Émeraude;23;2
-75;Belle;"Peu commune";Émeraude;16;0
+75;Belle;"Peu commune";Émeraude;17;0
 76;Fred;"Peu commune";Émeraude;13;1
 77;"Capitaine Crochet";"Peu commune";Émeraude;13;0
 78;Jock;Commune;Émeraude;23;0
@@ -84,40 +84,40 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 83;"Shere Khan";"Super rare";Émeraude;9;1
 84;"Bobby Zimmeruski";"Super rare";Émeraude;7;0
 85;Baymax;Rare;Émeraude;7;0
-86;Fred;Rare;Émeraude;6;3
+86;Fred;Rare;Émeraude;6;4
 87;"Lester l’opossum";"Peu commune";Émeraude;14;1
 88;"Don Carnage";"Super rare";Émeraude;2;2
 89;"Max Dingo";Légendaire;Émeraude;1;0
 90;Belle;Légendaire;Émeraude;4;1
 91;Fred;Commune;Émeraude;23;2
 92;Minnie;Commune;Émeraude;24;1
-93;"Honey Lemon";Rare;Émeraude;6;0
+93;"Honey Lemon";Rare;Émeraude;7;0
 94;"Largage aérien";Commune;Émeraude;24;1
-95;"Above the Crowd";Rare;Émeraude;8;0
+95;"Above the Crowd";Rare;Émeraude;9;0
 96;"Voilà Super Baloo";Commune;Émeraude;22;1
 97;"Ce sont les affaires";Rare;Émeraude;8;2
-98;"Provocation désinvolte";Commune;Émeraude;25;4
+98;"Provocation désinvolte";Commune;Émeraude;26;4
 99;"Réaction chimique";"Peu commune";Émeraude;14;1
 100;"Guide touristique de Belle";Rare;Émeraude;5;0
-101;"Tour de Pise";Rare;Émeraude;7;2
+101;"Tour de Pise";Rare;Émeraude;7;3
 102;"Le Haricot magique";Rare;Émeraude;9;0
-103;Heihei;Commune;Rubis;21;2
+103;Heihei;Commune;Rubis;22;2
 104;"Abby Park";Commune;Rubis;23;3
 105;Dingo;Rare;Rubis;7;0
 106;"Héctor Rivera";Légendaire;Rubis;6;0
 107;Yama;"Peu commune";Rubis;16;0
 108;"Abigail Callaghan";Commune;Rubis;23;1
 109;Pepita;Commune;Rubis;23;1
-110;Donald;Commune;Rubis;23;2
-111;Dingo;Commune;Rubis;23;1
+110;Donald;Commune;Rubis;24;2
+111;Dingo;Commune;Rubis;24;1
 112;"Tadashi Hamada";"Peu commune";Rubis;16;1
 113;"Cruella d'Enfer";Commune;Rubis;23;0
 114;Jasper;"Peu commune";Rubis;16;2
-115;Peg;Commune;Rubis;21;3
-116;Stacey;"Peu commune";Rubis;14;2
+115;Peg;Commune;Rubis;22;3
+116;Stacey;"Peu commune";Rubis;15;2
 117;"Héctor Rivera";"Peu commune";Rubis;16;1
 118;"Ernesto de la Cruz";Commune;Rubis;23;1
-119;Pepita;"Super rare";Rubis;4;0
+119;Pepita;"Super rare";Rubis;5;0
 120;"Ernesto de la Cruz";Rare;Rubis;8;2
 121;"Héctor Rivera";Rare;Rubis;7;0
 122;Clochard;Rare;Rubis;9;0
@@ -125,8 +125,8 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 124;Roxane;Rare;Rubis;4;1
 125;Wasabi;"Super rare";Rubis;3;1
 126;"Madame de Trémaine";"Super rare";Rubis;7;1
-127;Mulan;Légendaire;Rubis;1;0
-128;"Tactiques d'intimidation";"Peu commune";Rubis;13;0
+127;Mulan;Légendaire;Rubis;2;0
+128;"Tactiques d'intimidation";"Peu commune";Rubis;14;0
 129;"Repousser les limites";"Peu commune";Rubis;13;1
 130;"Elle jette tant de sorts";"Peu commune";Rubis;17;2
 131;"Je vais devoir m’en aller";Rare;Rubis;8;1
@@ -143,18 +143,18 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 142;Lafayette;"Peu commune";Saphir;17;2
 143;"Amélie & Amélia";Commune;Saphir;24;1
 144;"Honey Lemon";"Peu commune";Saphir;15;4
-145;"Go Go Tomago";"Peu commune";Saphir;15;2
-146;"Madame Mime";Commune;Saphir;22;2
-147;Lionheart;"Peu commune";Saphir;12;0
+145;"Go Go Tomago";"Peu commune";Saphir;16;2
+146;"Madame Mime";Commune;Saphir;24;2
+147;Lionheart;"Peu commune";Saphir;13;0
 148;Priscilla;Rare;Saphir;7;2
 149;Daisy;Commune;Saphir;22;2
-150;"Hiro Hamada";Commune;Saphir;23;1
-151;"Honey Lemon";Commune;Saphir;24;2
+150;"Hiro Hamada";Commune;Saphir;24;1
+151;"Honey Lemon";Commune;Saphir;25;2
 152;"Thomas O’Malley";"Super rare";Saphir;7;1
 153;Duchesse;Rare;Saphir;7;1
-154;"Judy Hopps";Rare;Saphir;0;0
+154;"Judy Hopps";Rare;Saphir;1;0
 155;Minnie;"Super rare";Saphir;2;0
-156;Ariel;Légendaire;Saphir;2;0
+156;Ariel;Légendaire;Saphir;3;0
 157;Cendrillon;"Super rare";Saphir;0;0
 158;Baymax;Légendaire;Saphir;8;0
 159;Bellwether;Rare;Saphir;9;0
@@ -163,7 +163,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 162;"La fin de l’obscurantisme";Rare;Saphir;8;2
 163;"Tout semble auprès de lui très démodé";Commune;Saphir;23;0
 164;"Recherche intensive";Rare;Saphir;8;2
-165;"Du balai !";"Peu commune";Saphir;14;1
+165;"Du balai !";"Peu commune";Saphir;15;1
 166;"Boule chimique aveuglante";"Peu commune";Saphir;13;1
 167;"Prototype de boule chimique";Commune;Saphir;24;0
 168;"Heaume à longue-vue";Rare;Saphir;9;1
@@ -172,18 +172,18 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 171;Flash;Rare;Acier;2;0
 172;Arthur;Rare;Acier;5;1
 173;"Edgar Balthazar";Commune;Acier;23;1
-174;Kit;Commune;Acier;22;2
+174;Kit;Commune;Acier;23;2
 175;Tic-Tac;"Peu commune";Acier;18;0
-176;Tiana;Commune;Acier;23;0
+176;Tiana;Commune;Acier;24;0
 177;Raya;Rare;Acier;7;0
-178;"Woolter le bélier & Jessie le bélier";"Peu commune";Acier;5;0
-179;Napoléon;Commune;Acier;24;2
+178;"Woolter le bélier & Jessie le bélier";"Peu commune";Acier;6;0
+179;Napoléon;Commune;Acier;25;2
 180;Turbo;Commune;Acier;23;2
 181;"Seigneur Kay";Commune;Acier;19;1
 182;Toulouse;"Peu commune";Acier;5;2
 183;"Chef Bogo";"Peu commune";Acier;15;1
 184;"Seigneur Pélinore";"Peu commune";Acier;15;0
-185;Arthur;Commune;Acier;23;2
+185;Arthur;Commune;Acier;24;2
 186;Berlioz;Rare;Acier;9;1
 187;Marie;Rare;Acier;3;3
 188;Baloo;"Peu commune";Acier;14;2
