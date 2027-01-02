@@ -52,7 +52,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 51;"Mamá Imelda";Rare;Améthyste;7;1
 52;Merlin;Rare;Améthyste;8;0
 53;Goliath;Rare;Améthyste;7;0
-54;Dante;"Super rare";Améthyste;5;2
+54;Dante;"Super rare";Améthyste;5;1
 55;Raiponce;Légendaire;Améthyste;1;0
 56;Démona;"Super rare";Améthyste;1;0
 57;Merlin;"Super rare";Améthyste;4;0
@@ -206,7 +206,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 205;"Nick Wilde";Épique;Ambre;0;1
 206;"Judy Hopps";Épique;Ambre;0;1
 207;"Guitare ancestrale";Épique;Ambre;0;2
-208;Dante;Épique;Améthyste;0;3
+208;Dante;Épique;Améthyste;0;2
 209;"La Fée Clochette";Épique;Améthyste;0;0
 210;Archimède;Épique;Améthyste;0;1
 211;"Go Go Tomago";Épique;Émeraude;0;0

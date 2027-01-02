@@ -17,7 +17,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 16;"Mariano Guzmán";Commune;Ambre;15;1
 17;"Adèle Machandelle";Commune;Ambre;12;0
 18;Volt;Commune;Ambre;14;0
-19;Pascal;"Peu commune";"Ambre, Améthyste";9;1
+19;Pascal;"Peu commune";"Ambre, Améthyste";9;0
 20;"Sa Sucrerie";"Super rare";"Ambre, Rubis";4;1
 21;Penny;"Peu commune";"Ambre, Acier";3;1
 22;"Félix Fixe Junior";"Peu commune";"Ambre, Rubis";8;1
@@ -161,7 +161,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 160;Lucky;Rare;Saphir;3;0
 161;Dawson;Rare;Saphir;6;0
 162;Tamatoa;Légendaire;Saphir;0;0
-163;Heihei;"Peu commune";"Saphir, Acier";8;1
+163;Heihei;"Peu commune";"Saphir, Acier";8;0
 164;Kida;Rare;Saphir;0;0
 165;Toulouse;Commune;Saphir;13;1
 166;Marie;"Peu commune";Saphir;9;0

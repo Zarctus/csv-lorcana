@@ -49,7 +49,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 48;Elsa;"Super rare";Améthyste;0;0
 49;Génie;Légendaire;Améthyste;0;0
 50;Olaf;Rare;Améthyste;5;0
-51;Maléfique;"Peu commune";Améthyste;6;1
+51;Maléfique;"Peu commune";Améthyste;6;0
 52;Monstro;"Peu commune";Améthyste;9;2
 53;"Miss Tick";Rare;Améthyste;5;0
 54;Maléfique;Commune;Améthyste;15;0
@@ -146,7 +146,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 145;"Shérif de Nottingham";Rare;Saphir;6;0
 146;Chicha;Rare;Saphir;3;0
 147;"Prince Jean";"Super rare";Saphir;1;0
-148;"La Reine";Rare;Saphir;6;2
+148;"La Reine";Rare;Saphir;6;1
 149;Kuzco;"Super rare";Saphir;4;0
 150;Mufasa;Légendaire;Saphir;0;0
 151;"Ludwig von Drake";"Peu commune";Saphir;10;0
@@ -162,7 +162,7 @@ card_identifier;name;rarity;magic_ink_colors;got_normal;got_foil
 161;"Caprice royal";Rare;Saphir;3;0
 162;"Rien n'est plus pareil";Commune;Saphir;14;2
 163;Cachez-vous;"Peu commune";Saphir;9;0
-164;"Je ne m'amuse plus du tout";"Peu commune";Saphir;12;2
+164;"Je ne m'amuse plus du tout";"Peu commune";Saphir;12;1
 165;"Médaille des Héros";Commune;Saphir;16;0
 166;"Loupe de Basil";Rare;Saphir;4;1
 167;"Sac de voyage de Merlin";"Peu commune";Saphir;12;0
